@@ -18,7 +18,8 @@ python build.py --review-queue  # feed items that arrived since playbook/REVIEWE
 - **Pages work with JavaScript off on old e-reader browsers.** No CSS custom properties, grid- or flex-only layouts, or ES2015+ JS. The theme toggle is ES5 and optional.
 - **Deterministic output.** No relative times, "Today" labels, or build timestamps in `docs/`; otherwise every scheduled run commits.
 - **Don't hand-edit `data/` or `docs/` in a PR.** The Action regenerates them.
-- **The Markdown renderer supports only what the playbook uses:** headings, paragraphs, lists (one nesting level), tables, code blocks, inline code, bold, italic, links. Check `docs/playbook.html` after `--offline` when you use anything new.
+- **The Action commits to `main` every 2 hours, so pull before pushing.** If a rebase conflicts in `docs/`, keep the remote `data/`, run `--offline`, and add the regenerated `docs/`.
+- **The Markdown renderer supports only what the playbook uses:** headings, paragraphs, lists (one nesting level), tables, code blocks, inline code, bold, italic, links. Check `docs/index.html` after `--offline` when you use anything new.
 
 ## Playbook review round
 

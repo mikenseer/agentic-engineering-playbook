@@ -1,8 +1,8 @@
 # Agentic Engineering Playbook
 
-How to build software with Claude Code like an engineer: fast, verified, and owned by a person.
+Practices for building software with Claude Code: fast, verified, and owned by a person.
 
-**This isn't vibe coding.** Agents write the code, but whoever approves a push owns it. This repo gathers the practices and tools that make that ownership real: specs and plans before code, checks that print a verdict, quality gates for architecture and test strength, lean project instructions, and token-aware use of agents. A feed of Claude Code news, releases and tips keeps it current, and that feed is published here too.
+**This isn't vibe coding.** Agents write the code; whoever approves a push owns it. This repo collects the practices and tools that make that ownership real: specs before code, checks that print a verdict, quality gates for architecture and test strength, lean project instructions, and cost-aware use of agents. A feed of Claude Code news and releases keeps it current.
 
 **Read it:** [the playbook](https://mikenseer.github.io/agentic-engineering-playbook/playbook.html) · [the feed](https://mikenseer.github.io/agentic-engineering-playbook/) · [RSS](https://mikenseer.github.io/agentic-engineering-playbook/feed.xml)
 
@@ -16,27 +16,14 @@ and set this project up the way it describes. Interview me first about anything 
 learn from the repo.
 ```
 
-Claude reads the repo, asks you what it can't learn from the code, finds or builds a pass/fail check, and writes a lean `CLAUDE.md`, a `STATE.md`, and (if the project will run unattended) a `LOOP.md`. It then suggests hooks, a reviewer subagent, or skills where they'd help.
-
-You can also copy the starter files directly from [`playbook/templates/`](playbook/templates/).
+Claude reads the repo, interviews you about what the code can't tell it, finds or builds a pass/fail check, and writes `CLAUDE.md`, `STATE.md`, a draft `ROADMAP.md`, and a `LOOP.md` if the project will run unattended. Or copy the starter files from [`playbook/templates/`](playbook/templates/).
 
 ## What's in it
 
-- **[PLAYBOOK.md](playbook/PLAYBOOK.md)** covers:
-  - owning what you ship;
-  - the three files (CLAUDE.md, STATE.md, LOOP.md) and keeping CLAUDE.md lean;
-  - running it like a project (scope, milestones, risks, change control, status; the agent drafts, you decide);
-  - planning before code;
-  - verdict-printing checks and iteration speed;
-  - quality gates you own (mutation testing, architecture checks, ratcheting limits, reading by risk);
-  - prompts: Claude rewriting them, anti-prompts;
-  - tokens and context, and subagents without the burn;
-  - working unattended, rules vs hooks, and handoffs.
-
-  Every section cites its sources.
-- **[SETUP.md](playbook/SETUP.md):** step-by-step instructions written for Claude to follow.
-- **[templates/](playbook/templates/):** starter `CLAUDE.md`, `STATE.md`, `LOOP.md`, `ROADMAP.md`.
-- **The feed:** official news, release notes, blogs and Hacker News, fetched every 2 hours by a GitHub Action into one plain page that works on a phone or an e-reader with JavaScript off. Stories found in more than one source are merged and marked.
+- **[PLAYBOOK.md](playbook/PLAYBOOK.md):** owning what you ship, the project files, running it like a project, planning, verdicts, quality gates, prompts (including making Claude argue against itself), tokens, subagents, unattended runs, hooks, and handoffs. Every section cites its sources.
+- **[SETUP.md](playbook/SETUP.md):** setup steps written for Claude to follow.
+- **[templates/](playbook/templates/):** `CLAUDE.md`, `STATE.md`, `ROADMAP.md`, `LOOP.md`.
+- **The feed:** official news, release notes, blogs and Hacker News, rebuilt every two hours into a plain page that works on a phone or an e-reader. Stories found in several sources are merged.
 
 ## How it stays current
 
@@ -46,9 +33,11 @@ You can also copy the starter files directly from [`playbook/templates/`](playbo
 
 ## Contribute
 
-- **A better practice, or a fix:** edit `playbook/PLAYBOOK.md` and open a pull request. Say what changes and cite a source (docs, a release note, a post, or your own measured result).
+Fork, change, open a pull request. CI checks that every source still fetches and the site still renders; the maintainer reviews and merges, and the site updates within minutes. Nothing reaches `main` without that review.
+
+- **A better practice, or a fix:** edit `playbook/PLAYBOOK.md`. Cite a source: docs, a release note, a measured post, or a result you reproduced.
 - **A source:** add a line to `feeds.txt` (`tag | name | url | optional filter regex`), or [suggest one](../../issues/new?template=suggest-source.yml).
-- **With Claude Code:** open the repo and say `do a playbook review round`, or `find one high-signal source that isn't in feeds.txt, check it, and open a PR`.
+- **With Claude Code:** open your fork and say `do a playbook review round`, or `find one high-signal source that isn't in feeds.txt, check it, and open a PR`.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 

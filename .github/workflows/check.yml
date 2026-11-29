@@ -1,10 +1,11 @@
 name: check
 
-# On pull requests: every source in feeds.txt must fetch, parse, and have at least one item.
+# On pull requests: every source in feeds.txt must fetch, parse, and have at least one item,
+# and the site (including the playbook page) must render.
 
 on:
   pull_request:
-    paths: [feeds.txt, build.py]
+    paths: [feeds.txt, build.py, "playbook/**"]
 
 permissions:
   contents: read

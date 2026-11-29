@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [feeds.txt, build.py]
+    paths: [feeds.txt, build.py, "playbook/**"]   # a merged playbook edit publishes immediately
 
 permissions:
   contents: write
@@ -39,6 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update feed"
+          git pull --rebase   # a PR may have merged while this ran
           git push
 
       # One open issue lists every source that has failed for a day; it closes itself when they recover.

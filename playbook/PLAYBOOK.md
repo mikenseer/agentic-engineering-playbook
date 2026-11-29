@@ -129,9 +129,10 @@ Every request resends the whole conversation.
 - **Specific prompts read fewer files.**
 - **Disable MCP servers you aren't using.**
 - **Move procedures from `CLAUDE.md` into skills,** which cost one line until used.
+- **Lower the effort setting for straightforward work.** It's faster and cheaper; keep high effort for hard problems.
 - **Background work spends while you're away:** `/loop`, goals and subagents. `/usage` shows where it goes.
 
-*Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Prompt caching](https://code.claude.com/docs/en/prompt-caching).*
+*Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Prompt caching](https://code.claude.com/docs/en/prompt-caching), [Model configuration](https://code.claude.com/docs/en/model-config).*
 
 ## Run it like a project
 
@@ -194,12 +195,13 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 - Ask for short summaries.
 - Brief it fully: goal, what's ruled out, files, scope.
 - Give it the question, not your conclusion; it tends to agree.
+- Coordinate with your everyday model. The most capable model costs twice as much per token as the next tier; save it for planning and one-off reviews.
 - Agent teams use about 7x the tokens of a single session. Use them only for large, separable work.
 - In Projects (beta), each thread is a full session. Use a cheaper model for workers than for the coordinator.
 
 **Parallel sessions:** one git worktree and one status file per lane. Lanes coordinate through files, and heavy jobs take a lock.
 
-*Sources: [Subagents](https://code.claude.com/docs/en/sub-agents), [Best practices](https://code.claude.com/docs/en/best-practices), [Projects](https://claude.com/resources/articles/projects-redesigned).*
+*Sources: [Subagents](https://code.claude.com/docs/en/sub-agents), [Best practices](https://code.claude.com/docs/en/best-practices), [Projects](https://claude.com/resources/articles/projects-redesigned), [Models and pricing](https://platform.claude.com/docs/en/about-claude/models/overview).*
 
 ## Working unattended
 
@@ -213,18 +215,21 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 
 `LOOP.md` records the answers, so the prompt is just `/loop do one round per LOOP.md`. Each round picks one item, does it, verifies it, commits, and updates `STATE.md`. Blocked items go to "Waits on you". Start loops in a fresh session.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless).*
+**Automated review doesn't replace your approval.** Claude Ship's agents review and prepare pull requests but don't merge them. Auto-merge or a merge queue will, unless branch rules require a person's approval, so require it.
+
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [Claude Ship](https://code.claude.com/docs/en/claude-ship).*
 
 ## Rules vs guarantees
 
 Prompts, `CLAUDE.md` and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced every time.
 
-- **If something must always or never happen,** make it a hook or a deny rule.
+- **If something must always or never happen,** make it a hook or a deny rule. An instruction in the conversation can be lost when it compacts; deny rules hold in every permission mode.
 - **If it's a preference,** write it down and let Claude judge.
 - **Skills with side effects** (release, deploy) get `disable-model-invocation: true` so only you can start them.
 - **"Don't ask again" can save the approved command, including any secret in it,** to `.claude/settings.local.json`. Keep that file gitignored and pass secrets through environment variables.
+- **Connect MCP servers only from providers you trust,** or write your own. Anthropic doesn't security-audit them, and a server that fetches outside content can carry prompt injection into the session.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Skills](https://code.claude.com/docs/en/skills), [Hooks](https://code.claude.com/docs/en/hooks), [Settings](https://code.claude.com/docs/en/settings), [Apiiro on leaked secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Skills](https://code.claude.com/docs/en/skills), [Hooks](https://code.claude.com/docs/en/hooks), [Settings](https://code.claude.com/docs/en/settings), [Security](https://code.claude.com/docs/en/security), [Apiiro on leaked secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again).*
 
 ## Handoffs
 

@@ -33,8 +33,8 @@ PLAYBOOK_FILE = os.path.join(ROOT, "playbook", "PLAYBOOK.md")
 REVIEWED_FILE = os.path.join(ROOT, "playbook", "REVIEWED")  # date the playbook was last reviewed against the feed
 
 SITE_TITLE = "Agentic Engineering Playbook"
-REPO_URL = os.environ.get("REPO_URL", "https://github.com/OWNER/agentic-engineering-playbook")
-SITE_URL = os.environ.get("SITE_URL", "https://OWNER.github.io/agentic-engineering-playbook/")
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/mikenseer/agentic-engineering-playbook")
+SITE_URL = os.environ.get("SITE_URL", "https://mikenseer.github.io/agentic-engineering-playbook/")
 USER_AGENT = "agentic-engineering-playbook/1.0 (+%s)" % REPO_URL
 
 SHOW_DAYS = 30        # items on the page

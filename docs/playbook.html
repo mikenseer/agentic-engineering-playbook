@@ -79,7 +79,7 @@ body.light .toc { border-color: #ccc; }
 <a href="blogs.html">blogs</a>
 <a href="community.html">community</a>
 <a href="feed.xml">rss</a>
-<a href="https://github.com/OWNER/agentic-engineering-playbook">contribute</a></nav>
+<a href="https://github.com/mikenseer/agentic-engineering-playbook">contribute</a></nav>
 </header>
 <main>
 <p>How to build software with Claude Code like an engineer: fast, verified, and owned by a person. Short on purpose; each section gives the rule, why it holds, and where it came from.</p>
@@ -96,7 +96,7 @@ learn from the repo.</code></pre>
 <p><i>Sources: <a href="https://startupfortune.com/uncle-bob-martin-says-he-no-longer-reads-ai-generated-code-and-the-developer-world-is-split/">Coverage of Martin's no-review approach and the debate</a> (secondhand; the original post wasn't found).</i></p>
 <h2 id="the-three-files" class="md">The three files</h2>
 <table class="md"><tr><th>File</th><th>Holds</th><th>Changes</th></tr><tr><td><code>CLAUDE.md</code></td><td>Rules that hold every session: commands, traps, decisions not in the code</td><td>Rarely; prune it</td></tr><tr><td><code>STATE.md</code></td><td>Where things stand right now: what passes, what fails (with numbers), what waits on you</td><td>Every session, rewritten whole</td></tr><tr><td><code>LOOP.md</code></td><td>How to work unattended: pick, do, verify, record, stop</td><td>When a round goes wrong</td></tr></table>
-<p>The plan (scope, milestones, risks, decisions) goes in <code>ROADMAP.md</code> (see <a href="#run-it-like-a-project">Run it like a project</a>). Everything else (specs, design notes, runbooks) lives in <code>docs/</code> and is pointed to, not pasted in. Procedures you repeat become skills. Starter versions: <a href="https://github.com/OWNER/agentic-engineering-playbook/tree/main/playbook/templates"><code>templates/</code></a>.</p>
+<p>The plan (scope, milestones, risks, decisions) goes in <code>ROADMAP.md</code> (see <a href="#run-it-like-a-project">Run it like a project</a>). Everything else (specs, design notes, runbooks) lives in <code>docs/</code> and is pointed to, not pasted in. Procedures you repeat become skills. Starter versions: <a href="https://github.com/mikenseer/agentic-engineering-playbook/tree/main/playbook/templates"><code>templates/</code></a>.</p>
 <h2 id="keep-claude-md-lean" class="md">Keep CLAUDE.md lean</h2>
 <p><code>CLAUDE.md</code> is loaded into every session, so every line costs a little attention on every task, relevant or not. It should hold only what Claude can't learn by reading the repo:</p>
 <ul><li><b>How to check work:</b> the exact build, test, and lint commands, and how to run one test.</li><li><b>Where the code misleads:</b> an old pattern that must not be copied, a directory that looks dead but isn't.</li><li><b>Decisions that aren't in the code:</b> "we chose X over Y, don't relitigate".</li><li><b>Anything you've corrected twice.</b> Anthropic's own team adds a review rule only once the same miss shows up in two PRs, and prunes rules regularly.</li></ul>
@@ -167,7 +167,7 @@ learn from the repo.</code></pre>
 <p>This page is reviewed against the <a href="index.html">feed</a> it ships with. New releases, posts, and threads land there every two hours. A review round (see the repo's <code>CLAUDE.md</code>) reads what arrived since the last review and changes this page only when something changes practice. Each section names its sources. Advice that goes stale gets cut, not kept for history.</p>
 </main>
 <footer>
-<p class="note">Edit <a href="https://github.com/OWNER/agentic-engineering-playbook/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. Starter files: <a href="https://github.com/OWNER/agentic-engineering-playbook/tree/main/playbook/templates">templates</a>. Setup instructions for Claude: <a href="https://github.com/OWNER/agentic-engineering-playbook/blob/main/playbook/SETUP.md">SETUP.md</a>.</p>
+<p class="note">Edit <a href="https://github.com/mikenseer/agentic-engineering-playbook/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. Starter files: <a href="https://github.com/mikenseer/agentic-engineering-playbook/tree/main/playbook/templates">templates</a>. Setup instructions for Claude: <a href="https://github.com/mikenseer/agentic-engineering-playbook/blob/main/playbook/SETUP.md">SETUP.md</a>.</p>
 <p class="note">An unofficial community project, not affiliated with Anthropic.</p>
 </footer>
 <script>

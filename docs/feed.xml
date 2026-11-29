@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel>
-<title>Agentic Engineering Playbook</title><link>https://OWNER.github.io/agentic-engineering-playbook/</link>
+<title>Agentic Engineering Playbook</title><link>https://mikenseer.github.io/agentic-engineering-playbook/</link>
 <description>Claude Code news, releases and tips from several sources.</description>
 <lastBuildDate>Sun, 29 Nov 2026 05:00:41 +0000</lastBuildDate>
 <item><title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title><link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link><guid isPermaLink="false">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid><pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate><category>community</category><description>[community] Hacker News. </description></item>

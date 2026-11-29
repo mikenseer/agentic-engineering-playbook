@@ -88,11 +88,11 @@ With an agent doing the typing, most of your job is project management: set scop
 
 ## Plan before code
 
-1. **Get interviewed:** "Interview me until you could write the spec, then write SPEC.md."
+1. **Get interviewed:** "Interview me until you could write the spec, then write SPEC.md." For smaller tasks, "ask me questions before you start" does the same job.
 2. **Use plan mode** (Shift+Tab). Claude reads and proposes; nothing changes until you approve.
 3. **Record decisions and open questions,** so new sessions don't reopen the first or quietly decide the second.
 4. **Split the work into milestones that each end in a verdict.**
-5. **Build in a fresh session** from the spec, not the planning conversation.
+5. **Build in a fresh session** from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.
 
 *Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Common workflows](https://code.claude.com/docs/en/common-workflows).*
 
@@ -133,7 +133,7 @@ Passing tests show only what the tests check. To keep agent-written code sound o
 
 ## Prompts
 
-**Say what only you know:** the file, the symptom, what "fixed" looks like, your preferred approach, and how much you want ("be ambitious" or "smallest fix").
+**Say what only you know:** the file, the symptom, what "fixed" looks like, your preferred approach, and how much you want ("be ambitious" or "smallest fix"). Paste screenshots of errors and designs. If typing is the bottleneck, dictate: a few minutes of rambling context beats a terse prompt.
 
 | Instead of | Try |
 |---|---|
@@ -162,7 +162,7 @@ the goal, current state, next step, and which files to read first.
 
 **Effort words don't raise effort.** "Think hard" is ordinary text; the effort setting controls depth. Scope words like "be ambitious" still help.
 
-**Correct early.** Press `Esc` the moment it drifts. After two failed corrections, `/clear` and paste a better prompt.
+**Correct early.** Press `Esc` the moment it drifts. To fix a bad prompt, `/rewind` (or `Esc` twice) and edit it, rather than piling corrections on top. After two failed corrections, `/clear` and paste a better prompt.
 
 *Source: [Best practices](https://code.claude.com/docs/en/best-practices).*
 
@@ -172,13 +172,14 @@ Every request resends the whole conversation.
 
 - **`/clear` between unrelated tasks,** after copying a resume prompt (above).
 - **`/compact` with a focus** on long sessions: "keep the API changes and test commands".
+- **Pick the model at the start and keep it.** Each model has its own cache, so switching mid-session reprocesses the whole conversation at full price. Change models between sessions instead.
 - **Send long output to a file or a subagent,** not into the conversation.
 - **Specific prompts read fewer files.**
 - **Disable MCP servers you aren't using.**
 - **Move procedures from `CLAUDE.md` into skills,** which cost one line until used.
 - **Background work spends while you're away:** `/loop`, goals and subagents. `/usage` shows where it goes.
 
-*Source: [Manage costs](https://code.claude.com/docs/en/costs).*
+*Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Prompt caching](https://code.claude.com/docs/en/prompt-caching).*
 
 ## Subagents
 

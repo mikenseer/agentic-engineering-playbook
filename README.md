@@ -20,7 +20,7 @@ Claude reads the repo, interviews you about what the code can't tell it, finds o
 
 ## What's in it
 
-- **[PLAYBOOK.md](playbook/PLAYBOOK.md):** owning what you ship, the project files, running it like a project, planning, verdicts, quality gates, prompts (including making Claude argue against itself), tokens, subagents, unattended runs, hooks, and handoffs. Every section cites its sources.
+- **[PLAYBOOK.md](playbook/PLAYBOOK.md):** in the order a new project needs it: the project files, planning, verdicts, prompts (including making Claude argue against itself), tokens, running it like a project, owning what you ship, quality gates, subagents, unattended runs, hooks, and handoffs. Every section cites its sources.
 - **[SETUP.md](playbook/SETUP.md):** setup steps written for Claude to follow.
 - **[templates/](playbook/templates/):** `CLAUDE.md`, `STATE.md`, `ROADMAP.md`, `LOOP.md`.
 - **The feed:** official news, release notes, blogs and Hacker News, rebuilt every two hours into a plain page that works on a phone or an e-reader. Stories found in several sources are merged.

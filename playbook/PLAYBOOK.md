@@ -10,14 +10,7 @@ and set this project up the way it describes. Interview me first about anything 
 learn from the repo.
 ```
 
-## You own what you ship
-
-Agents write the code. The person who approves a push owns it, as if they had typed it.
-
-- **You don't have to read every line.** You do have to own the checks the code must pass, and answer for what they let through.
-- **Your part:** approve the spec and the definition of done, own every change to the checks, read the code where a passing check proves little ([Quality gates](#quality-gates-you-own)), and sign off on anything irreversible.
-- **Write it into the repo:** one line in `CLAUDE.md` ("the owner approves every push; show evidence, not claims") and a pull request template with a sign-off.
-- **If you can't explain a change, don't merge it.**
+The sections follow the order you'll need them: the files setup creates, then everyday work, then quality, scale and unattended runs.
 
 ## The files
 
@@ -65,27 +58,6 @@ In Anthropic's memory research, one small file rewritten as work progressed did 
 
 *Source: [Agent memory research](https://www.anthropic.com/research/components-of-agent-memory).*
 
-## Run it like a project
-
-With an agent doing the typing, most of your job is project management: set scope, break down the work, decide, manage risk, accept results.
-
-| Practice | In an agentic project | Where |
-|---|---|---|
-| Scope | What's in, what's out, what done means | `SPEC.md`, top of `CLAUDE.md` |
-| Work breakdown | Milestones small enough to finish and verify in one session, each with a verdict | `ROADMAP.md` |
-| Acceptance | A check that prints PASS/FAIL; you accept on evidence | Verdict tools, PR template |
-| Roles | You decide scope, priority and anything irreversible; the agent does and proposes | `CLAUDE.md`, `LOOP.md` |
-| Change control | Settled decisions stay settled; changes to checks get their own commit | Decision log, `CODEOWNERS` |
-| Risks | Known risks with a response; questions the agent must not decide | `ROADMAP.md`, `CLAUDE.md` |
-| Status | Verdicts, changes, blockers, next step | `STATE.md` |
-| Escalation | Blocked work goes to you with options and a recommendation | "Waits on you" in `STATE.md` |
-| Budget | Token and turn limits per task or run | `--max-budget-usd`, `--max-turns`, `/usage` |
-| Lessons learned | A mistake seen twice becomes a rule or a check | `CLAUDE.md`, hooks |
-
-**Let the agent draft; you decide.** Claude can draft the work breakdown, a risk register ("what here is most likely to break, and how would we know?"), estimates, status from `git log`, and retrospectives. You set priorities, decide scope, and accept the work.
-
-**Work in small batches:** one milestone at a time, each verified and merged before the next.
-
 ## Plan before code
 
 1. **Get interviewed:** "Interview me until you could write the spec, then write SPEC.md." For smaller tasks, "ask me questions before you start" does the same job.
@@ -112,24 +84,6 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
 *Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/).*
-
-## Quality gates you own
-
-Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.
-
-- **Mutation testing:** a tool deliberately breaks the code and expects a test to fail; changes that survive reveal weak tests. High coverage with weak assertions is easy to produce. Tools: mutmut, Stryker, PIT, cargo-mutants.
-- **Acceptance tests** you write or approve, readable by a non-programmer.
-- **Architecture rules in CI,** such as "core never imports ui". Tools: import-linter, dependency-cruiser, ArchUnit, or a short grep script.
-- **Limits that only tighten:** complexity, function and file length, duplication.
-- **Read by risk.** Always read:
-  - public interfaces and data models;
-  - auth and secrets;
-  - migrations and deletions;
-  - concurrency;
-  - money and personal data;
-  - any change to tests, thresholds or CI.
-- **Protect the gates:** `CODEOWNERS` on tests and CI, branch protection, a hook that blocks edits to the limits file.
-- **Record significant decisions:** context, decision, consequences.
 
 ## Prompts
 
@@ -180,6 +134,54 @@ Every request resends the whole conversation.
 - **Background work spends while you're away:** `/loop`, goals and subagents. `/usage` shows where it goes.
 
 *Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Prompt caching](https://code.claude.com/docs/en/prompt-caching).*
+
+## Run it like a project
+
+With an agent doing the typing, most of your job is project management: set scope, break down the work, decide, manage risk, accept results.
+
+| Practice | In an agentic project | Where |
+|---|---|---|
+| Scope | What's in, what's out, what done means | `SPEC.md`, top of `CLAUDE.md` |
+| Work breakdown | Milestones small enough to finish and verify in one session, each with a verdict | `ROADMAP.md` |
+| Acceptance | A check that prints PASS/FAIL; you accept on evidence | Verdict tools, PR template |
+| Roles | You decide scope, priority and anything irreversible; the agent does and proposes | `CLAUDE.md`, `LOOP.md` |
+| Change control | Settled decisions stay settled; changes to checks get their own commit | Decision log, `CODEOWNERS` |
+| Risks | Known risks with a response; questions the agent must not decide | `ROADMAP.md`, `CLAUDE.md` |
+| Status | Verdicts, changes, blockers, next step | `STATE.md` |
+| Escalation | Blocked work goes to you with options and a recommendation | "Waits on you" in `STATE.md` |
+| Budget | Token and turn limits per task or run | `--max-budget-usd`, `--max-turns`, `/usage` |
+| Lessons learned | A mistake seen twice becomes a rule or a check | `CLAUDE.md`, hooks |
+
+**Let the agent draft; you decide.** Claude can draft the work breakdown, a risk register ("what here is most likely to break, and how would we know?"), estimates, status from `git log`, and retrospectives. You set priorities, decide scope, and accept the work.
+
+**Work in small batches:** one milestone at a time, each verified and merged before the next.
+
+## You own what you ship
+
+Agents write the code. The person who approves a push owns it, as if they had typed it.
+
+- **You don't have to read every line.** You do have to own the checks the code must pass, and answer for what they let through.
+- **Your part:** approve the spec and the definition of done, own every change to the checks, read the code where a passing check proves little ([Quality gates](#quality-gates-you-own)), and sign off on anything irreversible.
+- **Write it into the repo:** one line in `CLAUDE.md` ("the owner approves every push; show evidence, not claims") and a pull request template with a sign-off.
+- **If you can't explain a change, don't merge it.**
+
+## Quality gates you own
+
+Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.
+
+- **Mutation testing:** a tool deliberately breaks the code and expects a test to fail; changes that survive reveal weak tests. High coverage with weak assertions is easy to produce. Tools: mutmut, Stryker, PIT, cargo-mutants.
+- **Acceptance tests** you write or approve, readable by a non-programmer.
+- **Architecture rules in CI,** such as "core never imports ui". Tools: import-linter, dependency-cruiser, ArchUnit, or a short grep script.
+- **Limits that only tighten:** complexity, function and file length, duplication.
+- **Read by risk.** Always read:
+  - public interfaces and data models;
+  - auth and secrets;
+  - migrations and deletions;
+  - concurrency;
+  - money and personal data;
+  - any change to tests, thresholds or CI.
+- **Protect the gates:** `CODEOWNERS` on tests and CI, branch protection, a hook that blocks edits to the limits file.
+- **Record significant decisions:** context, decision, consequences.
 
 ## Subagents
 

@@ -331,6 +331,9 @@ h1 a { color: inherit; text-decoration: none; }
 nav { font-family: Verdana, Arial, sans-serif; font-size: 0.8rem; padding: 0.4rem 0; }
 nav a, nav b { margin-right: 0.9rem; white-space: nowrap; }
 nav b { color: #d4d4d4; }
+.filters { font-family: Verdana, Arial, sans-serif; font-size: 0.8rem; color: #888; margin: 0.3rem 0 0.6rem; }
+.filters b { color: #d4d4d4; }
+body.light .filters b { color: #2c2c2c; }
 h2 { font-size: 0.85rem; font-family: Verdana, Arial, sans-serif; text-transform: uppercase;
   letter-spacing: 0.05em; color: #888; margin: 1.2rem 0 0.2rem; border-bottom: 1px solid #444; }
 .item { padding: 0.55rem 0; border-bottom: 1px solid #333; }
@@ -432,14 +435,19 @@ def render_item(it):
     return "\n".join(out)
 
 
-def nav_html(current, tags):
+def nav_html(current):
+    """Site sections only. Feed filters live on the feed pages (filters_html)."""
     def link(href, label, key):
         return '<b>%s</b>' % e(label) if key == current else '<a href="%s">%s</a>' % (e(href), e(label))
-    nav = [link("playbook.html", "playbook", "playbook"), link("index.html", "feed", "all")]
-    nav += [link(t + ".html", t, t) for t in tags]
-    nav.append('<a href="feed.xml">rss</a>')
-    nav.append('<a href="%s">contribute</a>' % e(REPO_URL))
-    return "\n".join(nav)
+    return "\n".join([link("index.html", "Playbook", "playbook"), link("feed.html", "Feed", "feed"),
+                      '<a href="feed.xml">RSS</a>', '<a href="%s">GitHub</a>' % e(REPO_URL)])
+
+
+def filters_html(current, tags):
+    opts = [("feed.html", "all", "all")] + [(t + ".html", t, t) for t in tags]
+    links = ['<b>%s</b>' % e(label) if key == current else '<a href="%s">%s</a>' % (e(href), e(label))
+             for href, label, key in opts]
+    return '<p class="filters">Show: %s</p>' % " &middot; ".join(links)
 
 
 def shell(title, meta, nav, main, footer):
@@ -475,7 +483,7 @@ def shell(title, meta, nav, main, footer):
 
 
 def feed_page(title_suffix, current, tags, items, health, sources, updated):
-    body, last_day = [], None
+    body, last_day = [filters_html(current, tags)], None
     for it in items:
         label = day_label(from_iso(it["published"]))
         if label != last_day:
@@ -502,9 +510,9 @@ def feed_page(title_suffix, current, tags, items, health, sources, updated):
               'in a pull request; CI checks that it works. Broken sources open an issue automatically.</p>'
               % ("\n".join(rows), e(REPO_URL)))
     meta = ("Claude Code news, releases and tips from %d sources. Checked every 2 hours; last change %s UTC. "
-            'The <a href="playbook.html">playbook</a> is reviewed against it.' % (len(sources), e(updated)))
-    title = SITE_TITLE + (" — " + title_suffix if title_suffix else " — feed")
-    return shell(title, meta, nav_html(current, tags), "\n".join(body), footer)
+            'The <a href="index.html">playbook</a> is reviewed against it.' % (len(sources), e(updated)))
+    title = SITE_TITLE + " — feed" + (": " + title_suffix if title_suffix else "")
+    return shell(title, meta, nav_html("feed"), "\n".join(body), footer)
 
 
 # ---------------------------------------------------------------- markdown (just what the playbook uses)
@@ -643,12 +651,20 @@ def playbook_page(tags, reviewed):
     if toc and cut > 0:  # contents after the intro, before the first section
         body = body[:cut] + '<p class="toc"><b>Contents:</b> %s</p>\n' % " &middot; ".join(toc) + body[cut:]
     meta = ("How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person. "
-            'Reviewed against the <a href="index.html">feed</a> through %s.' % e(reviewed or "not yet"))
+            'Reviewed against the <a href="feed.html">feed</a> through %s.' % e(reviewed or "not yet"))
     footer = ('<p class="note">Edit <a href="%(r)s/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. '
               'Starter files: <a href="%(r)s/tree/main/playbook/templates">templates</a>. '
               'Setup instructions for Claude: <a href="%(r)s/blob/main/playbook/SETUP.md">SETUP.md</a>.</p>'
               % {"r": e(REPO_URL)})
-    return shell(SITE_TITLE + " — playbook", meta, nav_html("playbook", tags), body, footer)
+    return shell(SITE_TITLE, meta, nav_html("playbook"), body, footer)
+
+
+# playbook.html was the playbook's first address; keep shared links working (meta refresh works everywhere)
+REDIRECT = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Moved</title>
+<meta http-equiv="refresh" content="0; url=index.html"><link rel="canonical" href="index.html"></head>
+<body><p>The playbook is now at <a href="index.html">the site's front page</a>.</p></body></html>
+"""
 
 
 def rss(items, updated):
@@ -683,14 +699,15 @@ def render_site(store, health, sources, updated):
         if s["tag"] not in tags:
             tags.append(s["tag"])
     label = updated.strftime("%Y-%m-%d %H:%M")
-    write(os.path.join(SITE_DIR, "index.html"), feed_page("", "all", tags, items, health, sources, label))
+    write(os.path.join(SITE_DIR, "index.html"), playbook_page(tags, read_reviewed()))
+    write(os.path.join(SITE_DIR, "playbook.html"), REDIRECT)
+    write(os.path.join(SITE_DIR, "feed.html"), feed_page("", "all", tags, items, health, sources, label))
     for t in tags:
         write(os.path.join(SITE_DIR, t + ".html"),
               feed_page(t, t, tags, [i for i in items if i["tag"] == t], health, sources, label))
-    write(os.path.join(SITE_DIR, "playbook.html"), playbook_page(tags, read_reviewed()))
     write(os.path.join(SITE_DIR, "feed.xml"), rss(items, updated))
     write(os.path.join(SITE_DIR, ".nojekyll"), "")
-    keep = {"index.html", "playbook.html"} | {t + ".html" for t in tags}
+    keep = {"index.html", "playbook.html", "feed.html"} | {t + ".html" for t in tags}
     for name in os.listdir(SITE_DIR):  # drop pages of tags that no longer exist
         if name.endswith(".html") and name not in keep:
             os.remove(os.path.join(SITE_DIR, name))

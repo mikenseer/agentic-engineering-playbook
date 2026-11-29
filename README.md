@@ -4,7 +4,7 @@ One place to learn how to set up and run an agentic coding project properly with
 
 The principle underneath: agents write the code, and whoever approves a push owns it. Everything here is meant to make that ownership practical.
 
-**Read it:** [the playbook](https://mikenseer.github.io/agentic-engineering-playbook/playbook.html) · [the feed](https://mikenseer.github.io/agentic-engineering-playbook/) · [RSS](https://mikenseer.github.io/agentic-engineering-playbook/feed.xml)
+**Read it:** [the playbook](https://mikenseer.github.io/agentic-engineering-playbook/) · [the feed](https://mikenseer.github.io/agentic-engineering-playbook/feed.html) · [RSS](https://mikenseer.github.io/agentic-engineering-playbook/feed.xml)
 
 ## Use it in a new project
 

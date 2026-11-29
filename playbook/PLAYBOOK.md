@@ -232,4 +232,4 @@ When work moves to another session, machine or person, write a self-contained ha
 
 ## How this stays current
 
-This page is reviewed against the [feed](../index.html). A review round reads what arrived since the last review, changes the playbook only when practice changes, cites the source, and cuts advice that no longer holds.
+This page is reviewed against the [feed](../feed.html). A review round reads what arrived since the last review, changes the playbook only when practice changes, cites the source, and cuts advice that no longer holds.

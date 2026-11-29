@@ -1,6 +1,6 @@
 # Agentic Engineering Playbook
 
-A playbook for Claude Code workflows (`playbook/`) kept current by a feed. `build.py` (stdlib Python, one file) reads `feeds.txt`, fetches every feed, merges items into `data/items.json` (keyed by normalised URL, so one story from two sources is one item), and writes `docs/`: the feed pages, `playbook.html` rendered from `playbook/PLAYBOOK.md`, and `feed.xml`. A GitHub Action runs it every 2 hours and commits what changed; Pages serves `docs/`.
+A playbook for Claude Code workflows (`playbook/`) kept current by a feed. `build.py` (stdlib Python, one file) reads `feeds.txt`, fetches every feed, merges items into `data/items.json` (keyed by normalised URL, so one story from two sources is one item), and writes `docs/`: `index.html` (the playbook, rendered from `playbook/PLAYBOOK.md`), `feed.html` plus one filtered page per tag, and `feed.xml`. A GitHub Action runs it every 2 hours and commits what changed; Pages serves `docs/`.
 
 This repo should follow its own playbook. If a rule here contradicts `PLAYBOOK.md`, fix one of them.
 

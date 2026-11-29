@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agentic Engineering Playbook — feed</title>
+<title>Agentic Engineering Playbook</title>
 <meta name="description" content="How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person.">
 <link rel="alternate" type="application/rss+xml" title="Agentic Engineering Playbook" href="feed.xml">
 <style>
@@ -18,6 +18,9 @@ h1 a { color: inherit; text-decoration: none; }
 nav { font-family: Verdana, Arial, sans-serif; font-size: 0.8rem; padding: 0.4rem 0; }
 nav a, nav b { margin-right: 0.9rem; white-space: nowrap; }
 nav b { color: #d4d4d4; }
+.filters { font-family: Verdana, Arial, sans-serif; font-size: 0.8rem; color: #888; margin: 0.3rem 0 0.6rem; }
+.filters b { color: #d4d4d4; }
+body.light .filters b { color: #2c2c2c; }
 h2 { font-size: 0.85rem; font-family: Verdana, Arial, sans-serif; text-transform: uppercase;
   letter-spacing: 0.05em; color: #888; margin: 1.2rem 0 0.2rem; border-bottom: 1px solid #444; }
 .item { padding: 0.55rem 0; border-bottom: 1px solid #333; }
@@ -70,312 +73,94 @@ body.light .toc { border-color: #ccc; }
 <body>
 <header>
 <h1><a href="index.html">Agentic Engineering Playbook</a></h1>
-<div class="meta">Claude Code news, releases and tips from 8 sources. Checked every 2 hours; last change 2026-11-29 05:00 UTC. The <a href="playbook.html">playbook</a> is reviewed against it.
+<div class="meta">How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person. Reviewed against the <a href="feed.html">feed</a> through 2026-11-29.
 <button id="theme" style="display:none">light/dark</button></div>
-<nav><a href="playbook.html">playbook</a>
-<b>feed</b>
-<a href="official.html">official</a>
-<a href="releases.html">releases</a>
-<a href="blogs.html">blogs</a>
-<a href="community.html">community</a>
-<a href="feed.xml">rss</a>
-<a href="https://github.com/mikenseer/agentic-engineering-playbook">contribute</a></nav>
+<nav><b>Playbook</b>
+<a href="feed.html">Feed</a>
+<a href="feed.xml">RSS</a>
+<a href="https://github.com/mikenseer/agentic-engineering-playbook">GitHub</a></nav>
 </header>
 <main>
-<h2>Saturday, November 28, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50676390">discussion</a>) &middot; 10:37 UTC</div>
-</div>
-<h2>Thursday, November 26, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://session-vault.dev/">Back up your Claude Code sessions and use them on any machine</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50655243">discussion</a>) &middot; 13:43 UTC</div>
-</div>
-<h2>Wednesday, November 25, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189">Claude Agent SDK (Python) v0.2.189</a>
-<div class="src">Claude Agent SDK (Python) &middot; 02:22 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.189/ pip install claude-agent-sdk==0.2.189</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1">Claude Code GitHub Action v1.0</a>
-<div class="src">Claude Code Action &middot; 01:35 UTC</div>
-<div class="sum">🎉 Claude Code GitHub Action v1.0 - Now Generally Available! We&#x27;re excited to announce the v1.0 release of Claude Code GitHub Action! This major release brings significant improvements in simplicity, flexibility, and power to AI-assisted development workflows. 🚀 What&#x27;s New in…</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290">Claude Code Action v1.0.290</a>
-<div class="src">Claude Code Action &middot; 01:35 UTC</div>
-<div class="sum">What&#x27;s Changed Other changes Restore GITHUB_OUTPUT when the session ends by @mhegazy in #2121 Full Changelog: v1.0.289...v1.0.290</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.332">Claude Code v2.1.332</a>
-<div class="src">Claude Code &middot; 01:32 UTC</div>
-<div class="sum">What&#x27;s changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command&#x27;s inline shell commands as it loads; on 2.1.331 and older, a settings file…</div>
-</div>
-<div class="item">
-<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/migrating-api-to-rust">Migrating our Messages API to Rust</a>
-<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
-<div class="sum">How we migrated our Messages API from Python to Rust.</div>
-</div>
-<h2>Tuesday, November 24, 2026</h2>
-<div class="item">
-<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/">Three LLM inflection points in twelve months</a>
-<div class="src">Simon Willison &middot; 23:02 UTC</div>
-<div class="sum">I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here&#x27;s the video of the talk. In this post I&#x27;m going…</div>
-</div>
-<h2>Monday, November 23, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289">Claude Code Action v1.0.289</a>
-<div class="src">Claude Code Action &middot; 23:54 UTC</div>
-<div class="sum">What&#x27;s Changed Other changes Log text as plain text, and post buffered comments in the run step by @mhegazy in #2122 Full Changelog: v1.0.288...v1.0.289</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288">Claude Code Action v1.0.288 (breaking changes)</a>
-<div class="src">Claude Code Action &middot; 23:05 UTC</div>
-<div class="sum">What&#x27;s Changed ⚠️ Breaking changes Skip pull requests from forks by default by @mhegazy in #2114 Full Changelog: v1.0.287...v1.0.288</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188">Claude Agent SDK (Python) v0.2.188</a>
-<div class="src">Claude Agent SDK (Python) &middot; 22:27 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.188/ pip install claude-agent-sdk==0.2.188</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287">Claude Code Action v1.0.287</a>
-<div class="src">Claude Code Action &middot; 21:37 UTC</div>
-<div class="sum">What&#x27;s Changed Other changes Stop the session and revoke the app token when a run is cancelled by @mhegazy in #2112 Full Changelog: v1.0.286...v1.0.287</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331">Claude Code v2.1.331</a>
-<div class="src">Claude Code &middot; 21:34 UTC</div>
-<div class="sum">What&#x27;s changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud&#x27;s Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a…</div>
-</div>
-<h2>Friday, November 20, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187">Claude Agent SDK (Python) v0.2.187</a>
-<div class="src">Claude Agent SDK (Python) &middot; 23:28 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.187/ pip install claude-agent-sdk==0.2.187</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286">Claude Code Action v1.0.286</a>
-<div class="src">Claude Code Action &middot; 22:41 UTC</div>
-<div class="sum">Full Changelog: v1.0.285...v1.0.286</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285">Claude Code Action v1.0.285</a>
-<div class="src">Claude Code Action &middot; 22:39 UTC</div>
-<div class="sum">What&#x27;s Changed Other changes Use the base branch&#x27;s version of files that the workflow&#x27;s inputs name by @mhegazy in #2099 Full Changelog: v1.0.284...v1.0.285</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330">Claude Code v2.1.330</a>
-<div class="src">Claude Code &middot; 22:32 UTC</div>
-<div class="sum">What&#x27;s changed Added sign-in to organizations managed in Anthropic&#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&#x27;s settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP…</div>
-</div>
-<div class="item">
-<span class="tag t-blogs">blogs</span><a class="title" href="https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/">[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T</a>
-<div class="src">Latent Space &middot; 07:12 UTC</div>
-<div class="sum">November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.</div>
-</div>
-<h2>Thursday, November 19, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.186">Claude Agent SDK (Python) v0.2.186</a>
-<div class="src">Claude Agent SDK (Python) &middot; 23:01 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.186/ pip install claude-agent-sdk==0.2.186</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284">Claude Code Action v1.0.284</a>
-<div class="src">Claude Code Action &middot; 22:17 UTC</div>
-<div class="sum">Full Changelog: v1.0.283...v1.0.284</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329">Claude Code v2.1.329</a>
-<div class="src">Claude Code &middot; 22:14 UTC</div>
-<div class="sum">What&#x27;s changed Added a trust dialog warning that says where a folder&#x27;s hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session&#x27;s scheduled tasks, /loop wakeups, the…</div>
-</div>
-<div class="item">
-<span class="tag t-blogs">blogs</span><a class="title" href="https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/">[AINews] Gemini 4 Neon: GDM&#x27;s Opus/Sol Contender</a>
-<div class="src">Latent Space &middot; 07:07 UTC</div>
-<div class="sum">November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.185">Claude Agent SDK (Python) v0.2.185</a>
-<div class="src">Claude Agent SDK (Python) &middot; 02:13 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.185/ pip install claude-agent-sdk==0.2.185</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.283">Claude Code Action v1.0.283</a>
-<div class="src">Claude Code Action &middot; 01:17 UTC</div>
-<div class="sum">Full Changelog: v1.0.282...v1.0.283</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.328">Claude Code v2.1.328</a>
-<div class="src">Claude Code &middot; 01:14 UTC</div>
-<div class="sum">What&#x27;s changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud&#x27;s Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added &quot;onFailure&quot;: &quot;block&quot; for mcp_tool hooks, as for command…</div>
-</div>
-<h2>Wednesday, November 18, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282">Claude Code Action v1.0.282</a>
-<div class="src">Claude Code Action &middot; 16:50 UTC</div>
-<div class="sum">What&#x27;s Changed Other changes Send Bun commands in claude.yml to the safety review by @mhegazy in #2096 Remove the unused prepare entrypoint by @mhegazy in #2097 Keep prompt runs to the actor&#x27;s own comments and the step&#x27;s output files in place by @mhegazy in #2098 Full Changelog…</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184">Claude Agent SDK (Python) v0.2.184</a>
-<div class="src">Claude Agent SDK (Python) &middot; 00:30 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.184/ pip install claude-agent-sdk==0.2.184</div>
-</div>
-<h2>Tuesday, November 17, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.327">Claude Code v2.1.327</a>
-<div class="src">Claude Code &middot; 23:17 UTC</div>
-<div class="sum">What&#x27;s changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json &lt;name&gt; - to read the server&#x27;s JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added a line when a resumed session&#x27;s…</div>
-</div>
-<div class="item">
-<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/">External sandboxes for coding agents</a>
-<div class="src">Simon Willison &middot; 22:52 UTC</div>
-<div class="sum">External sandboxes for coding agents I&#x27;ve been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a…</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/">How the Claude Code team thinks about verification</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50529612">discussion</a>) &middot; 10:20 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://github.com/localixai/tokendoctor">Tokendoctor – See what your Claude Code use overpays</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50526584">discussion</a>) &middot; 02:19 UTC</div>
-</div>
-<h2>Monday, November 16, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183">Claude Agent SDK (Python) v0.2.183</a>
-<div class="src">Claude Agent SDK (Python) &middot; 23:06 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.183/ pip install claude-agent-sdk==0.2.183</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.326">Claude Code v2.1.326</a>
-<div class="src">Claude Code &middot; 22:11 UTC</div>
-<div class="sum">What&#x27;s changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn&#x27;t look like…</div>
-</div>
-<h2>Saturday, November 14, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://claude.com/resources/articles/projects-redesigned">Anthropic upgrades Claude Code Projects to run parallel AI workers</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50492141">discussion</a>) &middot; 00:28 UTC</div>
-</div>
-<h2>Friday, November 13, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182">Claude Agent SDK (Python) v0.2.182</a>
-<div class="src">Claude Agent SDK (Python) &middot; 21:44 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.182/ pip install claude-agent-sdk==0.2.182</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.325">Claude Code v2.1.325</a>
-<div class="src">Claude Code &middot; 20:40 UTC</div>
-<div class="sum">What&#x27;s changed Fixed a security issue in how zstd-compressed responses are decoded Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook Added a line under the error shown when…</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://status.claude.com/incidents/nn11wk485zfn">Elevated errors on claude.ai, Claude Code, and platform.claude.com</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50481187">discussion</a>) &middot; 10:18 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://news.ycombinator.com/item?id=50480909">Tell HN: Claude Code Is Down</a>
-<div class="src">Hacker News &middot; 09:51 UTC</div>
-<div class="sum">Comments URL: https://news.ycombinator.com/item?id=50480909 Points: 37 # Comments: 21</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://github.com/anthropics/claude-code/issues/109446">Anthropic carelessly killed a Claude Code feature users built on, no warning</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50477704">discussion</a>) &middot; 03:13 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/building-strong-safety-evaluations">Building strong safety evaluations</a>
-<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
-<div class="sum">Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</div>
-</div>
-<h2>Thursday, November 12, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181">Claude Agent SDK (Python) v0.2.181</a>
-<div class="src">Claude Agent SDK (Python) &middot; 23:11 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.181/ pip install claude-agent-sdk==0.2.181</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.323">Claude Code v2.1.323</a>
-<div class="src">Claude Code &middot; 22:12 UTC</div>
-<div class="sum">What&#x27;s changed Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization Added engines[&quot;claude-code&quot;] to plugin.json: plugins outside their…</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://www.youtube.com/watch?v=WPj3aQ-xxpI">Claude Code and Codex reverse engineered my 1994 Jeep&#x27;s ECU over a $3 Arduino [video]</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50463399">discussion</a>) &middot; 05:29 UTC</div>
-</div>
-<h2>Tuesday, November 10, 2026</h2>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.322">Claude Code v2.1.322</a>
-<div class="src">Claude Code &middot; 02:29 UTC</div>
-<div class="sum">What&#x27;s changed Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it</div>
-</div>
-<h2>Monday, November 9, 2026</h2>
-<div class="item">
-<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/">Locating the source of a mysterious beep with Claude</a>
-<div class="src">Simon Willison &middot; 23:57 UTC</div>
-<div class="sum">Our house has a box room, full of boxes that we still haven&#x27;t unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was…</div>
-</div>
-<div class="item">
-<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180">Claude Agent SDK (Python) v0.2.180</a>
-<div class="src">Claude Agent SDK (Python) &middot; 20:09 UTC</div>
-<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.180/ pip install claude-agent-sdk==0.2.180</div>
-</div>
-<div class="item">
-<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Introducing Claude Fable 5.2 and Claude Mythos 5.2</a>
-<div class="src">Anthropic News &middot; 00:00 UTC</div>
-<div class="sum">Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</div>
-</div>
-<h2>Sunday, November 8, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers">Goldman Sachs is pulling Claude Code from its bankers and traders</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50415628">discussion</a>) &middot; 18:16 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://github.com/sshah03/recalc">Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50413970">discussion</a>) &middot; 15:12 UTC</div>
-<div class="sum">I built this because it was useful for me when building evals/benchmarks, and I decided to put it up for free for others. The goal was quite simple, make it easy to use a lead claude code / codex session in a panel on the side, while allowing every cell to also be a terminal…</div>
-</div>
-<h2>Saturday, November 7, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again">Claude Code&#x27;s &quot;Don&#x27;t Ask Again&quot; exposes passwords in 1,122 public GitHub files</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50407882">discussion</a>) &middot; 20:45 UTC</div>
-</div>
-<h2>Friday, November 6, 2026</h2>
-<div class="item">
-<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/components-of-agent-memory">The components of agent memory</a>
-<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
-<div class="sum">For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</div>
-</div>
-<h2>Thursday, November 5, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://github.com/anthropics/claude-code/issues/107757">Claude Code sends your email address to websites</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50385272">discussion</a>) &middot; 22:17 UTC</div>
-</div>
-<h2>Friday, October 30, 2026</h2>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://cyberplace.social/@GossiTheDog/117528831681803563">Backdoors in official Claude Code extensions</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50302334">discussion</a>) &middot; 11:05 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2">Claude Code VS Code extension with backdoor released on Cursor marketplace</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50301983">discussion</a>) &middot; 10:22 UTC</div>
-</div>
-<div class="item">
-<span class="tag t-community">community</span><a class="title" href="https://phorion.io/blog/offical-claude-code-vsx-compromise/">Backdoor in Claude Code for VS Code extension on the Cursor Marketplace</a>
-<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50300683">discussion</a>) &middot; 07:09 UTC</div>
-<div class="sum">https://cursor.com/blog/claude-code-extension-security-notic... Comments URL: https://news.ycombinator.com/item?id=50300683 Points: 1014 # Comments: 553</div>
-</div>
+<p>How to set up and run an agentic coding project properly with Claude Code, in one place: project files, planning, verification, quality gates, prompts, cost, and unattended runs. Fast, verified, and owned by a person.</p>
+<p><b>Set up a project:</b> paste this into Claude Code from the project folder.</p>
+<pre><code>Read https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/SETUP.md
+and set this project up the way it describes. Interview me first about anything you can't
+learn from the repo.</code></pre>
+<p class="toc"><b>Contents:</b> <a href="#you-own-what-you-ship">You own what you ship</a> &middot; <a href="#the-files">The files</a> &middot; <a href="#keep-claude-md-lean">Keep CLAUDE.md lean</a> &middot; <a href="#keep-a-state-md">Keep a STATE.md</a> &middot; <a href="#run-it-like-a-project">Run it like a project</a> &middot; <a href="#plan-before-code">Plan before code</a> &middot; <a href="#verdicts-tests-and-iteration-speed">Verdicts: tests and iteration speed</a> &middot; <a href="#quality-gates-you-own">Quality gates you own</a> &middot; <a href="#prompts">Prompts</a> &middot; <a href="#tokens-and-context">Tokens and context</a> &middot; <a href="#subagents">Subagents</a> &middot; <a href="#working-unattended">Working unattended</a> &middot; <a href="#rules-vs-guarantees">Rules vs guarantees</a> &middot; <a href="#handoffs">Handoffs</a> &middot; <a href="#how-this-stays-current">How this stays current</a></p>
+<h2 id="you-own-what-you-ship" class="md">You own what you ship</h2>
+<p>Agents write the code. The person who approves a push owns it, as if they had typed it.</p>
+<ul><li><b>You don't have to read every line.</b> You do have to own the checks the code must pass, and answer for what they let through.</li><li><b>Your part:</b> approve the spec and the definition of done, own every change to the checks, read the code where a passing check proves little (<a href="#quality-gates-you-own">Quality gates</a>), and sign off on anything irreversible.</li><li><b>Write it into the repo:</b> one line in <code>CLAUDE.md</code> ("the owner approves every push; show evidence, not claims") and a pull request template with a sign-off.</li><li><b>If you can't explain a change, don't merge it.</b></li></ul>
+<h2 id="the-files" class="md">The files</h2>
+<table class="md"><tr><th>File</th><th>Holds</th><th>Changes</th></tr><tr><td><code>CLAUDE.md</code></td><td>Rules for every session: commands, traps, decisions not visible in the code</td><td>Rarely; prune it</td></tr><tr><td><code>STATE.md</code></td><td>Where things stand: verdicts with numbers, what changed, what waits on you, what's next</td><td>Rewritten whole each session</td></tr><tr><td><code>ROADMAP.md</code></td><td>Scope, milestones with verdicts, risks, decision log</td><td>When the plan changes</td></tr><tr><td><code>LOOP.md</code></td><td>Rules for unattended runs: pick, do, verify, record, stop</td><td>When a round goes wrong</td></tr></table>
+<p>Specs, design notes and runbooks go in <code>docs/</code> and are linked, not pasted. Repeated procedures become skills. Starter versions: <a href="https://github.com/mikenseer/agentic-engineering-playbook/tree/main/playbook/templates"><code>templates/</code></a>.</p>
+<h2 id="keep-claude-md-lean" class="md">Keep CLAUDE.md lean</h2>
+<p>It loads into every session, so every line costs attention on every task. Include only what Claude can't learn from the repo:</p>
+<ul><li>The exact build, test and lint commands, including how to run one test.</li><li>Where the code misleads: a pattern not to copy, a live directory that looks dead.</li><li>Decisions not visible in the code.</li><li>Mistakes you've corrected twice.</li></ul>
+<p>Leave out anything Claude would find by reading the code, including the file layout.</p>
+<ul><li><b>Give each rule its reason,</b> so Claude can handle cases the rule didn't foresee.</li><li><b>Link to detail:</b> "before touching the renderer, read docs/render.md". Rules for one directory go in <code>.claude/rules/</code> with a <code>paths:</code> filter.</li><li><b>If a rule keeps being ignored,</b> the file is too long or the rule should be a hook. Capital letters won't fix it.</li><li><b>Aim for under 60 lines</b> (the official ceiling is 200). Longer files are followed less reliably, and auto memory loads only the first 200 lines of <code>MEMORY.md</code>.</li><li><b>Add a rule when the same mistake appears twice; delete rules that never fire.</b></li><li>Personal preferences go in a gitignored <code>CLAUDE.local.md</code>.</li></ul>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://code.claude.com/docs/en/memory">Memory</a>, <a href="https://www.anthropic.com/research/components-of-agent-memory">Agent memory research</a>, <a href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/">Claude Code team on verification</a>.</i></p>
+<h2 id="keep-a-state-md" class="md">Keep a STATE.md</h2>
+<p>One screen that lets any session, or you on your phone, pick up after a crash, a <code>/clear</code>, or a move to another machine.</p>
+<ul><li><b>Rewrite it whole each time.</b> History belongs in git.</li><li><b>Numbers, not adjectives:</b> "bench 4.1 ms/tick, budget 5.0, PASS".</li><li><b>List what waits on you,</b> each item with a recommendation, so decisions become yes or no.</li><li><b>Paste verdicts from tool output.</b> Notes written from memory go stale and still get trusted.</li><li><b>State its purpose instead of rigid recording rules.</b> In Anthropic's tests, rigid rules made memory less useful.</li><li><b>Read it at the start of a session and rewrite it at the end.</b> Say so in <code>CLAUDE.md</code>.</li></ul>
+<p>In Anthropic's memory research, one small file rewritten as work progressed did far better than hundreds of separate notes.</p>
+<p><i>Source: <a href="https://www.anthropic.com/research/components-of-agent-memory">Agent memory research</a>.</i></p>
+<h2 id="run-it-like-a-project" class="md">Run it like a project</h2>
+<p>With an agent doing the typing, most of your job is project management: set scope, break down the work, decide, manage risk, accept results.</p>
+<table class="md"><tr><th>Practice</th><th>In an agentic project</th><th>Where</th></tr><tr><td>Scope</td><td>What's in, what's out, what done means</td><td><code>SPEC.md</code>, top of <code>CLAUDE.md</code></td></tr><tr><td>Work breakdown</td><td>Milestones small enough to finish and verify in one session, each with a verdict</td><td><code>ROADMAP.md</code></td></tr><tr><td>Acceptance</td><td>A check that prints PASS/FAIL; you accept on evidence</td><td>Verdict tools, PR template</td></tr><tr><td>Roles</td><td>You decide scope, priority and anything irreversible; the agent does and proposes</td><td><code>CLAUDE.md</code>, <code>LOOP.md</code></td></tr><tr><td>Change control</td><td>Settled decisions stay settled; changes to checks get their own commit</td><td>Decision log, <code>CODEOWNERS</code></td></tr><tr><td>Risks</td><td>Known risks with a response; questions the agent must not decide</td><td><code>ROADMAP.md</code>, <code>CLAUDE.md</code></td></tr><tr><td>Status</td><td>Verdicts, changes, blockers, next step</td><td><code>STATE.md</code></td></tr><tr><td>Escalation</td><td>Blocked work goes to you with options and a recommendation</td><td>"Waits on you" in <code>STATE.md</code></td></tr><tr><td>Budget</td><td>Token and turn limits per task or run</td><td><code>--max-budget-usd</code>, <code>--max-turns</code>, <code>/usage</code></td></tr><tr><td>Lessons learned</td><td>A mistake seen twice becomes a rule or a check</td><td><code>CLAUDE.md</code>, hooks</td></tr></table>
+<p><b>Let the agent draft; you decide.</b> Claude can draft the work breakdown, a risk register ("what here is most likely to break, and how would we know?"), estimates, status from <code>git log</code>, and retrospectives. You set priorities, decide scope, and accept the work.</p>
+<p><b>Work in small batches:</b> one milestone at a time, each verified and merged before the next.</p>
+<h2 id="plan-before-code" class="md">Plan before code</h2>
+<ol><li><b>Get interviewed:</b> "Interview me until you could write the spec, then write SPEC.md." For smaller tasks, "ask me questions before you start" does the same job.</li><li><b>Use plan mode</b> (Shift+Tab). Claude reads and proposes; nothing changes until you approve.</li><li><b>Record decisions and open questions,</b> so new sessions don't reopen the first or quietly decide the second.</li><li><b>Split the work into milestones that each end in a verdict.</b></li><li><b>Build in a fresh session</b> from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.</li></ol>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://code.claude.com/docs/en/common-workflows">Common workflows</a>.</i></p>
+<h2 id="verdicts-tests-and-iteration-speed" class="md">Verdicts: tests and iteration speed</h2>
+<p>A check Claude can run lets it fix its own mistakes: change, run, read, fix.</p>
+<ul><li><b>Every check prints PASS or FAIL with the deciding number:</b> <code>bench: FAIL 7.2 ms/tick (budget 5.0)</code>.</li><li><b>Make state visible without a screen:</b> headless mode, text dumps, screenshots, state hashes.</li><li><b>Keep two tiers:</b> a fast check (seconds, after every change) and a full check (before commit). Put both commands in <code>CLAUDE.md</code>.</li><li><b>Ask for the command and its output,</b> not "tests pass".</li><li><b>Never weaken a test or threshold to get green.</b> Keep thresholds in a file so loosening one is a visible diff.</li><li><b>Fix flaky tests at the cause.</b> Never skip, sleep, or retry.</li><li><b>After three failed attempts at the same check, stop and bring in a person.</b></li><li><b>Enforce must-pass checks</b> with a <code>Stop</code> hook that exits 2 on failure.</li><li><b>Get a fresh review:</b> <code>/code-review</code>, or a read-only subagent comparing the diff to <code>SPEC.md</code>.</li><li><b>A <code>verify</code> skill</b> that runs the app the way a user would catches what unit tests miss.</li></ul>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://code.claude.com/docs/en/hooks">Hooks</a>, <a href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/">Claude Code team on verification</a>.</i></p>
+<h2 id="quality-gates-you-own" class="md">Quality gates you own</h2>
+<p>Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.</p>
+<ul><li><b>Mutation testing:</b> a tool deliberately breaks the code and expects a test to fail; changes that survive reveal weak tests. High coverage with weak assertions is easy to produce. Tools: mutmut, Stryker, PIT, cargo-mutants.</li><li><b>Acceptance tests</b> you write or approve, readable by a non-programmer.</li><li><b>Architecture rules in CI,</b> such as "core never imports ui". Tools: import-linter, dependency-cruiser, ArchUnit, or a short grep script.</li><li><b>Limits that only tighten:</b> complexity, function and file length, duplication.</li><li><b>Read by risk.</b> Always read:
+<ul><li>public interfaces and data models;</li><li>auth and secrets;</li><li>migrations and deletions;</li><li>concurrency;</li><li>money and personal data;</li><li>any change to tests, thresholds or CI.</li></ul></li><li><b>Protect the gates:</b> <code>CODEOWNERS</code> on tests and CI, branch protection, a hook that blocks edits to the limits file.</li><li><b>Record significant decisions:</b> context, decision, consequences.</li></ul>
+<h2 id="prompts" class="md">Prompts</h2>
+<p><b>Say what only you know:</b> the file, the symptom, what "fixed" looks like, your preferred approach, and how much you want ("be ambitious" or "smallest fix"). Paste screenshots of errors and designs. If typing is the bottleneck, dictate: a few minutes of rambling context beats a terse prompt.</p>
+<table class="md"><tr><th>Instead of</th><th>Try</th></tr><tr><td>fix the login bug</td><td>login fails after the session times out; look at token refresh in src/auth/, write a failing test that reproduces it, then fix it</td></tr><tr><td>make it faster</td><td>bench says 7.2 ms/tick against a 5 ms budget; profile step(), fix the top cost, rerun bench</td></tr></table>
+<p><b>Make Claude argue against itself.</b> Claude leans toward agreeing with your plan, so ask for the opposite:</p>
+<ul><li>"Give me five reasons this will fail."</li><li>"Pre-mortem: it's three months from now and this was a mistake. What happened?"</li><li>"What would a senior reviewer reject in this diff?"</li><li>"Argue for the approach we didn't choose."</li><li>"What should I be asking that I'm not?"</li><li>"Which of your claims did you verify, and which are assumptions?"</li></ul>
+<p>Use them before committing to a plan and before merging.</p>
+<p><b>Have Claude rewrite your prompt.</b> For large tasks: "Rewrite this as a precise task: goal, constraints, definition of done, open questions. Don't start." Edit its version, then run it.</p>
+<p><b>Ask for prompts in a code block.</b> Whenever you need a prompt for later (a fresh session, another machine, a subagent), have Claude write it in a code block so you can copy it in one click. Always do this before <code>/clear</code>:</p>
+<pre><code>Write the prompt I should paste after /clear to continue this work, in a code block:
+the goal, current state, next step, and which files to read first.</code></pre>
+<p><b>Effort words don't raise effort.</b> "Think hard" is ordinary text; the effort setting controls depth. Scope words like "be ambitious" still help.</p>
+<p><b>Correct early.</b> Press <code>Esc</code> the moment it drifts. To fix a bad prompt, <code>/rewind</code> (or <code>Esc</code> twice) and edit it, rather than piling corrections on top. After two failed corrections, <code>/clear</code> and paste a better prompt.</p>
+<p><i>Source: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>.</i></p>
+<h2 id="tokens-and-context" class="md">Tokens and context</h2>
+<p>Every request resends the whole conversation.</p>
+<ul><li><b><code>/clear</code> between unrelated tasks,</b> after copying a resume prompt (above).</li><li><b><code>/compact</code> with a focus</b> on long sessions: "keep the API changes and test commands".</li><li><b>Pick the model at the start and keep it.</b> Each model has its own cache, so switching mid-session reprocesses the whole conversation at full price. Change models between sessions instead.</li><li><b>Send long output to a file or a subagent,</b> not into the conversation.</li><li><b>Specific prompts read fewer files.</b></li><li><b>Disable MCP servers you aren't using.</b></li><li><b>Move procedures from <code>CLAUDE.md</code> into skills,</b> which cost one line until used.</li><li><b>Background work spends while you're away:</b> <code>/loop</code>, goals and subagents. <code>/usage</code> shows where it goes.</li></ul>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/costs">Manage costs</a>, <a href="https://code.claude.com/docs/en/prompt-caching">Prompt caching</a>.</i></p>
+<h2 id="subagents" class="md">Subagents</h2>
+<p>A subagent starts with only its brief and returns only a summary. It isn't smarter than the main session. It gives you parallel work, isolation, or an unbiased review, and it spends its own tokens.</p>
+<p><b>Use one for:</b> independent work in parallel; searches or test runs where you only need the conclusion; review by something that didn't write the code; jobs that should have fewer tools.</p>
+<p><b>Skip it for:</b> quick lookups, work you'll redo yourself, and tightly coupled changes.</p>
+<p><b>To spend less:</b></p>
+<ul><li>Set <code>model: haiku</code> for mechanical work.</li><li>Ask for short summaries.</li><li>Brief it fully: goal, what's ruled out, files, scope.</li><li>Give it the question, not your conclusion; it tends to agree.</li><li>Agent teams use about 7x the tokens of a single session. Use them only for large, separable work.</li><li>In Projects (beta), each thread is a full session. Use a cheaper model for workers than for the coordinator.</li></ul>
+<p><b>Parallel sessions:</b> one git worktree and one status file per lane. Lanes coordinate through files, and heavy jobs take a lock.</p>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/sub-agents">Subagents</a>, <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://claude.com/resources/articles/projects-redesigned">Projects</a>.</i></p>
+<h2 id="working-unattended" class="md">Working unattended</h2>
+<p><code>/loop</code> repeats a prompt in a session, <code>/schedule</code> runs in the cloud, and <code>claude -p</code> runs from a script. Before leaving any of them alone, answer:</p>
+<ol><li>What does done look like?</li><li>How does it check its work?</li><li>What may it touch?</li><li>What stops it? (<code>--max-turns</code>, <code>--max-budget-usd</code>, a round limit)</li><li>Where do results go, and who approves them?</li></ol>
+<p><code>LOOP.md</code> records the answers, so the prompt is just <code>/loop do one round per LOOP.md</code>. Each round picks one item, does it, verifies it, commits, and updates <code>STATE.md</code>. Blocked items go to "Waits on you". Start loops in a fresh session.</p>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://code.claude.com/docs/en/headless">Headless</a>.</i></p>
+<h2 id="rules-vs-guarantees" class="md">Rules vs guarantees</h2>
+<p>Prompts, <code>CLAUDE.md</code> and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced every time.</p>
+<ul><li><b>If something must always or never happen,</b> make it a hook or a deny rule.</li><li><b>If it's a preference,</b> write it down and let Claude judge.</li><li><b>Skills with side effects</b> (release, deploy) get <code>disable-model-invocation: true</code> so only you can start them.</li><li><b>"Don't ask again" can save the approved command, including any secret in it,</b> to <code>.claude/settings.local.json</code>. Keep that file gitignored and pass secrets through environment variables.</li></ul>
+<p><i>Sources: <a href="https://code.claude.com/docs/en/best-practices">Best practices</a>, <a href="https://code.claude.com/docs/en/skills">Skills</a>, <a href="https://code.claude.com/docs/en/hooks">Hooks</a>, <a href="https://code.claude.com/docs/en/settings">Settings</a>, <a href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again">Apiiro on leaked secrets</a>.</i></p>
+<h2 id="handoffs" class="md">Handoffs</h2>
+<p>When work moves to another session, machine or person, write a self-contained handoff: goal, decisions, rules, open questions, first steps, and a copyable first prompt. Name the living plan and which document wins if they disagree.</p>
+<h2 id="how-this-stays-current" class="md">How this stays current</h2>
+<p>This page is reviewed against the <a href="feed.html">feed</a>. A review round reads what arrived since the last review, changes the playbook only when practice changes, cites the source, and cuts advice that no longer holds.</p>
 </main>
 <footer>
-<h2 id="sources">Sources</h2>
-<table><tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml">Anthropic News</a> <span class="note">(filtered: claude code|agent|skill|developer|introducing claude)</span></td><td><span class="ok">ok</span></td></tr>
-<tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml">Anthropic Engineering</a></td><td><span class="ok">ok</span></td></tr>
-<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code/releases.atom">Claude Code</a></td><td><span class="ok">ok</span></td></tr>
-<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code-action/releases.atom">Claude Code Action</a></td><td><span class="ok">ok</span></td></tr>
-<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-agent-sdk-python/releases.atom">Claude Agent SDK (Python)</a></td><td><span class="ok">ok</span></td></tr>
-<tr><td>blogs</td><td><a href="https://simonwillison.net/tags/claude-code.atom">Simon Willison</a></td><td><span class="ok">ok</span></td></tr>
-<tr><td>blogs</td><td><a href="https://www.latent.space/feed">Latent Space</a> <span class="note">(filtered: claude|anthropic)</span></td><td><span class="ok">ok</span></td></tr>
-<tr><td>community</td><td><a href="https://hnrss.org/newest?q=claude+code&amp;points=20">Hacker News</a></td><td><span class="bad">failing since 2026-11-29</span></td></tr></table>
-<p class="note">Know a good source? Add one line to <a href="https://github.com/mikenseer/agentic-engineering-playbook/blob/main/feeds.txt">feeds.txt</a> in a pull request; CI checks that it works. Broken sources open an issue automatically.</p>
+<p class="note">Edit <a href="https://github.com/mikenseer/agentic-engineering-playbook/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. Starter files: <a href="https://github.com/mikenseer/agentic-engineering-playbook/tree/main/playbook/templates">templates</a>. Setup instructions for Claude: <a href="https://github.com/mikenseer/agentic-engineering-playbook/blob/main/playbook/SETUP.md">SETUP.md</a>.</p>
 <p class="note">An unofficial community project, not affiliated with Anthropic.</p>
 </footer>
 <script>

@@ -1,14 +1,31 @@
-# The Claude Code Playbook
+# Agentic Engineering Playbook
 
-How to set up a project so Claude Code works fast, checks its own work, and doesn't burn tokens. Short on purpose: each section is the rule, why it holds, and where it came from.
+How to build software with Claude Code like an engineer: fast, verified, and owned by a person. Short on purpose; each section gives the rule, why it holds, and where it came from.
 
 **Use it in a new project:** paste this into Claude Code from the project folder.
 
 ```text
-Read https://raw.githubusercontent.com/mikenseer/claude-code-playbook/main/playbook/SETUP.md
+Read https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/SETUP.md
 and set this project up the way it describes. Interview me first about anything you can't
 learn from the repo.
 ```
+
+## You own what you ship
+
+This isn't vibe coding. Agents write the code, but the person who approves a merge or a push owns it, as if they'd typed it themselves. Everything below exists to make that ownership real, not nominal.
+
+- **Owning doesn't mean reading every line.** Robert C. Martin has said he no longer reads his agents' code. Instead he hems it in with tests, mutation testing, coverage, and complexity and dependency checks. The usual objection is the right one: who checks the constraints? You do. You own the gates, and you answer for what they let through.
+- **Your part:**
+  - approve the spec and the definition of done;
+  - own the checks and every change to them;
+  - read the parts where a passing check proves little ([Quality gates](#quality-gates-you-own));
+  - sign off on anything irreversible.
+
+  Claude does the rest, fast.
+- **Write it into the repo:** one line in `CLAUDE.md` ("the owner approves every push; show evidence, not claims") and a pull request template the approver fills in.
+- **If you can't explain a change to a reviewer, don't merge it.** "The AI wrote it" isn't an answer in a postmortem.
+
+*Sources: [Coverage of Martin's no-review approach and the debate](https://startupfortune.com/uncle-bob-martin-says-he-no-longer-reads-ai-generated-code-and-the-developer-world-is-split/) (secondhand; the original post wasn't found).*
 
 ## The three files
 
@@ -87,6 +104,24 @@ Claude stops when the work looks done. Give it something that comes back pass or
 
 *Sources: [Best practices: give Claude a check](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [How the Claude Code team thinks about verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/).*
 
+## Quality gates you own
+
+Tests say the code does what the tests check. They don't say the tests check much, or that the design will survive the next fifty agent edits. Agents write code faster than anyone can review it line by line, so architecture and quality have to be checks, too.
+
+- **Test the tests with mutation testing.** It changes the code on purpose (flips a `<`, deletes a line) and expects a test to fail. Surviving mutants show what your suite doesn't really check. Coverage alone can't tell you this: an agent can reach 100% coverage with tests that assert nothing. Tools: mutmut (Python), Stryker (JS/TS, C#), PIT (Java), cargo-mutants (Rust).
+- **Acceptance tests in the problem's own language.** Scenarios a non-programmer could read (Gherkin, or a plain table of input and expected output), written or approved by you. This is the spec, in executable form.
+- **Architecture as a check.** Layer rules ("core never imports ui", "no floats in sim/", "only db/ talks to the database") enforced in CI, not hoped for. Tools: import-linter (Python), dependency-cruiser (JS/TS), ArchUnit (Java). Or a ten-line grep script that fails the build.
+- **Limits that only ratchet down:** cyclomatic complexity, function and file length, duplication. Agents tend to grow files and copy code instead of extracting it. Keep the limits in a file the check reads, so loosening one shows up as a diff you have to approve.
+- **Read by risk, not by volume.** Read every line of the code where a passing check proves little:
+  - public interfaces and data models (expensive to change later);
+  - auth, permissions, and secrets;
+  - migrations and anything that deletes;
+  - concurrency;
+  - money and personal data;
+  - **any change to the checks themselves**: tests, thresholds, CI config. An agent stuck on red will "fix" the check if it can.
+- **Protect the gates mechanically.** A `CODEOWNERS` entry on tests, thresholds, and CI so changes need your review; branch protection so nothing merges red; a hook that blocks edits to the limits file.
+- **Record decisions as you make them.** One short decision record per significant choice (context, decision, consequences). Next month, neither you nor the agent will remember why.
+
 ## Prompts
 
 **Be specific about what only you know:** the file, the symptom, what "fixed" looks like, which of two approaches you prefer, and how much you want ("be ambitious: empty states, errors, keyboard nav" vs "smallest fix").
@@ -105,6 +140,7 @@ Claude stops when the work looks done. Give it something that comes back pass or
 - Never weaken, skip, or delete a test to make it pass.
 - Don't claim done without running the check and showing the output.
 - Don't decide anything on the open-questions list.
+- Don't change tests, thresholds, or CI config in the same change as the code they check.
 
 Keep this list short and real. Ten speculative don'ts dilute the three that matter. A positive form often works better ("change only files under src/auth/").
 

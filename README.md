@@ -1,15 +1,17 @@
-# Claude Code Playbook
+# Agentic Engineering Playbook
 
-How to set up projects so Claude Code works fast, checks its own work, and doesn't burn tokens. The playbook is kept current by a feed of Claude Code news, releases and tips, which is published here too.
+How to build software with Claude Code like an engineer: fast, verified, and owned by a person.
 
-**Read it:** [the playbook](https://mikenseer.github.io/claude-code-playbook/playbook.html) · [the feed](https://mikenseer.github.io/claude-code-playbook/) · [RSS](https://mikenseer.github.io/claude-code-playbook/feed.xml)
+**This isn't vibe coding.** Agents write the code, but whoever approves a push owns it. This repo gathers the practices and tools that make that ownership real: specs and plans before code, checks that print a verdict, quality gates for architecture and test strength, lean project instructions, and token-aware use of agents. A feed of Claude Code news, releases and tips keeps it current, and that feed is published here too.
+
+**Read it:** [the playbook](https://mikenseer.github.io/agentic-engineering-playbook/playbook.html) · [the feed](https://mikenseer.github.io/agentic-engineering-playbook/) · [RSS](https://mikenseer.github.io/agentic-engineering-playbook/feed.xml)
 
 ## Use it in a new project
 
 Paste this into Claude Code from the project folder:
 
 ```text
-Read https://raw.githubusercontent.com/mikenseer/claude-code-playbook/main/playbook/SETUP.md
+Read https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/SETUP.md
 and set this project up the way it describes. Interview me first about anything you can't
 learn from the repo.
 ```
@@ -20,7 +22,17 @@ You can also copy the starter files directly from [`playbook/templates/`](playbo
 
 ## What's in it
 
-- **[PLAYBOOK.md](playbook/PLAYBOOK.md)** covers: the three files (CLAUDE.md, STATE.md, LOOP.md), keeping CLAUDE.md lean, planning before code, verdict-printing checks and iteration speed, prompts (Claude rewriting them, anti-prompts), tokens and context, subagents without the burn, working unattended, rules vs hooks, and handoffs. Every section cites its sources.
+- **[PLAYBOOK.md](playbook/PLAYBOOK.md)** covers:
+  - owning what you ship;
+  - the three files (CLAUDE.md, STATE.md, LOOP.md) and keeping CLAUDE.md lean;
+  - planning before code;
+  - verdict-printing checks and iteration speed;
+  - quality gates you own (mutation testing, architecture checks, ratcheting limits, reading by risk);
+  - prompts: Claude rewriting them, anti-prompts;
+  - tokens and context, and subagents without the burn;
+  - working unattended, rules vs hooks, and handoffs.
+
+  Every section cites its sources.
 - **[SETUP.md](playbook/SETUP.md):** step-by-step instructions written for Claude to follow.
 - **[templates/](playbook/templates/):** starter `CLAUDE.md`, `STATE.md`, `LOOP.md`.
 - **The feed:** official news, release notes, blogs and Hacker News, fetched every 2 hours by a GitHub Action into one plain page that works on a phone or an e-reader with JavaScript off. Stories found in more than one source are merged and marked.

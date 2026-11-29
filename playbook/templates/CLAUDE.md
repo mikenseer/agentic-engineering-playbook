@@ -2,6 +2,7 @@
 
 <One sentence: what this is and who it's for.>
 
+<Owner> approves every push and owns the code. Give evidence (the command and its output), not claims.
 Read `STATE.md` first; rewrite it whole before you finish (see "STATE.md" below).
 
 ## Commands
@@ -20,6 +21,12 @@ Checks print PASS/FAIL with the number that decided it. Show the command and its
 - <Misleading code, e.g. "src/legacy/ is live but don't copy its patterns.">
 - No new dependencies without asking (each one is code we maintain).
 - Never weaken, skip, or delete a test to get green. If a check is wrong, say so and ask.
+- Changes to tests, thresholds, or CI config go in their own commit, with the reason, for the owner to review.
+- <Architecture rule enforced by a check, e.g. "core/ never imports ui/ (checked by `make arch`).">
+
+## Ask before
+
+- Public interfaces and data models, auth and secrets, migrations or deletes, anything touching money or personal data.
 
 ## Docs
 

@@ -32,10 +32,10 @@ BROKEN_FILE = os.path.join(DATA_DIR, "broken.md")  # read by the workflow to ope
 PLAYBOOK_FILE = os.path.join(ROOT, "playbook", "PLAYBOOK.md")
 REVIEWED_FILE = os.path.join(ROOT, "playbook", "REVIEWED")  # date the playbook was last reviewed against the feed
 
-SITE_TITLE = "Claude Code Playbook"
-REPO_URL = os.environ.get("REPO_URL", "https://github.com/OWNER/claude-code-playbook")
-SITE_URL = os.environ.get("SITE_URL", "https://OWNER.github.io/claude-code-playbook/")
-USER_AGENT = "claude-code-playbook/1.0 (+%s)" % REPO_URL
+SITE_TITLE = "Agentic Engineering Playbook"
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/OWNER/agentic-engineering-playbook")
+SITE_URL = os.environ.get("SITE_URL", "https://OWNER.github.io/agentic-engineering-playbook/")
+USER_AGENT = "agentic-engineering-playbook/1.0 (+%s)" % REPO_URL
 
 SHOW_DAYS = 30        # items on the page
 KEEP_DAYS = 45        # items kept in data/items.json
@@ -449,7 +449,7 @@ def shell(title, meta, nav, main, footer):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
-<meta name="description" content="A playbook for Claude Code workflows, kept current by a feed of news, releases and tips.">
+<meta name="description" content="How to build software with Claude Code like an engineer: fast, verified, and owned by a person.">
 <link rel="alternate" type="application/rss+xml" title="%(site)s" href="feed.xml">
 <style>%(css)s</style>
 </head>
@@ -633,7 +633,7 @@ def playbook_page(tags, reviewed):
     cut = body.find("<h2 id=")
     if toc and cut > 0:  # contents after the intro, before the first section
         body = body[:cut] + '<p class="toc"><b>Contents:</b> %s</p>\n' % " &middot; ".join(toc) + body[cut:]
-    meta = ("How to set up projects so Claude Code works fast, checks its own work, and doesn't burn tokens. "
+    meta = ("How to build software with Claude Code like an engineer: fast, verified, and owned by a person. "
             'Reviewed against the <a href="index.html">feed</a> through %s.' % e(reviewed or "not yet"))
     footer = ('<p class="note">Edit <a href="%(r)s/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. '
               'Starter files: <a href="%(r)s/tree/main/playbook/templates">templates</a>. '

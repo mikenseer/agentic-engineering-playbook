@@ -449,7 +449,7 @@ def shell(title, meta, nav, main, footer):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
-<meta name="description" content="How to build software with Claude Code like an engineer: fast, verified, and owned by a person.">
+<meta name="description" content="How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person.">
 <link rel="alternate" type="application/rss+xml" title="%(site)s" href="feed.xml">
 <style>%(css)s</style>
 </head>
@@ -642,7 +642,7 @@ def playbook_page(tags, reviewed):
     cut = body.find("<h2 id=")
     if toc and cut > 0:  # contents after the intro, before the first section
         body = body[:cut] + '<p class="toc"><b>Contents:</b> %s</p>\n' % " &middot; ".join(toc) + body[cut:]
-    meta = ("How to build software with Claude Code like an engineer: fast, verified, and owned by a person. "
+    meta = ("How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person. "
             'Reviewed against the <a href="index.html">feed</a> through %s.' % e(reviewed or "not yet"))
     footer = ('<p class="note">Edit <a href="%(r)s/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. '
               'Starter files: <a href="%(r)s/tree/main/playbook/templates">templates</a>. '

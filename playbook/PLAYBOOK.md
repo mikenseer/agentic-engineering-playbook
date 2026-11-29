@@ -1,6 +1,6 @@
 # Agentic Engineering Playbook
 
-Practices for building software with Claude Code: fast, verified, and owned by a person.
+How to set up and run an agentic coding project properly with Claude Code, in one place: project files, planning, verification, quality gates, prompts, cost, and unattended runs. Fast, verified, and owned by a person.
 
 **Set up a project:** paste this into Claude Code from the project folder.
 

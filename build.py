@@ -587,23 +587,32 @@ def md_blocks(lines):
             i = j
             continue
         m = LIST_ITEM.match(line)
-        if m and not para:
+        if m:  # a list may follow a paragraph line directly (as in "**Worth it for:**")
             flush()
             indent = len(m.group(1))
             tag = "ol" if m.group(2) else "ul"
             items = []
+
+            def deeper(k):
+                return lines[k].strip() and (len(lines[k]) - len(lines[k].lstrip())) > indent
+
             while i < len(lines):
                 m = LIST_ITEM.match(lines[i])
                 if not m or len(m.group(1)) != indent:
                     break
                 body = [m.group(3)]
                 i += 1
-                # continuation lines: indented deeper than the marker
-                while i < len(lines) and lines[i].strip() and (len(lines[i]) - len(lines[i].lstrip())) > indent:
-                    body.append(lines[i])
+                # continuation: lines indented deeper than the marker, across blank lines
+                while i < len(lines):
+                    if deeper(i):
+                        body.append(lines[i])
+                    elif not lines[i].strip() and i + 1 < len(lines) and deeper(i + 1):
+                        body.append("")
+                    else:
+                        break
                     i += 1
                 if len(body) > 1:  # dedent continuation to the shallowest level so nested lists parse
-                    depth = min(len(b) - len(b.lstrip()) for b in body[1:])
+                    depth = min(len(b) - len(b.lstrip()) for b in body[1:] if b.strip())
                     body = [body[0]] + [b[depth:] for b in body[1:]]
                 inner = "\n".join(md_blocks(body))
                 if inner.startswith("<p>") and inner.find("</p>") == inner.rfind("</p>"):

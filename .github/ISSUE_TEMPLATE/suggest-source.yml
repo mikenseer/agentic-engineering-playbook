@@ -1,0 +1,25 @@
+name: Suggest a source
+description: A feed with useful Claude Code news, releases, or workflow tips
+labels: [source]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Feed URL (RSS or Atom)
+      placeholder: https://example.com/feed.xml
+    validations:
+      required: true
+  - type: dropdown
+    id: tag
+    attributes:
+      label: Tag
+      options: [official, releases, blogs, community, other]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it's worth reading
+      description: What does it cover that the current sources miss? If it's a general feed, suggest a filter regex.
+    validations:
+      required: true

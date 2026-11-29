@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code Feed</title>
+<meta name="description" content="Claude Code news, release notes and workflow tips from several sources, on one plain page.">
+<link rel="alternate" type="application/rss+xml" title="Claude Code Feed" href="feed.xml">
+<style>
+* { margin: 0; padding: 0; }
+body { font-family: Georgia, 'Times New Roman', serif; max-width: 900px; margin: 0 auto;
+  padding: 1rem; line-height: 1.6; background: #1a1a1a; color: #d4d4d4; }
+a { color: #7db8e8; }
+header { border-bottom: 3px solid #d4d4d4; padding-bottom: 0.5rem; margin-bottom: 0.5rem; }
+h1 { font-size: 1.8rem; font-weight: 600; }
+h1 a { color: inherit; text-decoration: none; }
+.meta, .src, .note { font-size: 0.8rem; color: #888; }
+nav { font-family: Verdana, Arial, sans-serif; font-size: 0.8rem; padding: 0.4rem 0; }
+nav a, nav b { margin-right: 0.9rem; white-space: nowrap; }
+nav b { color: #d4d4d4; }
+h2 { font-size: 0.85rem; font-family: Verdana, Arial, sans-serif; text-transform: uppercase;
+  letter-spacing: 0.05em; color: #888; margin: 1.2rem 0 0.2rem; border-bottom: 1px solid #444; }
+.item { padding: 0.55rem 0; border-bottom: 1px solid #333; }
+.title { font-weight: 600; text-decoration: none; }
+.title:hover { text-decoration: underline; }
+.tag { font-family: Verdana, Arial, sans-serif; font-size: 0.65rem; font-weight: bold;
+  text-transform: uppercase; margin-right: 0.4rem; }
+.t-official { color: #e0a060; } .t-releases { color: #6dbf6e; } .t-blogs { color: #c49be8; }
+.t-community { color: #e87d7d; } .t-other { color: #7dc8c8; }
+.sum { font-size: 0.9rem; color: #bbb; margin-top: 0.15rem; }
+.hot { color: #e0a060; font-weight: bold; }
+table { border-collapse: collapse; font-size: 0.8rem; width: 100%; margin-top: 0.4rem; }
+td { border-bottom: 1px solid #333; padding: 0.25rem 0.4rem 0.25rem 0; vertical-align: top; }
+.ok { color: #6dbf6e; } .bad { color: #c75d5d; }
+footer { margin-top: 2rem; border-top: 3px solid #d4d4d4; padding-top: 0.5rem; }
+footer p { margin-top: 0.5rem; }
+#theme { font: inherit; font-size: 0.8rem; background: none; color: inherit; border: 1px solid #888;
+  padding: 0 0.4rem; cursor: pointer; }
+body.light { background: #f5f3f0; color: #2c2c2c; }
+body.light a { color: #1a6fb5; }
+body.light header, body.light footer { border-color: #2c2c2c; }
+body.light nav b { color: #2c2c2c; }
+body.light .meta, body.light .src, body.light .note, body.light h2 { color: #666; }
+body.light h2 { border-color: #ccc; }
+body.light .item, body.light td { border-color: #ddd; }
+body.light .sum { color: #444; }
+body.light .t-official, body.light .hot { color: #a65c00; } body.light .t-releases { color: #2e7d32; }
+body.light .t-blogs { color: #7b3fb5; } body.light .t-community { color: #b71c1c; }
+body.light .t-other { color: #00796b; }
+@media (max-width: 600px) { body { padding: 0.6rem; } h1 { font-size: 1.4rem; } }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="index.html">Claude Code Feed</a></h1>
+<div class="meta">Claude Code news, releases and tips from 8 sources. Checked every 2 hours; last change 2026-11-29 04:50 UTC.
+<button id="theme" style="display:none">light/dark</button></div>
+<nav><b>all</b>
+<a href="official.html">official</a>
+<a href="releases.html">releases</a>
+<a href="blogs.html">blogs</a>
+<a href="community.html">community</a>
+<a href="feed.xml">rss</a>
+<a href="https://github.com/OWNER/claude-code-feed">contribute</a></nav>
+</header>
+<main>
+<h2>Saturday, November 28, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50676390">discussion</a>) &middot; 10:37 UTC</div>
+</div>
+<h2>Thursday, November 26, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://session-vault.dev/">Back up your Claude Code sessions and use them on any machine</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50655243">discussion</a>) &middot; 13:43 UTC</div>
+</div>
+<h2>Wednesday, November 25, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189">Claude Agent SDK (Python) v0.2.189</a>
+<div class="src">Claude Agent SDK (Python) &middot; 02:22 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.189/ pip install claude-agent-sdk==0.2.189</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1">Claude Code GitHub Action v1.0</a>
+<div class="src">Claude Code Action &middot; 01:35 UTC</div>
+<div class="sum">🎉 Claude Code GitHub Action v1.0 - Now Generally Available! We&#x27;re excited to announce the v1.0 release of Claude Code GitHub Action! This major release brings significant improvements in simplicity, flexibility, and power to AI-assisted development workflows. 🚀 What&#x27;s New in…</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290">Claude Code Action v1.0.290</a>
+<div class="src">Claude Code Action &middot; 01:35 UTC</div>
+<div class="sum">What&#x27;s Changed Other changes Restore GITHUB_OUTPUT when the session ends by @mhegazy in #2121 Full Changelog: v1.0.289...v1.0.290</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.332">Claude Code v2.1.332</a>
+<div class="src">Claude Code &middot; 01:32 UTC</div>
+<div class="sum">What&#x27;s changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command&#x27;s inline shell commands as it loads; on 2.1.331 and older, a settings file…</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/migrating-api-to-rust">Migrating our Messages API to Rust</a>
+<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
+<div class="sum">How we migrated our Messages API from Python to Rust.</div>
+</div>
+<h2>Tuesday, November 24, 2026</h2>
+<div class="item">
+<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/">Three LLM inflection points in twelve months</a>
+<div class="src">Simon Willison &middot; 23:02 UTC</div>
+<div class="sum">I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here&#x27;s the video of the talk. In this post I&#x27;m going…</div>
+</div>
+<h2>Monday, November 23, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289">Claude Code Action v1.0.289</a>
+<div class="src">Claude Code Action &middot; 23:54 UTC</div>
+<div class="sum">What&#x27;s Changed Other changes Log text as plain text, and post buffered comments in the run step by @mhegazy in #2122 Full Changelog: v1.0.288...v1.0.289</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288">Claude Code Action v1.0.288 (breaking changes)</a>
+<div class="src">Claude Code Action &middot; 23:05 UTC</div>
+<div class="sum">What&#x27;s Changed ⚠️ Breaking changes Skip pull requests from forks by default by @mhegazy in #2114 Full Changelog: v1.0.287...v1.0.288</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188">Claude Agent SDK (Python) v0.2.188</a>
+<div class="src">Claude Agent SDK (Python) &middot; 22:27 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.188/ pip install claude-agent-sdk==0.2.188</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287">Claude Code Action v1.0.287</a>
+<div class="src">Claude Code Action &middot; 21:37 UTC</div>
+<div class="sum">What&#x27;s Changed Other changes Stop the session and revoke the app token when a run is cancelled by @mhegazy in #2112 Full Changelog: v1.0.286...v1.0.287</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331">Claude Code v2.1.331</a>
+<div class="src">Claude Code &middot; 21:34 UTC</div>
+<div class="sum">What&#x27;s changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud&#x27;s Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a…</div>
+</div>
+<h2>Friday, November 20, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187">Claude Agent SDK (Python) v0.2.187</a>
+<div class="src">Claude Agent SDK (Python) &middot; 23:28 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.187/ pip install claude-agent-sdk==0.2.187</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286">Claude Code Action v1.0.286</a>
+<div class="src">Claude Code Action &middot; 22:41 UTC</div>
+<div class="sum">Full Changelog: v1.0.285...v1.0.286</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285">Claude Code Action v1.0.285</a>
+<div class="src">Claude Code Action &middot; 22:39 UTC</div>
+<div class="sum">What&#x27;s Changed Other changes Use the base branch&#x27;s version of files that the workflow&#x27;s inputs name by @mhegazy in #2099 Full Changelog: v1.0.284...v1.0.285</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330">Claude Code v2.1.330</a>
+<div class="src">Claude Code &middot; 22:32 UTC</div>
+<div class="sum">What&#x27;s changed Added sign-in to organizations managed in Anthropic&#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&#x27;s settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP…</div>
+</div>
+<div class="item">
+<span class="tag t-blogs">blogs</span><a class="title" href="https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/">[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T</a>
+<div class="src">Latent Space &middot; 07:12 UTC</div>
+<div class="sum">November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/news/ipo-close">Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</a>
+<div class="src">Anthropic News &middot; 00:00 UTC</div>
+<div class="sum">Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional…</div>
+</div>
+<h2>Thursday, November 19, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.186">Claude Agent SDK (Python) v0.2.186</a>
+<div class="src">Claude Agent SDK (Python) &middot; 23:01 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.186/ pip install claude-agent-sdk==0.2.186</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284">Claude Code Action v1.0.284</a>
+<div class="src">Claude Code Action &middot; 22:17 UTC</div>
+<div class="sum">Full Changelog: v1.0.283...v1.0.284</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329">Claude Code v2.1.329</a>
+<div class="src">Claude Code &middot; 22:14 UTC</div>
+<div class="sum">What&#x27;s changed Added a trust dialog warning that says where a folder&#x27;s hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session&#x27;s scheduled tasks, /loop wakeups, the…</div>
+</div>
+<div class="item">
+<span class="tag t-blogs">blogs</span><a class="title" href="https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/">[AINews] Gemini 4 Neon: GDM&#x27;s Opus/Sol Contender</a>
+<div class="src">Latent Space &middot; 07:07 UTC</div>
+<div class="sum">November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.185">Claude Agent SDK (Python) v0.2.185</a>
+<div class="src">Claude Agent SDK (Python) &middot; 02:13 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.185/ pip install claude-agent-sdk==0.2.185</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.283">Claude Code Action v1.0.283</a>
+<div class="src">Claude Code Action &middot; 01:17 UTC</div>
+<div class="sum">Full Changelog: v1.0.282...v1.0.283</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.328">Claude Code v2.1.328</a>
+<div class="src">Claude Code &middot; 01:14 UTC</div>
+<div class="sum">What&#x27;s changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud&#x27;s Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added &quot;onFailure&quot;: &quot;block&quot; for mcp_tool hooks, as for command…</div>
+</div>
+<h2>Wednesday, November 18, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282">Claude Code Action v1.0.282</a>
+<div class="src">Claude Code Action &middot; 16:50 UTC</div>
+<div class="sum">What&#x27;s Changed Other changes Send Bun commands in claude.yml to the safety review by @mhegazy in #2096 Remove the unused prepare entrypoint by @mhegazy in #2097 Keep prompt runs to the actor&#x27;s own comments and the step&#x27;s output files in place by @mhegazy in #2098 Full Changelog…</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184">Claude Agent SDK (Python) v0.2.184</a>
+<div class="src">Claude Agent SDK (Python) &middot; 00:30 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.184/ pip install claude-agent-sdk==0.2.184</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering">Anthropic prices initial public offering</a>
+<div class="src">Anthropic News &middot; 00:00 UTC</div>
+<div class="sum">Anthropic prices initial public offering</div>
+</div>
+<h2>Tuesday, November 17, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.327">Claude Code v2.1.327</a>
+<div class="src">Claude Code &middot; 23:17 UTC</div>
+<div class="sum">What&#x27;s changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json &lt;name&gt; - to read the server&#x27;s JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added a line when a resumed session&#x27;s…</div>
+</div>
+<div class="item">
+<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/">External sandboxes for coding agents</a>
+<div class="src">Simon Willison &middot; 22:52 UTC</div>
+<div class="sum">External sandboxes for coding agents I&#x27;ve been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a…</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/">How the Claude Code team thinks about verification</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50529612">discussion</a>) &middot; 10:20 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://github.com/localixai/tokendoctor">Tokendoctor – See what your Claude Code use overpays</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50526584">discussion</a>) &middot; 02:19 UTC</div>
+</div>
+<h2>Monday, November 16, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183">Claude Agent SDK (Python) v0.2.183</a>
+<div class="src">Claude Agent SDK (Python) &middot; 23:06 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.183/ pip install claude-agent-sdk==0.2.183</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.326">Claude Code v2.1.326</a>
+<div class="src">Claude Code &middot; 22:11 UTC</div>
+<div class="sum">What&#x27;s changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn&#x27;t look like…</div>
+</div>
+<h2>Saturday, November 14, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://claude.com/resources/articles/projects-redesigned">Anthropic upgrades Claude Code Projects to run parallel AI workers</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50492141">discussion</a>) &middot; 00:28 UTC</div>
+</div>
+<h2>Friday, November 13, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182">Claude Agent SDK (Python) v0.2.182</a>
+<div class="src">Claude Agent SDK (Python) &middot; 21:44 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.182/ pip install claude-agent-sdk==0.2.182</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.325">Claude Code v2.1.325</a>
+<div class="src">Claude Code &middot; 20:40 UTC</div>
+<div class="sum">What&#x27;s changed Fixed a security issue in how zstd-compressed responses are decoded Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook Added a line under the error shown when…</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://status.claude.com/incidents/nn11wk485zfn">Elevated errors on claude.ai, Claude Code, and platform.claude.com</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50481187">discussion</a>) &middot; 10:18 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://news.ycombinator.com/item?id=50480909">Tell HN: Claude Code Is Down</a>
+<div class="src">Hacker News &middot; 09:51 UTC</div>
+<div class="sum">Comments URL: https://news.ycombinator.com/item?id=50480909 Points: 37 # Comments: 21</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://github.com/anthropics/claude-code/issues/109446">Anthropic carelessly killed a Claude Code feature users built on, no warning</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50477704">discussion</a>) &middot; 03:13 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/building-strong-safety-evaluations">Building strong safety evaluations</a>
+<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
+<div class="sum">Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</div>
+</div>
+<h2>Thursday, November 12, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181">Claude Agent SDK (Python) v0.2.181</a>
+<div class="src">Claude Agent SDK (Python) &middot; 23:11 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.181/ pip install claude-agent-sdk==0.2.181</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.323">Claude Code v2.1.323</a>
+<div class="src">Claude Code &middot; 22:12 UTC</div>
+<div class="sum">What&#x27;s changed Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization Added engines[&quot;claude-code&quot;] to plugin.json: plugins outside their…</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://www.youtube.com/watch?v=WPj3aQ-xxpI">Claude Code and Codex reverse engineered my 1994 Jeep&#x27;s ECU over a $3 Arduino [video]</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50463399">discussion</a>) &middot; 05:29 UTC</div>
+</div>
+<h2>Tuesday, November 10, 2026</h2>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.322">Claude Code v2.1.322</a>
+<div class="src">Claude Code &middot; 02:29 UTC</div>
+<div class="sum">What&#x27;s changed Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/news/roadshow-launch">Anthropic launches roadshow for proposed initial public offering</a>
+<div class="src">Anthropic News &middot; 00:00 UTC</div>
+<div class="sum">Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</div>
+</div>
+<h2>Monday, November 9, 2026</h2>
+<div class="item">
+<span class="tag t-blogs">blogs</span><a class="title" href="https://simonwillison.net/2026/Nov/9/mysterious-beeps/">Locating the source of a mysterious beep with Claude</a>
+<div class="src">Simon Willison &middot; 23:57 UTC</div>
+<div class="sum">Our house has a box room, full of boxes that we still haven&#x27;t unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was…</div>
+</div>
+<div class="item">
+<span class="tag t-releases">releases</span><a class="title" href="https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180">Claude Agent SDK (Python) v0.2.180</a>
+<div class="src">Claude Agent SDK (Python) &middot; 20:09 UTC</div>
+<div class="sum">PyPI: https://pypi.org/project/claude-agent-sdk/0.2.180/ pip install claude-agent-sdk==0.2.180</div>
+</div>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Introducing Claude Fable 5.2 and Claude Mythos 5.2</a>
+<div class="src">Anthropic News &middot; 00:00 UTC</div>
+<div class="sum">Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</div>
+</div>
+<h2>Sunday, November 8, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers">Goldman Sachs is pulling Claude Code from its bankers and traders</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50415628">discussion</a>) &middot; 18:16 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://github.com/sshah03/recalc">Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50413970">discussion</a>) &middot; 15:12 UTC</div>
+<div class="sum">I built this because it was useful for me when building evals/benchmarks, and I decided to put it up for free for others. The goal was quite simple, make it easy to use a lead claude code / codex session in a panel on the side, while allowing every cell to also be a terminal…</div>
+</div>
+<h2>Saturday, November 7, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again">Claude Code&#x27;s &quot;Don&#x27;t Ask Again&quot; exposes passwords in 1,122 public GitHub files</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50407882">discussion</a>) &middot; 20:45 UTC</div>
+</div>
+<h2>Friday, November 6, 2026</h2>
+<div class="item">
+<span class="tag t-official">official</span><a class="title" href="https://www.anthropic.com/research/components-of-agent-memory">The components of agent memory</a>
+<div class="src">Anthropic Engineering &middot; 00:00 UTC</div>
+<div class="sum">For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</div>
+</div>
+<h2>Thursday, November 5, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://github.com/anthropics/claude-code/issues/107757">Claude Code sends your email address to websites</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50385272">discussion</a>) &middot; 22:17 UTC</div>
+</div>
+<h2>Friday, October 30, 2026</h2>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://cyberplace.social/@GossiTheDog/117528831681803563">Backdoors in official Claude Code extensions</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50302334">discussion</a>) &middot; 11:05 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2">Claude Code VS Code extension with backdoor released on Cursor marketplace</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50301983">discussion</a>) &middot; 10:22 UTC</div>
+</div>
+<div class="item">
+<span class="tag t-community">community</span><a class="title" href="https://phorion.io/blog/offical-claude-code-vsx-compromise/">Backdoor in Claude Code for VS Code extension on the Cursor Marketplace</a>
+<div class="src">Hacker News (<a href="https://news.ycombinator.com/item?id=50300683">discussion</a>) &middot; 07:09 UTC</div>
+<div class="sum">https://cursor.com/blog/claude-code-extension-security-notic... Comments URL: https://news.ycombinator.com/item?id=50300683 Points: 1014 # Comments: 553</div>
+</div>
+</main>
+<footer>
+<h2 id="sources">Sources</h2>
+<table><tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml">Anthropic News</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml">Anthropic Engineering</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code/releases.atom">Claude Code</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code-action/releases.atom">Claude Code Action</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>releases</td><td><a href="https://github.com/anthropics/claude-agent-sdk-python/releases.atom">Claude Agent SDK (Python)</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>blogs</td><td><a href="https://simonwillison.net/tags/claude-code.atom">Simon Willison</a></td><td><span class="ok">ok</span></td></tr>
+<tr><td>blogs</td><td><a href="https://www.latent.space/feed">Latent Space</a> <span class="note">(filtered: claude|anthropic)</span></td><td><span class="ok">ok</span></td></tr>
+<tr><td>community</td><td><a href="https://hnrss.org/newest?q=claude+code&amp;points=20">Hacker News</a></td><td><span class="ok">ok</span></td></tr></table>
+<p class="note">Know a good source? Add one line to <a href="https://github.com/OWNER/claude-code-feed/blob/main/feeds.txt">feeds.txt</a> in a pull request;
+CI checks that it works. Broken sources open an issue automatically.
+An unofficial community project, not affiliated with Anthropic.</p>
+</footer>
+<script>
+(function () {
+  var b = document.body, k = 'ccfeed-theme', btn = document.getElementById('theme');
+  function get() { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+  function set(v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+  function apply(v) { b.className = v === 'light' ? 'light' : ''; }
+  apply(get());
+  if (btn) {
+    btn.style.display = 'inline';
+    btn.onclick = function () { var v = b.className === 'light' ? 'dark' : 'light'; set(v); apply(v); };
+  }
+})();
+</script>
+</body>
+</html>

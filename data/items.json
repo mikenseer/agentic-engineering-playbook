@@ -1,0 +1,1052 @@
+{
+ "https://anthropic.com/claude-fable-and-mythos-5-2": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-09T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+  "tag": "official",
+  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+ },
+ "https://anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-28T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
+  "tag": "official",
+  "title": "AI for Science expands to foundations and research institutions",
+  "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+ },
+ "https://anthropic.com/news/anthropic-prices-initial-public-offering": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-18T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Anthropic prices initial public offering",
+  "tag": "official",
+  "title": "Anthropic prices initial public offering",
+  "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+ },
+ "https://anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-21T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+  "tag": "official",
+  "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+  "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+ },
+ "https://anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-22T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the…",
+  "tag": "official",
+  "title": "Donating Agent Skills to the Agentic AI Foundation",
+  "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+ },
+ "https://anthropic.com/news/expanding-partnership-gsa": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-27T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+  "tag": "official",
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+ },
+ "https://anthropic.com/news/ipo-close": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional…",
+  "tag": "official",
+  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+  "url": "https://www.anthropic.com/news/ipo-close"
+ },
+ "https://anthropic.com/news/open-call-guest-investigators-life-sciences": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-22T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+  "tag": "official",
+  "title": "Open call for guest investigators in the life sciences",
+  "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+ },
+ "https://anthropic.com/news/public-benefit-fund": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-18T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+  "tag": "official",
+  "title": "Investing in the public benefit",
+  "url": "https://www.anthropic.com/news/public-benefit-fund"
+ },
+ "https://anthropic.com/news/roadshow-launch": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-10T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+  "tag": "official",
+  "title": "Anthropic launches roadshow for proposed initial public offering",
+  "url": "https://www.anthropic.com/news/roadshow-launch"
+ },
+ "https://anthropic.com/news/s1-sec": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-26T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+  "tag": "official",
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "url": "https://www.anthropic.com/news/s1-sec"
+ },
+ "https://anthropic.com/research/building-strong-safety-evaluations": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic Engineering"
+   }
+  ],
+  "summary": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
+  "tag": "official",
+  "title": "Building strong safety evaluations",
+  "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+ },
+ "https://anthropic.com/research/components-of-agent-memory": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-06T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic Engineering"
+   }
+  ],
+  "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+  "tag": "official",
+  "title": "The components of agent memory",
+  "url": "https://www.anthropic.com/research/components-of-agent-memory"
+ },
+ "https://anthropic.com/research/early-progress-drug-development": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-27T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+  "tag": "official",
+  "title": "Early progress on accelerating drug development with Claude",
+  "url": "https://www.anthropic.com/research/early-progress-drug-development"
+ },
+ "https://anthropic.com/research/migrating-api-to-rust": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-25T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic Engineering"
+   }
+  ],
+  "summary": "How we migrated our Messages API from Python to Rust.",
+  "tag": "official",
+  "title": "Migrating our Messages API to Rust",
+  "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+ },
+ "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-07T20:45:32Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50407882",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+  "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"
+ },
+ "https://claude.com/resources/articles/projects-redesigned": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-14T00:28:11Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50492141",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+  "url": "https://claude.com/resources/articles/projects-redesigned"
+ },
+ "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-17T10:20:40Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50529612",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "How the Claude Code team thinks about verification",
+  "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+ },
+ "https://cyberplace.social/@GossiTheDog/117528831681803563": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-30T11:05:53Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50302334",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Backdoors in official Claude Code extensions",
+  "url": "https://cyberplace.social/@GossiTheDog/117528831681803563"
+ },
+ "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-30T10:22:51Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50301983",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code VS Code extension with backdoor released on Cursor marketplace",
+  "url": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2"
+ },
+ "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-29T03:33:42Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50284255",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code regularly sends each background agent’s transcript to its model",
+  "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-09T20:09:14Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.180/ pip install claude-agent-sdk==0.2.180",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.180",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-12T23:11:10Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.181/ pip install claude-agent-sdk==0.2.181",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.181",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T21:44:32Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.182/ pip install claude-agent-sdk==0.2.182",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.182",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-16T23:06:15Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.183/ pip install claude-agent-sdk==0.2.183",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.183",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-18T00:30:56Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.184/ pip install claude-agent-sdk==0.2.184",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.184",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.185": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T02:13:09Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.185/ pip install claude-agent-sdk==0.2.185",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.185",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.185"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.186": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T23:01:53Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.186/ pip install claude-agent-sdk==0.2.186",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.186",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.186"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T23:28:33Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.187/ pip install claude-agent-sdk==0.2.187",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.187",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-23T22:27:52Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.188/ pip install claude-agent-sdk==0.2.188",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.188",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-25T02:22:26Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.189/ pip install claude-agent-sdk==0.2.189",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.189",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-25T01:35:24Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "🎉 Claude Code GitHub Action v1.0 - Now Generally Available! We're excited to announce the v1.0 release of Claude Code GitHub Action! This major release brings significant improvements in simplicity, flexibility, and power to AI-assisted development workflows. 🚀 What's New in…",
+  "tag": "releases",
+  "title": "Claude Code GitHub Action v1.0",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-18T16:50:35Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Send Bun commands in claude.yml to the safety review by @mhegazy in #2096 Remove the unused prepare entrypoint by @mhegazy in #2097 Keep prompt runs to the actor's own comments and the step's output files in place by @mhegazy in #2098 Full Changelog…",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.282",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.283": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T01:17:29Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.282...v1.0.283",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.283",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.283"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T22:17:34Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.283...v1.0.284",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.284",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T22:39:22Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Use the base branch's version of files that the workflow's inputs name by @mhegazy in #2099 Full Changelog: v1.0.284...v1.0.285",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.285",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T22:41:08Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.285...v1.0.286",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.286",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-23T21:37:51Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Stop the session and revoke the app token when a run is cancelled by @mhegazy in #2112 Full Changelog: v1.0.286...v1.0.287",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.287",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-23T23:05:51Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed ⚠️ Breaking changes Skip pull requests from forks by default by @mhegazy in #2114 Full Changelog: v1.0.287...v1.0.288",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.288 (breaking changes)",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-23T23:54:14Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Log text as plain text, and post buffered comments in the run step by @mhegazy in #2122 Full Changelog: v1.0.288...v1.0.289",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.289",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-25T01:35:12Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Restore GITHUB_OUTPUT when the session ends by @mhegazy in #2121 Full Changelog: v1.0.289...v1.0.290",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.290",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290"
+ },
+ "https://github.com/anthropics/claude-code/issues/107757": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-05T22:17:15Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50385272",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code sends your email address to websites",
+  "url": "https://github.com/anthropics/claude-code/issues/107757"
+ },
+ "https://github.com/anthropics/claude-code/issues/109446": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T03:13:43Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50477704",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Anthropic carelessly killed a Claude Code feature users built on, no warning",
+  "url": "https://github.com/anthropics/claude-code/issues/109446"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.322": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-10T02:29:43Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
+  "tag": "releases",
+  "title": "Claude Code v2.1.322",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.323": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-12T22:12:13Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization Added engines[\"claude-code\"] to plugin.json: plugins outside their…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.323",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.325": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T20:40:01Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Fixed a security issue in how zstd-compressed responses are decoded Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook Added a line under the error shown when…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.325",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.326": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-16T22:11:05Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn't look like…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.326",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.327": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-17T23:17:45Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json <name> - to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added a line when a resumed session's…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.327",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.328": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T01:14:04Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added \"onFailure\": \"block\" for mcp_tool hooks, as for command…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.328",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.329": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T22:14:41Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added a trust dialog warning that says where a folder's hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session's scheduled tasks, /loop wakeups, the…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.329",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.330": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T22:32:56Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.330",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.331": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-23T21:34:41Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.331",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.332": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-25T01:32:14Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.332",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+ },
+ "https://github.com/localixai/tokendoctor": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-17T02:19:50Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50526584",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Tokendoctor – See what your Claude Code use overpays",
+  "url": "https://github.com/localixai/tokendoctor"
+ },
+ "https://github.com/rbartoli/agent-usage-guard": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-22T18:02:38Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50198936",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Show HN: agent-usage-guard – a Claude Code mod to protect your usage window",
+  "url": "https://github.com/rbartoli/agent-usage-guard"
+ },
+ "https://github.com/sshah03/recalc": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-08T15:12:07Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50413970",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "I built this because it was useful for me when building evals/benchmarks, and I decided to put it up for free for others. The goal was quite simple, make it easy to use a lead claude code / codex session in a panel on the side, while allowing every cell to also be a terminal…",
+  "tag": "community",
+  "title": "Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals",
+  "url": "https://github.com/sshah03/recalc"
+ },
+ "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-20T07:12:24Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.",
+  "tag": "blogs",
+  "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
+  "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/"
+ },
+ "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-19T07:07:43Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.",
+  "tag": "blogs",
+  "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
+  "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/"
+ },
+ "https://news.ycombinator.com/item?id=50286306": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-29T09:06:12Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "The prompt issue: https://github.com/anthropics/claude-code/issues/81138 The LLM sends it to websites: https://www.reddit.com/r/ClaudeCode/comments/1xhqvzn/opus_55_just_shared_my_email_address/ Comments URL: https://news.ycombinator.com/item?id=50286306 Points: 43 # Comments: 5",
+  "tag": "community",
+  "title": "Tell HN: Claude Code adds your email to the prompt, the LLM sends it to websites",
+  "url": "https://news.ycombinator.com/item?id=50286306"
+ },
+ "https://news.ycombinator.com/item?id=50480909": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T09:51:59Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "Comments URL: https://news.ycombinator.com/item?id=50480909 Points: 37 # Comments: 21",
+  "tag": "community",
+  "title": "Tell HN: Claude Code Is Down",
+  "url": "https://news.ycombinator.com/item?id=50480909"
+ },
+ "https://phorion.io/blog/offical-claude-code-vsx-compromise": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-30T07:09:12Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50300683",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "https://cursor.com/blog/claude-code-extension-security-notic... Comments URL: https://news.ycombinator.com/item?id=50300683 Points: 1014 # Comments: 553",
+  "tag": "community",
+  "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+  "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/"
+ },
+ "https://session-vault.dev/": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-26T13:43:14Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50655243",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Back up your Claude Code sessions and use them on any machine",
+  "url": "https://session-vault.dev/"
+ },
+ "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-17T22:52:29Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a…",
+  "tag": "blogs",
+  "title": "External sandboxes for coding agents",
+  "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
+ },
+ "https://simonwillison.net/2026/Nov/24/llm-inflection-points": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-24T23:02:07Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going…",
+  "tag": "blogs",
+  "title": "Three LLM inflection points in twelve months",
+  "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+ },
+ "https://simonwillison.net/2026/Nov/9/mysterious-beeps": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-09T23:57:21Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was…",
+  "tag": "blogs",
+  "title": "Locating the source of a mysterious beep with Claude",
+  "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
+ },
+ "https://simonwillison.net/2026/Oct/15/chirp-pong": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-15T19:47:52Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "Tool: Chirp Pong Another game experiment - I wanted to see if it was feasible to have a two player game on two separate phones running in static HTML where the networking code uses chirps sent via the microphone. It seems to work! Build a two player competitive pong like game…",
+  "tag": "blogs",
+  "title": "Chirp Pong",
+  "url": "https://simonwillison.net/2026/Oct/15/chirp-pong/"
+ },
+ "https://simonwillison.net/2026/Oct/16/code-review": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-16T22:06:37Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "We think \"did a human read the code?\" is an imprecise proxy for \"what could go wrong with this change, and which check—automated or human—is the right one to catch it?\" Asking that question also changed when review happens. Before, review was a gate at the end of the road: write…",
+  "tag": "blogs",
+  "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
+  "url": "https://simonwillison.net/2026/Oct/16/code-review/"
+ },
+ "https://simonwillison.net/2026/Oct/16/sqlite-sparql-rust": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-16T01:58:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "Research: sparqlite: SPARQL 1.1 inside SQLite, written in Rust This research task is really an experiment in running Claude Code for web in \"Ultracode\" mode, as described in Orchestrate subagents at scale with dynamic workflows in the Claude Code documentation. With Ultracode…",
+  "tag": "blogs",
+  "title": "sparqlite: SPARQL 1.1 inside SQLite, written in Rust",
+  "url": "https://simonwillison.net/2026/Oct/16/sqlite-sparql-rust/"
+ },
+ "https://simonwillison.net/2026/Oct/20/battledrones": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-20T19:34:19Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones (play it here). Unlike my previous experiments, this one is actually fun to play. I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it…",
+  "tag": "blogs",
+  "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
+  "url": "https://simonwillison.net/2026/Oct/20/battledrones/"
+ },
+ "https://simonwillison.net/2026/Oct/28/vibe-game-development": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-28T13:55:15Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new…",
+  "tag": "blogs",
+  "title": "The October inflection point for vibe game development",
+  "url": "https://simonwillison.net/2026/Oct/28/vibe-game-development/"
+ },
+ "https://status.claude.com/incidents/nn11wk485zfn": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-13T10:18:13Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50481187",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+  "url": "https://status.claude.com/incidents/nn11wk485zfn"
+ },
+ "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-08T18:16:07Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50415628",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+  "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
+ },
+ "https://twitter.com/chrislakin/status/2113358733548081528": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-10-24T10:26:30Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50219875",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code slyly adding users' emails to outbound HTTP",
+  "url": "https://twitter.com/chrislakin/status/2113358733548081528"
+ },
+ "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-28T10:37:40Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50676390",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+ },
+ "https://youtube.com/watch?v=WPj3aQ-xxpI": {
+  "first_seen": "2026-11-29T04:50:13Z",
+  "published": "2026-11-12T05:29:24Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50463399",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+  "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI"
+ }
+}

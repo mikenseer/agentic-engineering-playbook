@@ -1,0 +1,30 @@
+# Sources for the Claude Code feed.
+#
+# One source per line:   tag | Source name | Feed URL | optional filter
+#
+#   tag     a short lowercase label; each tag gets its own page (official, releases, ...)
+#   Fields are separated by " | " with a space on each side.
+#   filter  a case-insensitive regex (a bare "|" inside it is fine); when given, only items whose title or summary
+#           match it are kept. Use it for general feeds that only sometimes cover Claude.
+#
+# To add a source, open a pull request that adds one line here. CI fetches it and
+# fails the PR if it doesn't parse or has no items. See CONTRIBUTING.md.
+#
+# Not included: Reddit. It blocks automated fetches from GitHub's servers. Its feeds
+# work fine in a personal reader, e.g. https://www.reddit.com/r/ClaudeAI/top/.rss?t=day
+
+# Official, from Anthropic
+official | Anthropic News | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+official | Anthropic Engineering | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+
+# Release notes
+releases | Claude Code | https://github.com/anthropics/claude-code/releases.atom
+releases | Claude Code Action | https://github.com/anthropics/claude-code-action/releases.atom
+releases | Claude Agent SDK (Python) | https://github.com/anthropics/claude-agent-sdk-python/releases.atom
+
+# Writers who test the tools
+blogs | Simon Willison | https://simonwillison.net/tags/claude-code.atom
+blogs | Latent Space | https://www.latent.space/feed | claude|anthropic
+
+# Community
+community | Hacker News | https://hnrss.org/newest?q=claude+code&points=20

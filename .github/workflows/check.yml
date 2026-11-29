@@ -1,0 +1,21 @@
+name: check
+
+# On pull requests: every source in feeds.txt must fetch, parse, and have at least one item.
+
+on:
+  pull_request:
+    paths: [feeds.txt, build.py]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check sources
+        run: python3 build.py --check
+      - name: Render offline
+        run: python3 build.py --offline

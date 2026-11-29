@@ -1,0 +1,56 @@
+name: build
+
+# Fetch every source, merge new items, rebuild docs/, and commit if anything changed.
+# GitHub Pages serves docs/ from main.
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours, off the top of the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [feeds.txt, build.py]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        env:
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python3 build.py
+
+      - name: Commit changes
+        run: |
+          git add -A data docs
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update feed"
+          git push
+
+      # One open issue lists every source that has failed for a day; it closes itself when they recover.
+      - name: Report broken sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Broken sources"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -f data/broken.md ]; then
+            if [ -n "$num" ]; then gh issue edit "$num" --body-file data/broken.md
+            else gh issue create --title "$title" --body-file data/broken.md; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "All sources are fetching again."
+          fi

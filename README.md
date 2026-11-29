@@ -1,8 +1,8 @@
 # Agentic Engineering Playbook
 
-One place to learn how to set up and run an agentic coding project properly with Claude Code: project files, planning, checks that print a verdict, quality gates for architecture and test strength, cost-aware use of agents, and templates to start from. A feed of Claude Code news and releases keeps it current.
+A practical guide to setting up and running a coding project with Claude Code, with templates to start from and a feed of Claude Code news that keeps it current.
 
-The principle underneath: agents write the code, and whoever approves a push owns it. Everything here is meant to make that ownership practical.
+The principle underneath: agents write the code, but the person who approves a push owns it. Everything here is meant to make that ownership practical.
 
 **Read it:** [the playbook](https://mikenseer.github.io/agentic-engineering-playbook/) · [the feed](https://mikenseer.github.io/agentic-engineering-playbook/feed.html) · [RSS](https://mikenseer.github.io/agentic-engineering-playbook/feed.xml)
 

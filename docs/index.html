@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agentic Engineering Playbook</title>
-<meta name="description" content="How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person.">
+<meta name="description" content="A practical guide to running coding projects with Claude Code, kept current by a news feed.">
 <link rel="alternate" type="application/rss+xml" title="Agentic Engineering Playbook" href="feed.xml">
 <style>
 * { margin: 0; padding: 0; }
@@ -73,7 +73,7 @@ body.light .toc { border-color: #ccc; }
 <body>
 <header>
 <h1><a href="index.html">Agentic Engineering Playbook</a></h1>
-<div class="meta">How to set up and run an agentic coding project properly with Claude Code: fast, verified, and owned by a person. Reviewed against the <a href="feed.html">feed</a> through 2026-11-29.
+<div class="meta">Reviewed against the <a href="feed.html">feed</a> through 2026-11-29.
 <button id="theme" style="display:none">light/dark</button></div>
 <nav><b>Playbook</b>
 <a href="feed.html">Feed</a>
@@ -81,12 +81,11 @@ body.light .toc { border-color: #ccc; }
 <a href="https://github.com/mikenseer/agentic-engineering-playbook">GitHub</a></nav>
 </header>
 <main>
-<p>How to set up and run an agentic coding project properly with Claude Code, in one place: project files, planning, verification, quality gates, prompts, cost, and unattended runs. Fast, verified, and owned by a person.</p>
+<p>A practical guide to setting up and running a coding project with Claude Code: what files to keep, how to plan and check the work, how to control cost, and how to stay in charge of what ships. Start with the prompt below. The sections follow the order you'll need them.</p>
 <p><b>Set up a project:</b> paste this into Claude Code from the project folder.</p>
 <pre><code>Read https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/SETUP.md
 and set this project up the way it describes. Interview me first about anything you can't
 learn from the repo.</code></pre>
-<p>The sections follow the order you'll need them: the files setup creates, then everyday work, then quality, scale and unattended runs.</p>
 <p class="toc"><b>Contents:</b> <a href="#the-files">The files</a> &middot; <a href="#keep-claude-md-lean">Keep CLAUDE.md lean</a> &middot; <a href="#keep-a-state-md">Keep a STATE.md</a> &middot; <a href="#plan-before-code">Plan before code</a> &middot; <a href="#verdicts-tests-and-iteration-speed">Verdicts: tests and iteration speed</a> &middot; <a href="#prompts">Prompts</a> &middot; <a href="#tokens-and-context">Tokens and context</a> &middot; <a href="#run-it-like-a-project">Run it like a project</a> &middot; <a href="#you-own-what-you-ship">You own what you ship</a> &middot; <a href="#quality-gates-you-own">Quality gates you own</a> &middot; <a href="#subagents">Subagents</a> &middot; <a href="#working-unattended">Working unattended</a> &middot; <a href="#rules-vs-guarantees">Rules vs guarantees</a> &middot; <a href="#handoffs">Handoffs</a> &middot; <a href="#how-this-stays-current">How this stays current</a></p>
 <h2 id="the-files" class="md">The files</h2>
 <table class="md"><tr><th>File</th><th>Holds</th><th>Changes</th></tr><tr><td><code>CLAUDE.md</code></td><td>Rules for every session: commands, traps, decisions not visible in the code</td><td>Rarely; prune it</td></tr><tr><td><code>STATE.md</code></td><td>Where things stand: verdicts with numbers, what changed, what waits on you, what's next</td><td>Rewritten whole each session</td></tr><tr><td><code>ROADMAP.md</code></td><td>Scope, milestones with verdicts, risks, decision log</td><td>When the plan changes</td></tr><tr><td><code>LOOP.md</code></td><td>Rules for unattended runs: pick, do, verify, record, stop</td><td>When a round goes wrong</td></tr></table>

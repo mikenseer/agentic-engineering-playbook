@@ -1,6 +1,6 @@
 # Agentic Engineering Playbook
 
-How to set up and run an agentic coding project properly with Claude Code, in one place: project files, planning, verification, quality gates, prompts, cost, and unattended runs. Fast, verified, and owned by a person.
+A practical guide to setting up and running a coding project with Claude Code: what files to keep, how to plan and check the work, how to control cost, and how to stay in charge of what ships. Start with the prompt below. The sections follow the order you'll need them.
 
 **Set up a project:** paste this into Claude Code from the project folder.
 
@@ -9,8 +9,6 @@ Read https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/ma
 and set this project up the way it describes. Interview me first about anything you can't
 learn from the repo.
 ```
-
-The sections follow the order you'll need them: the files setup creates, then everyday work, then quality, scale and unattended runs.
 
 ## The files
 

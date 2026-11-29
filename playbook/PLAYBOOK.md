@@ -35,7 +35,7 @@ This isn't vibe coding. Agents write the code, but the person who approves a mer
 | `STATE.md` | Where things stand right now: what passes, what fails (with numbers), what waits on you | Every session, rewritten whole |
 | `LOOP.md` | How to work unattended: pick, do, verify, record, stop | When a round goes wrong |
 
-Everything else (specs, design notes, runbooks) lives in `docs/` and is pointed to, not pasted in. Procedures you repeat become skills. Starter versions: [`templates/`](templates/).
+The plan (scope, milestones, risks, decisions) goes in `ROADMAP.md` (see [Run it like a project](#run-it-like-a-project)). Everything else (specs, design notes, runbooks) lives in `docs/` and is pointed to, not pasted in. Procedures you repeat become skills. Starter versions: [`templates/`](templates/).
 
 ## Keep CLAUDE.md lean
 
@@ -86,6 +86,28 @@ Most token waste is building the wrong thing well. For anything that touches sev
 5. **Build from a fresh session.** The spec is the context; the planning conversation isn't needed and costs tokens on every turn.
 
 *Sources: [Best practices: brainstorm first](https://code.claude.com/docs/en/best-practices), [Common workflows](https://code.claude.com/docs/en/common-workflows).*
+
+## Run it like a project
+
+With an agent doing the typing, your job is closer to a project manager's: set the scope, cut it into deliverables, decide, manage risk, and accept the work. Standard project management practices map almost one to one, and most of them live in files the agent reads every session.
+
+| Practice | In an agentic project | Where |
+|---|---|---|
+| Scope statement | What this is, what's out of scope, what "done" means for this milestone | `SPEC.md`, top of `CLAUDE.md` |
+| Work breakdown | Milestones small enough to finish and verify in a session or a loop round, each with a verdict | `ROADMAP.md` |
+| Acceptance criteria | A check that prints PASS/FAIL with a number; the owner accepts on evidence | Verdict tools, PR template |
+| Roles (who decides, who does) | Owner decides scope, priorities, and anything irreversible; the agent does and proposes | Ownership line in `CLAUDE.md`, "may not" list in `LOOP.md` |
+| Change control | Settled decisions aren't reopened without the owner; changes to checks go in their own commit | Decisions table, `CODEOWNERS` |
+| Risk register | Known risks with a planned response; open questions the agent must not decide | `ROADMAP.md` risks, open questions in `CLAUDE.md` |
+| Status report | One screen: verdicts with numbers, what changed, what's blocked, what's next | `STATE.md` |
+| Escalation | Blocked items go to the owner with options and a recommendation, and work moves on | "Waits on you" in `STATE.md` |
+| Budget | Token and time limits per task or run; spend tracked | `--max-budget-usd`, `--max-turns`, `/usage` |
+| Lessons learned | A miss seen twice becomes a rule or a check; rules that never fire get cut | `CLAUDE.md`, hooks |
+| Handover | A standalone handoff doc and a first prompt | Handoff file |
+
+**Let the agent do the paperwork; you make the calls.** Claude is good at drafting the work breakdown from a spec, a risk register from the code ("what here is most likely to break, and how would we know?"), estimates in sessions or rounds, a status summary from `git log` and the verdicts, and a retrospective of the last milestone. It shouldn't set priorities, accept its own work, or decide what's in scope. Those are the owner's calls, and they're most of what ownership means.
+
+**Small batches.** One milestone at a time, each ending in a verdict, each merged before the next starts. Small changes are cheap to review, cheap to revert, and keep `STATE.md` honest.
 
 ## Verdicts: tests and iteration speed
 

@@ -25,6 +25,7 @@ You can also copy the starter files directly from [`playbook/templates/`](playbo
 - **[PLAYBOOK.md](playbook/PLAYBOOK.md)** covers:
   - owning what you ship;
   - the three files (CLAUDE.md, STATE.md, LOOP.md) and keeping CLAUDE.md lean;
+  - running it like a project (scope, milestones, risks, change control, status; the agent drafts, you decide);
   - planning before code;
   - verdict-printing checks and iteration speed;
   - quality gates you own (mutation testing, architecture checks, ratcheting limits, reading by risk);
@@ -34,7 +35,7 @@ You can also copy the starter files directly from [`playbook/templates/`](playbo
 
   Every section cites its sources.
 - **[SETUP.md](playbook/SETUP.md):** step-by-step instructions written for Claude to follow.
-- **[templates/](playbook/templates/):** starter `CLAUDE.md`, `STATE.md`, `LOOP.md`.
+- **[templates/](playbook/templates/):** starter `CLAUDE.md`, `STATE.md`, `LOOP.md`, `ROADMAP.md`.
 - **The feed:** official news, release notes, blogs and Hacker News, fetched every 2 hours by a GitHub Action into one plain page that works on a phone or an e-reader with JavaScript off. Stories found in more than one source are merged and marked.
 
 ## How it stays current

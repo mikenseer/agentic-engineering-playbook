@@ -6,6 +6,7 @@ Standard library only. Runs in GitHub Actions every two hours; also runs locally
   python build.py            fetch, merge, write data/ and docs/
   python build.py --offline  rebuild docs/ from data/ without fetching (for design work)
   python build.py --check    fetch every source and fail if any is unusable (CI for PRs)
+  python build.py --review-queue  list feed items that arrived since the playbook was last reviewed
 """
 
 import concurrent.futures
@@ -28,11 +29,13 @@ SITE_DIR = os.path.join(ROOT, "docs")
 ITEMS_FILE = os.path.join(DATA_DIR, "items.json")
 HEALTH_FILE = os.path.join(DATA_DIR, "health.json")
 BROKEN_FILE = os.path.join(DATA_DIR, "broken.md")  # read by the workflow to open an issue
+PLAYBOOK_FILE = os.path.join(ROOT, "playbook", "PLAYBOOK.md")
+REVIEWED_FILE = os.path.join(ROOT, "playbook", "REVIEWED")  # date the playbook was last reviewed against the feed
 
-SITE_TITLE = "Claude Code Feed"
-REPO_URL = os.environ.get("REPO_URL", "https://github.com/OWNER/claude-code-feed")
-SITE_URL = os.environ.get("SITE_URL", "https://OWNER.github.io/claude-code-feed/")
-USER_AGENT = "claude-code-feed/1.0 (+%s)" % REPO_URL
+SITE_TITLE = "Claude Code Playbook"
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/OWNER/claude-code-playbook")
+SITE_URL = os.environ.get("SITE_URL", "https://OWNER.github.io/claude-code-playbook/")
+USER_AGENT = "claude-code-playbook/1.0 (+%s)" % REPO_URL
 
 SHOW_DAYS = 30        # items on the page
 KEEP_DAYS = 45        # items kept in data/items.json
@@ -357,6 +360,23 @@ body.light .sum { color: #444; }
 body.light .t-official, body.light .hot { color: #a65c00; } body.light .t-releases { color: #2e7d32; }
 body.light .t-blogs { color: #7b3fb5; } body.light .t-community { color: #b71c1c; }
 body.light .t-other { color: #00796b; }
+main p, main li { margin: 0.5rem 0; }
+main ul, main ol { margin-left: 1.4rem; }
+h2.md { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3rem; text-transform: none;
+  letter-spacing: 0; color: #d4d4d4; margin-top: 2rem; border-bottom: 1px solid #444; }
+h3.md { font-size: 1.05rem; margin-top: 1.2rem; }
+code { font-family: Consolas, Menlo, monospace; font-size: 0.85em; background: #2a2a2a; padding: 0 0.2em; }
+pre { background: #222; border: 1px solid #444; padding: 0.6rem; margin: 0.6rem 0; overflow: auto;
+  white-space: pre-wrap; word-wrap: break-word; }
+pre code { background: none; padding: 0; }
+table.md { margin: 0.6rem 0; font-size: 0.9rem; }
+table.md th { text-align: left; border-bottom: 2px solid #888; padding: 0.25rem 0.5rem 0.25rem 0; }
+table.md td { padding: 0.3rem 0.5rem 0.3rem 0; }
+.toc { font-size: 0.85rem; border: 1px solid #444; padding: 0.4rem 0.6rem; }
+body.light h2.md { color: #2c2c2c; }
+body.light code { background: #e8e5e1; }
+body.light pre { background: #fff; border-color: #ccc; }
+body.light .toc { border-color: #ccc; }
 @media (max-width: 600px) { body { padding: 0.6rem; } h1 { font-size: 1.4rem; } }
 """
 
@@ -412,13 +432,49 @@ def render_item(it):
     return "\n".join(out)
 
 
-def page(title_suffix, current, tags, items, health, sources, updated):
-    nav = ['<b>all</b>' if current is None else '<a href="index.html">all</a>']
-    for t in tags:
-        nav.append('<b>%s</b>' % e(t) if t == current else '<a href="%s.html">%s</a>' % (e(t), e(t)))
+def nav_html(current, tags):
+    def link(href, label, key):
+        return '<b>%s</b>' % e(label) if key == current else '<a href="%s">%s</a>' % (e(href), e(label))
+    nav = [link("playbook.html", "playbook", "playbook"), link("index.html", "feed", "all")]
+    nav += [link(t + ".html", t, t) for t in tags]
     nav.append('<a href="feed.xml">rss</a>')
     nav.append('<a href="%s">contribute</a>' % e(REPO_URL))
+    return "\n".join(nav)
 
+
+def shell(title, meta, nav, main, footer):
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="A playbook for Claude Code workflows, kept current by a feed of news, releases and tips.">
+<link rel="alternate" type="application/rss+xml" title="%(site)s" href="feed.xml">
+<style>%(css)s</style>
+</head>
+<body>
+<header>
+<h1><a href="index.html">%(site)s</a></h1>
+<div class="meta">%(meta)s
+<button id="theme" style="display:none">light/dark</button></div>
+<nav>%(nav)s</nav>
+</header>
+<main>
+%(main)s
+</main>
+<footer>
+%(footer)s
+<p class="note">An unofficial community project, not affiliated with Anthropic.</p>
+</footer>
+<script>%(js)s</script>
+</body>
+</html>
+""" % {"title": e(title), "site": e(SITE_TITLE), "css": CSS, "meta": meta, "nav": nav,
+       "main": main, "footer": footer, "js": THEME_JS}
+
+
+def feed_page(title_suffix, current, tags, items, health, sources, updated):
     body, last_day = [], None
     for it in items:
         label = day_label(from_iso(it["published"]))
@@ -441,43 +497,149 @@ def page(title_suffix, current, tags, items, health, sources, updated):
         flt = ' <span class="note">(filtered: %s)</span>' % e(s["filter"]) if s["filter"] else ""
         rows.append('<tr><td>%s</td><td><a href="%s">%s</a>%s</td><td>%s</td></tr>'
                     % (e(s["tag"]), e(s["url"]), e(s["name"]), flt, status))
+    footer = ('<h2 id="sources">Sources</h2>\n<table>%s</table>\n'
+              '<p class="note">Know a good source? Add one line to <a href="%s/blob/main/feeds.txt">feeds.txt</a> '
+              'in a pull request; CI checks that it works. Broken sources open an issue automatically.</p>'
+              % ("\n".join(rows), e(REPO_URL)))
+    meta = ("Claude Code news, releases and tips from %d sources. Checked every 2 hours; last change %s UTC. "
+            'The <a href="playbook.html">playbook</a> is reviewed against it.' % (len(sources), e(updated)))
+    title = SITE_TITLE + (" — " + title_suffix if title_suffix else " — feed")
+    return shell(title, meta, nav_html(current, tags), "\n".join(body), footer)
 
-    title = SITE_TITLE + (" — " + title_suffix if title_suffix else "")
-    return """<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%(title)s</title>
-<meta name="description" content="Claude Code news, release notes and workflow tips from several sources, on one plain page.">
-<link rel="alternate" type="application/rss+xml" title="%(site)s" href="feed.xml">
-<style>%(css)s</style>
-</head>
-<body>
-<header>
-<h1><a href="index.html">%(site)s</a></h1>
-<div class="meta">Claude Code news, releases and tips from %(nsrc)d sources. Checked every 2 hours; last change %(updated)s UTC.
-<button id="theme" style="display:none">light/dark</button></div>
-<nav>%(nav)s</nav>
-</header>
-<main>
-%(body)s
-</main>
-<footer>
-<h2 id="sources">Sources</h2>
-<table>%(rows)s</table>
-<p class="note">Know a good source? Add one line to <a href="%(repo)s/blob/main/feeds.txt">feeds.txt</a> in a pull request;
-CI checks that it works. Broken sources open an issue automatically.
-An unofficial community project, not affiliated with Anthropic.</p>
-</footer>
-<script>%(js)s</script>
-</body>
-</html>
-""" % {
-        "title": e(title), "site": e(SITE_TITLE), "css": CSS, "nsrc": len(sources),
-        "updated": e(updated), "nav": "\n".join(nav), "body": "\n".join(body),
-        "rows": "\n".join(rows), "repo": e(REPO_URL), "js": THEME_JS,
-    }
+
+# ---------------------------------------------------------------- markdown (just what the playbook uses)
+
+def md_link(target):
+    """Playbook links are written for GitHub; map relative ones for the site."""
+    if re.match(r"[a-z]+:", target) or target.startswith("#"):
+        return target
+    if target.endswith(".html"):
+        return target.replace("../", "")
+    kind = "tree" if target.endswith("/") else "blob"
+    return "%s/%s/main/playbook/%s" % (REPO_URL, kind, target.rstrip("/"))
+
+
+def md_inline(s):
+    codes = []
+
+    def keep(m):
+        codes.append("<code>%s</code>" % html.escape(m.group(1), quote=False))
+        return "\x00%d\x00" % (len(codes) - 1)
+
+    s = re.sub(r"`([^`]+)`", keep, s)
+    s = html.escape(s, quote=False)
+    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)",
+               lambda m: '<a href="%s">%s</a>' % (e(md_link(html.unescape(m.group(2)))), m.group(1)), s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])", r"<i>\1</i>", s)
+    return re.sub(r"\x00(\d+)\x00", lambda m: codes[int(m.group(1))], s)
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"<[^>]+>", "", s).lower()).strip("-")
+
+
+LIST_ITEM = re.compile(r"^(\s*)(?:[-*]|(\d+)\.)\s+(.*)$")
+
+
+def md_blocks(lines):
+    out, para = [], []
+    i = 0
+
+    def flush():
+        if para:
+            out.append("<p>%s</p>" % md_inline(" ".join(para)))
+            del para[:]
+
+    while i < len(lines):
+        line = lines[i]
+        stripped = line.strip()
+        if not stripped:
+            flush()
+            i += 1
+            continue
+        if stripped.startswith("```"):
+            flush()
+            j = i + 1
+            while j < len(lines) and not lines[j].strip().startswith("```"):
+                j += 1
+            out.append("<pre><code>%s</code></pre>" % html.escape("\n".join(lines[i + 1:j]), quote=False))
+            i = j + 1
+            continue
+        m = re.match(r"^(#{1,3})\s+(.*)$", stripped)
+        if m:
+            flush()
+            n, text = len(m.group(1)), md_inline(m.group(2))
+            out.append('<h%d id="%s" class="md">%s</h%d>' % (n, slug(text), text, n))
+            i += 1
+            continue
+        if stripped.startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|[\s:|-]+\|\s*$", lines[i + 1]):
+            flush()
+            rows = []
+            j = i
+            while j < len(lines) and lines[j].strip().startswith("|"):
+                if j != i + 1:
+                    rows.append([c.strip() for c in lines[j].strip().strip("|").split("|")])
+                j += 1
+            head = "".join("<th>%s</th>" % md_inline(c) for c in rows[0])
+            body = "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % md_inline(c) for c in r) for r in rows[1:])
+            out.append('<table class="md"><tr>%s</tr>%s</table>' % (head, body))
+            i = j
+            continue
+        m = LIST_ITEM.match(line)
+        if m and not para:
+            flush()
+            indent = len(m.group(1))
+            tag = "ol" if m.group(2) else "ul"
+            items = []
+            while i < len(lines):
+                m = LIST_ITEM.match(lines[i])
+                if not m or len(m.group(1)) != indent:
+                    break
+                body = [m.group(3)]
+                i += 1
+                # continuation lines: indented deeper than the marker
+                while i < len(lines) and lines[i].strip() and (len(lines[i]) - len(lines[i].lstrip())) > indent:
+                    body.append(lines[i])
+                    i += 1
+                if len(body) > 1:  # dedent continuation to the shallowest level so nested lists parse
+                    depth = min(len(b) - len(b.lstrip()) for b in body[1:])
+                    body = [body[0]] + [b[depth:] for b in body[1:]]
+                inner = "\n".join(md_blocks(body))
+                if inner.startswith("<p>") and inner.find("</p>") == inner.rfind("</p>"):
+                    inner = inner[3:].replace("</p>", "", 1)
+                elif inner.startswith("<p>"):  # first line, then a nested block
+                    inner = inner[3:].replace("</p>", "", 1)
+                items.append("<li>%s</li>" % inner)
+            out.append("<%s>%s</%s>" % (tag, "".join(items), tag))
+            continue
+        para.append(stripped)
+        i += 1
+    flush()
+    return out
+
+
+def markdown(text):
+    return "\n".join(md_blocks(text.splitlines()))
+
+
+def playbook_page(tags, reviewed):
+    with open(PLAYBOOK_FILE, encoding="utf-8") as f:
+        text = f.read()
+    text = re.sub(r"\A# .*\n", "", text)  # the site header already says it
+    body = markdown(text)
+    toc = ['<a href="#%s">%s</a>' % (slug(md_inline(h)), md_inline(h))
+           for h in re.findall(r"^## (.+)$", text, re.M)]
+    cut = body.find("<h2 id=")
+    if toc and cut > 0:  # contents after the intro, before the first section
+        body = body[:cut] + '<p class="toc"><b>Contents:</b> %s</p>\n' % " &middot; ".join(toc) + body[cut:]
+    meta = ("How to set up projects so Claude Code works fast, checks its own work, and doesn't burn tokens. "
+            'Reviewed against the <a href="index.html">feed</a> through %s.' % e(reviewed or "not yet"))
+    footer = ('<p class="note">Edit <a href="%(r)s/blob/main/playbook/PLAYBOOK.md">PLAYBOOK.md</a> in a pull request. '
+              'Starter files: <a href="%(r)s/tree/main/playbook/templates">templates</a>. '
+              'Setup instructions for Claude: <a href="%(r)s/blob/main/playbook/SETUP.md">SETUP.md</a>.</p>'
+              % {"r": e(REPO_URL)})
+    return shell(SITE_TITLE + " — playbook", meta, nav_html("playbook", tags), body, footer)
 
 
 def rss(items, updated):
@@ -512,15 +674,35 @@ def render_site(store, health, sources, updated):
         if s["tag"] not in tags:
             tags.append(s["tag"])
     label = updated.strftime("%Y-%m-%d %H:%M")
-    write(os.path.join(SITE_DIR, "index.html"), page("", None, tags, items, health, sources, label))
+    write(os.path.join(SITE_DIR, "index.html"), feed_page("", "all", tags, items, health, sources, label))
     for t in tags:
         write(os.path.join(SITE_DIR, t + ".html"),
-              page(t, t, tags, [i for i in items if i["tag"] == t], health, sources, label))
+              feed_page(t, t, tags, [i for i in items if i["tag"] == t], health, sources, label))
+    write(os.path.join(SITE_DIR, "playbook.html"), playbook_page(tags, read_reviewed()))
     write(os.path.join(SITE_DIR, "feed.xml"), rss(items, updated))
     write(os.path.join(SITE_DIR, ".nojekyll"), "")
+    keep = {"index.html", "playbook.html"} | {t + ".html" for t in tags}
     for name in os.listdir(SITE_DIR):  # drop pages of tags that no longer exist
-        if name.endswith(".html") and name != "index.html" and name[:-5] not in tags:
+        if name.endswith(".html") and name not in keep:
             os.remove(os.path.join(SITE_DIR, name))
+
+
+def read_reviewed():
+    try:
+        with open(REVIEWED_FILE, encoding="utf-8") as f:
+            return f.read().strip() or None
+    except FileNotFoundError:
+        return None
+
+
+def review_queue(store):
+    """Feed items that arrived after the playbook's last review, oldest first."""
+    since = read_reviewed() or "0000"
+    queue = sorted((v for v in store.values() if v["first_seen"][:10] > since), key=lambda v: v["first_seen"])
+    print("Playbook last reviewed through %s. %d items since:\n" % (since, len(queue)))
+    for v in queue:
+        print("- [%s] %s (%s)\n  %s\n  %s\n" % (v["tag"], v["title"], ", ".join(s["name"] for s in v["sources"]),
+                                               v["url"], v["summary"]))
 
 
 # ---------------------------------------------------------------- main
@@ -533,10 +715,15 @@ def report(results):
 
 
 def main(argv):
+    if hasattr(sys.stdout, "reconfigure"):  # feed titles carry emoji; Windows consoles default to cp1252
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sources, errors = read_sources()
     if errors:
         print("\n".join(errors))
         return 1
+    if "--review-queue" in argv:
+        review_queue(load_json(ITEMS_FILE, {}))
+        return 0
     if "--offline" in argv:
         store = load_json(ITEMS_FILE, {})
         meta = load_json(os.path.join(DATA_DIR, "meta.json"), {})

@@ -14,7 +14,7 @@
 # work fine in a personal reader, e.g. https://www.reddit.com/r/ClaudeAI/top/.rss?t=day
 
 # Official, from Anthropic
-official | Anthropic News | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+official | Anthropic News | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml | claude code|agent|skill|developer|introducing claude
 official | Anthropic Engineering | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
 
 # Release notes

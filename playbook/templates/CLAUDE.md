@@ -1,0 +1,38 @@
+# <Project name>
+
+<One sentence: what this is and who it's for.>
+
+Read `STATE.md` first; rewrite it whole before you finish (see "STATE.md" below).
+
+## Commands
+
+- Fast check (run after every change): `<one test file / changed module, e.g. pytest tests/test_x.py>`
+- Full check (before commit): `<whole suite + lint + typecheck>`
+- Run: `<how to start it headless or with a text view>`
+
+Checks print PASS/FAIL with the number that decided it. Show the command and its output when you say something works.
+
+## Rules
+
+<Only what the code can't tell you. Each rule has its reason. Delete any rule that never fires.>
+
+- <Decision not in the code, e.g. "SQLite, not Postgres: single-user desktop app. Don't relitigate.">
+- <Misleading code, e.g. "src/legacy/ is live but don't copy its patterns.">
+- No new dependencies without asking (each one is code we maintain).
+- Never weaken, skip, or delete a test to get green. If a check is wrong, say so and ask.
+
+## Docs
+
+- Before touching <area>, read `docs/<area>.md`.
+
+## Open questions (ask, don't decide)
+
+- <Question>: <options, your current lean>
+
+## STATE.md
+
+One screen, rewritten whole (not appended) at the end of each session: what passes and fails with numbers, what changed, what waits on the owner (each with a recommendation), what's next.
+
+## Compact instructions
+
+Keep the verdict output, the files changed, and any open question.

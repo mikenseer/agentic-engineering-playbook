@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Code Feed — community</title>
-<meta name="description" content="Claude Code news, release notes and workflow tips from several sources, on one plain page.">
-<link rel="alternate" type="application/rss+xml" title="Claude Code Feed" href="feed.xml">
+<title>Claude Code Playbook — community</title>
+<meta name="description" content="A playbook for Claude Code workflows, kept current by a feed of news, releases and tips.">
+<link rel="alternate" type="application/rss+xml" title="Claude Code Playbook" href="feed.xml">
 <style>
 * { margin: 0; padding: 0; }
 body { font-family: Georgia, 'Times New Roman', serif; max-width: 900px; margin: 0 auto;
@@ -47,21 +47,39 @@ body.light .sum { color: #444; }
 body.light .t-official, body.light .hot { color: #a65c00; } body.light .t-releases { color: #2e7d32; }
 body.light .t-blogs { color: #7b3fb5; } body.light .t-community { color: #b71c1c; }
 body.light .t-other { color: #00796b; }
+main p, main li { margin: 0.5rem 0; }
+main ul, main ol { margin-left: 1.4rem; }
+h2.md { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3rem; text-transform: none;
+  letter-spacing: 0; color: #d4d4d4; margin-top: 2rem; border-bottom: 1px solid #444; }
+h3.md { font-size: 1.05rem; margin-top: 1.2rem; }
+code { font-family: Consolas, Menlo, monospace; font-size: 0.85em; background: #2a2a2a; padding: 0 0.2em; }
+pre { background: #222; border: 1px solid #444; padding: 0.6rem; margin: 0.6rem 0; overflow: auto;
+  white-space: pre-wrap; word-wrap: break-word; }
+pre code { background: none; padding: 0; }
+table.md { margin: 0.6rem 0; font-size: 0.9rem; }
+table.md th { text-align: left; border-bottom: 2px solid #888; padding: 0.25rem 0.5rem 0.25rem 0; }
+table.md td { padding: 0.3rem 0.5rem 0.3rem 0; }
+.toc { font-size: 0.85rem; border: 1px solid #444; padding: 0.4rem 0.6rem; }
+body.light h2.md { color: #2c2c2c; }
+body.light code { background: #e8e5e1; }
+body.light pre { background: #fff; border-color: #ccc; }
+body.light .toc { border-color: #ccc; }
 @media (max-width: 600px) { body { padding: 0.6rem; } h1 { font-size: 1.4rem; } }
 </style>
 </head>
 <body>
 <header>
-<h1><a href="index.html">Claude Code Feed</a></h1>
-<div class="meta">Claude Code news, releases and tips from 8 sources. Checked every 2 hours; last change 2026-11-29 04:50 UTC.
+<h1><a href="index.html">Claude Code Playbook</a></h1>
+<div class="meta">Claude Code news, releases and tips from 8 sources. Checked every 2 hours; last change 2026-11-29 05:00 UTC. The <a href="playbook.html">playbook</a> is reviewed against it.
 <button id="theme" style="display:none">light/dark</button></div>
-<nav><a href="index.html">all</a>
+<nav><a href="playbook.html">playbook</a>
+<a href="index.html">feed</a>
 <a href="official.html">official</a>
 <a href="releases.html">releases</a>
 <a href="blogs.html">blogs</a>
 <b>community</b>
 <a href="feed.xml">rss</a>
-<a href="https://github.com/OWNER/claude-code-feed">contribute</a></nav>
+<a href="https://github.com/mikenseer/claude-code-playbook">contribute</a></nav>
 </header>
 <main>
 <h2>Saturday, November 28, 2026</h2>
@@ -144,7 +162,7 @@ body.light .t-other { color: #00796b; }
 </main>
 <footer>
 <h2 id="sources">Sources</h2>
-<table><tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml">Anthropic News</a></td><td><span class="ok">ok</span></td></tr>
+<table><tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml">Anthropic News</a> <span class="note">(filtered: claude code|agent|skill|developer|introducing claude)</span></td><td><span class="ok">ok</span></td></tr>
 <tr><td>official</td><td><a href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml">Anthropic Engineering</a></td><td><span class="ok">ok</span></td></tr>
 <tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code/releases.atom">Claude Code</a></td><td><span class="ok">ok</span></td></tr>
 <tr><td>releases</td><td><a href="https://github.com/anthropics/claude-code-action/releases.atom">Claude Code Action</a></td><td><span class="ok">ok</span></td></tr>
@@ -152,9 +170,8 @@ body.light .t-other { color: #00796b; }
 <tr><td>blogs</td><td><a href="https://simonwillison.net/tags/claude-code.atom">Simon Willison</a></td><td><span class="ok">ok</span></td></tr>
 <tr><td>blogs</td><td><a href="https://www.latent.space/feed">Latent Space</a> <span class="note">(filtered: claude|anthropic)</span></td><td><span class="ok">ok</span></td></tr>
 <tr><td>community</td><td><a href="https://hnrss.org/newest?q=claude+code&amp;points=20">Hacker News</a></td><td><span class="ok">ok</span></td></tr></table>
-<p class="note">Know a good source? Add one line to <a href="https://github.com/OWNER/claude-code-feed/blob/main/feeds.txt">feeds.txt</a> in a pull request;
-CI checks that it works. Broken sources open an issue automatically.
-An unofficial community project, not affiliated with Anthropic.</p>
+<p class="note">Know a good source? Add one line to <a href="https://github.com/mikenseer/claude-code-playbook/blob/main/feeds.txt">feeds.txt</a> in a pull request; CI checks that it works. Broken sources open an issue automatically.</p>
+<p class="note">An unofficial community project, not affiliated with Anthropic.</p>
 </footer>
 <script>
 (function () {

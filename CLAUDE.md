@@ -1,26 +1,34 @@
-# Claude Code Feed
+# Claude Code Playbook
 
-A static aggregator of Claude Code news. `build.py` (stdlib Python, one file) reads `feeds.txt`, fetches every feed, merges items into `data/items.json` (keyed by normalised URL, so one story from two sources becomes one item), and writes `docs/` (index, one page per tag, `feed.xml`). A GitHub Action runs it every 2 hours and commits what changed; Pages serves `docs/`.
+A playbook for Claude Code workflows (`playbook/`) kept current by a feed. `build.py` (stdlib Python, one file) reads `feeds.txt`, fetches every feed, merges items into `data/items.json` (keyed by normalised URL, so one story from two sources is one item), and writes `docs/`: the feed pages, `playbook.html` rendered from `playbook/PLAYBOOK.md`, and `feed.xml`. A GitHub Action runs it every 2 hours and commits what changed; Pages serves `docs/`.
+
+This repo should follow its own playbook. If a rule here contradicts `PLAYBOOK.md`, fix one of them.
 
 ## Commands
 
 ```bash
-python build.py --check    # fetch all sources; exit 1 if any fails or has no items. Run before any PR.
-python build.py --offline  # rebuild docs/ from data/ (no network). Use for design changes.
-python build.py            # full run (the Action does this; you rarely need to)
+python build.py --check         # fetch all sources; exit 1 if any fails or has no items. Run before a feeds PR.
+python build.py --offline       # rebuild docs/ from data/, no network. Run after editing the playbook or the design.
+python build.py --review-queue  # feed items that arrived since playbook/REVIEWED
 ```
 
 ## Rules
 
-- **Standard library only**, one file. Don't add dependencies or split the script without a strong reason.
-- **The page works with JavaScript off and on old e-reader browsers.** No CSS custom properties, grid/flex-only layouts, or ES2015+ JS. The one script (theme toggle) is ES5 and optional.
-- **Deterministic output.** No relative times ("3h ago"), "Today" labels, or build timestamps in `docs/`; output may change only when items or source health change, otherwise every scheduled run commits.
-- **Don't commit `data/` or `docs/` by hand in a PR**; the Action regenerates them. A PR touches `feeds.txt` and/or `build.py` (and docs).
+- **Standard library only, one file.** Don't add dependencies or split `build.py` without a strong reason (anyone should be able to fork and run it).
+- **Pages work with JavaScript off on old e-reader browsers.** No CSS custom properties, grid- or flex-only layouts, or ES2015+ JS. The theme toggle is ES5 and optional.
+- **Deterministic output.** No relative times, "Today" labels, or build timestamps in `docs/`; otherwise every scheduled run commits.
+- **Don't hand-edit `data/` or `docs/` in a PR.** The Action regenerates them.
+- **The Markdown renderer supports only what the playbook uses:** headings, paragraphs, lists (one nesting level), tables, code blocks, inline code, bold, italic, links. Check `docs/playbook.html` after `--offline` when you use anything new.
+
+## Playbook review round
+
+1. `python build.py --review-queue`. Skim titles; open only items that might change practice (new features, changed defaults, cost changes, deprecations, well-argued workflow posts with evidence).
+2. For each one that matters, edit the relevant section of `playbook/PLAYBOOK.md` (and `templates/` or `SETUP.md` if affected). Add the link to that section's sources. Cut advice that's now wrong instead of adding caveats.
+3. Keep the playbook short. A new section has to earn its place; prefer one line in an existing section.
+4. Write today's date (`YYYY-MM-DD`) to `playbook/REVIEWED`, run `--offline`, and open a PR listing each change with its source and, for items you skipped, one line on why as a group ("12 release notes with bug fixes only").
+
+Don't add hearsay. A tip needs a source: docs, a release note, a post from someone who measured it, or a result you reproduced.
 
 ## Adding a source
 
-1. Find the feed URL (RSS or Atom). It must fetch without login or anti-bot walls. Reddit is excluded for that reason.
-2. Fetch it once and read a few items. Is it mostly signal about Claude Code? A general feed needs a filter regex (4th field). Does it add something the current sources don't?
-3. Add one line in the right section of `feeds.txt`, run `python build.py --check`, and open a PR saying what the source covers and why.
-
-Don't add feeds that duplicate an existing one (e.g. a mirror of the changelog), aggregators of aggregators, or SEO content farms.
+The feed must fetch without login or anti-bot walls (so no Reddit), be mostly signal about Claude Code (a general feed needs a filter regex), and add something the current sources don't. One line in `feeds.txt`, run `--check`, open a PR saying what it covers.

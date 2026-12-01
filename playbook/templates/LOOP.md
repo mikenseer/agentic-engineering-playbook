@@ -32,6 +32,7 @@ How to work when nobody is watching. Start with: `/loop do one round per LOOP.md
 
 - The queue has no unblocked items.
 - The same check still fails after three rounds of fixes: write what you tried to "Waits on you".
+- The verdict got worse two rounds in a row: revert to the last passing commit and write what happened to "Waits on you".
 - `<N>` rounds have run since the owner last wrote in `STATE.md`.
 - Anything would need a decision on the "may not" list.
 

@@ -78,8 +78,9 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Never weaken a test or threshold to get green.** Keep thresholds in a file so loosening one is a visible diff.
 - **Fix flaky tests at the cause.** Never skip, sleep, or retry.
 - **After three failed attempts at the same check, stop and bring in a person.**
+- **When fixes start breaking other things, stop patching.** Go back to the last passing commit (or `/rewind`) and restart with a better prompt that includes what you learned. A verdict getting worse across rounds is a stop signal, even if each round reports progress.
 - **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure.
-- **Get a fresh review:** `/code-review`, or a read-only subagent comparing the diff to `SPEC.md`.
+- **Get a fresh review:** `/code-review`, or a read-only subagent comparing the diff to `SPEC.md`. A different model, or another provider's, has different blind spots. Reviewers asked for flaws always find some, so ask for findings ranked by severity, each with a concrete way it fails, and decide yourself which matter. Don't loop reviewers until they agree.
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
 *Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/).*

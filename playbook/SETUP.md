@@ -26,6 +26,7 @@ Work through these in order. Ask the owner before anything you can't learn from 
    - `CODEOWNERS` and branch protection on tests and CI;
    - a pull request template the owner fills in;
    - hooks for rules that can't have exceptions;
+   - a `REVIEW.md` from https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/templates/REVIEW.md, filled in with what this project must never ship;
    - a read-only reviewer subagent;
    - skills for repeated procedures.
 9. **Show the owner** the files and the verdict output, then stop.

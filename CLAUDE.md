@@ -19,6 +19,7 @@ python build.py --review-queue  # feed items that arrived since playbook/REVIEWE
 - **Deterministic output.** No relative times, "Today" labels, or build timestamps in `docs/`; otherwise every scheduled run commits.
 - **Don't hand-edit `data/` or `docs/` in a PR.** The Action regenerates them.
 - **The Action commits to `main` every 2 hours, so pull before pushing.** If a rebase conflicts in `docs/`, keep the remote `data/`, run `--offline`, and add the regenerated `docs/`.
+- **The feed Action pushes to `main` without CI or review.** That's deliberate: it only writes `data/` and `docs/`, which are generated. Other changes come from the owner or a reviewed pull request; run `--offline` and check the page before pushing.
 - **The Markdown renderer supports only what the playbook uses:** headings, paragraphs, lists (one nesting level), tables, code blocks, inline code, bold, italic, links. Check `docs/index.html` after `--offline` when you use anything new.
 
 ## Playbook review round

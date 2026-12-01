@@ -61,8 +61,9 @@ In Anthropic's memory research, one small file rewritten as work progressed did 
 1. **Get interviewed:** "Interview me until you could write the spec, then write SPEC.md." For smaller tasks, "ask me questions before you start" does the same job.
 2. **Use plan mode** (Shift+Tab). Claude reads and proposes; nothing changes until you approve.
 3. **Record decisions and open questions,** so new sessions don't reopen the first or quietly decide the second.
-4. **Split the work into milestones that each end in a verdict.**
-5. **Build in a fresh session** from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.
+4. **Say what must never happen:** lost data, a broken public API, a leaked secret. Turn each into a check or a deny rule.
+5. **Split the work into milestones that each end in a verdict.**
+6. **Build in a fresh session** from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.
 
 *Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Common workflows](https://code.claude.com/docs/en/common-workflows).*
 
@@ -73,7 +74,7 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Every check prints PASS or FAIL with the deciding number:** `bench: FAIL 7.2 ms/tick (budget 5.0)`.
 - **Make state visible without a screen:** headless mode, text dumps, screenshots, state hashes.
 - **Keep two tiers:** a fast check (seconds, after every change) and a full check (before commit). Put both commands in `CLAUDE.md`.
-- **Ask for the command and its output,** not "tests pass".
+- **An answer isn't evidence.** Ask for the command and its output, not "tests pass".
 - **Never weaken a test or threshold to get green.** Keep thresholds in a file so loosening one is a visible diff.
 - **Fix flaky tests at the cause.** Never skip, sleep, or retry.
 - **After three failed attempts at the same check, stop and bring in a person.**
@@ -166,7 +167,7 @@ Agents write the code. The person who approves a push owns it, as if they had ty
 
 ## Quality gates you own
 
-Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.
+**A score is a picture of the job, not the job.** Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.
 
 - **Mutation testing:** a tool deliberately breaks the code and expects a test to fail; changes that survive reveal weak tests. High coverage with weak assertions is easy to produce. Tools: mutmut, Stryker, PIT, cargo-mutants.
 - **Acceptance tests** you write or approve, readable by a non-programmer.
@@ -180,6 +181,7 @@ Passing tests show only what the tests check. To keep agent-written code sound o
   - money and personal data;
   - any change to tests, thresholds or CI.
 - **Protect the gates:** `CODEOWNERS` on tests and CI, branch protection, a hook that blocks edits to the limits file.
+- **Every path to `main` goes through the gates:** bots, hotfixes, direct pushes, unattended runs. List the paths that skip them and decide each one on purpose.
 - **Record significant decisions:** context, decision, consequences.
 
 ## Subagents
@@ -221,7 +223,7 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 
 ## Rules vs guarantees
 
-Prompts, `CLAUDE.md` and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced every time.
+**Telling an agent not to do something doesn't stop it.** Prompts, `CLAUDE.md` and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced every time.
 
 - **If something must always or never happen,** make it a hook or a deny rule. An instruction in the conversation can be lost when it compacts; deny rules hold in every permission mode.
 - **If it's a preference,** write it down and let Claude judge.

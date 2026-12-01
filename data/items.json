@@ -741,6 +741,20 @@
   "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
   "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/"
  },
+ "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": {
+  "first_seen": "2026-12-01T16:11:49Z",
+  "published": "2026-12-01T02:30:07Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50710011",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "From one Claude Code session to a team of agents",
+  "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+ },
  "https://session-vault.dev/": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-26T13:43:14Z",

@@ -461,6 +461,20 @@
   "title": "Claude Code Action v1.0.292",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292"
  },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293": {
+  "first_seen": "2026-12-03T16:38:55Z",
+  "published": "2026-12-03T00:20:42Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.292...v1.0.293",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.293",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293"
+ },
  "https://github.com/anthropics/claude-code/issues/107757": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-05T22:17:15Z",
@@ -657,6 +671,20 @@
   "title": "Claude Code v2.1.334",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.335": {
+  "first_seen": "2026-12-03T16:38:55Z",
+  "published": "2026-12-03T00:17:36Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.335",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",
@@ -726,6 +754,20 @@
   "tag": "blogs",
   "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
   "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/"
+ },
+ "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
+  "first_seen": "2026-12-03T16:38:55Z",
+  "published": "2026-12-03T06:03:43Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+  "tag": "blogs",
+  "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+  "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
  },
  "https://news.ycombinator.com/item?id=50286306": {
   "first_seen": "2026-11-29T05:00:41Z",

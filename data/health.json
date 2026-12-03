@@ -12,6 +12,8 @@
   "name": "Claude Code"
  },
  "https://hnrss.org/newest?q=claude+code&points=20": {
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
+  "failing_since": "2026-12-03T18:32:49Z",
   "last_ok_day": "2026-12-03",
   "name": "Hacker News"
  },

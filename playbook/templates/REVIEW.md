@@ -2,6 +2,8 @@
 
 Read by `/code-review` and Code Review from the default branch. Protect that branch so a pull request can't change its own review rules. Project context lives in `CLAUDE.md`; keep this file to what changes a review.
 
+This is the root file. A folder that needs stricter rules (payments, auth, migrations) can have its own `REVIEW.md`; reviews of changes under that folder follow both.
+
 ## What Important means here
 
 Important: the change breaks behavior, loses or leaks data, weakens a check, or blocks a rollback. Examples for this project: `<incorrect results in X, unscoped queries, secrets or personal data in logs, migrations that aren't backward compatible>`.

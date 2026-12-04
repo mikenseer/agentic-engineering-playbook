@@ -12,9 +12,7 @@
   "name": "Claude Code"
  },
  "https://hnrss.org/newest?q=claude+code&points=20": {
-  "error": "HTTPError: HTTP Error 502: Bad Gateway",
-  "failing_since": "2026-12-03T18:32:49Z",
-  "last_ok_day": "2026-12-03",
+  "last_ok_day": "2026-12-04",
   "name": "Hacker News"
  },
  "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml": {

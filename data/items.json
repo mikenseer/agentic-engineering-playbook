@@ -475,6 +475,20 @@
   "title": "Claude Code Action v1.0.293",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293"
  },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294": {
+  "first_seen": "2026-12-04T09:43:51Z",
+  "published": "2026-12-03T20:18:28Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.293...v1.0.294",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.294",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294"
+ },
  "https://github.com/anthropics/claude-code/issues/107757": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-05T22:17:15Z",
@@ -684,6 +698,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.335",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.336": {
+  "first_seen": "2026-12-04T09:43:51Z",
+  "published": "2026-12-03T20:16:11Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.336",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

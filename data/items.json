@@ -293,6 +293,20 @@
   "title": "Claude Agent SDK (Python) v0.2.189",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190": {
+  "first_seen": "2026-12-05T02:28:48Z",
+  "published": "2026-12-04T20:32:18Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.190/ pip install claude-agent-sdk==0.2.190",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.190",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -488,6 +502,20 @@
   "tag": "releases",
   "title": "Claude Code Action v1.0.294",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294"
+ },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295": {
+  "first_seen": "2026-12-05T02:28:48Z",
+  "published": "2026-12-04T19:28:05Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "Full Changelog: v1.0.294...v1.0.295",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.295",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295"
  },
  "https://github.com/anthropics/claude-code/issues/107757": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -713,6 +741,20 @@
   "title": "Claude Code v2.1.336",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.337": {
+  "first_seen": "2026-12-05T02:28:48Z",
+  "published": "2026-12-04T19:25:32Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.337",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",
@@ -796,6 +838,20 @@
   "tag": "blogs",
   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
   "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+ },
+ "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
+  "first_seen": "2026-12-05T02:28:48Z",
+  "published": "2026-12-04T19:48:56Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+  "tag": "blogs",
+  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+  "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
  },
  "https://news.ycombinator.com/item?id=50286306": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -908,20 +964,6 @@
   "tag": "blogs",
   "title": "Locating the source of a mysterious beep with Claude",
   "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
- },
- "https://simonwillison.net/2026/Oct/20/battledrones": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-20T19:34:19Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Simon Willison"
-   }
-  ],
-  "summary": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones (play it here). Unlike my previous experiments, this one is actually fun to play. I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it…",
-  "tag": "blogs",
-  "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
-  "url": "https://simonwillison.net/2026/Oct/20/battledrones/"
  },
  "https://simonwillison.net/2026/Oct/28/vibe-game-development": {
   "first_seen": "2026-11-29T05:00:41Z",

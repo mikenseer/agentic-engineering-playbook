@@ -797,6 +797,20 @@
   "title": "Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals",
   "url": "https://github.com/sshah03/recalc"
  },
+ "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
+  "first_seen": "2026-12-05T13:25:57Z",
+  "published": "2026-12-05T02:53:58Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 4, 2026 — Is this loss?",
+  "tag": "blogs",
+  "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+  "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+ },
  "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-20T07:12:24Z",

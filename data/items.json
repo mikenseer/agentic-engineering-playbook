@@ -769,20 +769,6 @@
   "title": "Tokendoctor – See what your Claude Code use overpays",
   "url": "https://github.com/localixai/tokendoctor"
  },
- "https://github.com/rbartoli/agent-usage-guard": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-22T18:02:38Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50198936",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Show HN: agent-usage-guard – a Claude Code mod to protect your usage window",
-  "url": "https://github.com/rbartoli/agent-usage-guard"
- },
  "https://github.com/sshah03/recalc": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-08T15:12:07Z",

@@ -125,6 +125,20 @@
   "title": "Claude Code VS Code extension with backdoor released on Cursor marketplace",
   "url": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2"
  },
+ "https://getfrostbyte.dev/?via=hn": {
+  "first_seen": "2026-12-08T17:42:44Z",
+  "published": "2026-12-07T23:38:36Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50802246",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building…",
+  "tag": "community",
+  "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+  "url": "https://getfrostbyte.dev/?via=hn"
+ },
  "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-10-29T03:33:42Z",
@@ -1034,20 +1048,6 @@
   "tag": "community",
   "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
   "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
- },
- "https://twitter.com/chrislakin/status/2113358733548081528": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-24T10:26:30Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50219875",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Claude Code slyly adding users' emails to outbound HTTP",
-  "url": "https://twitter.com/chrislakin/status/2113358733548081528"
  },
  "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
   "first_seen": "2026-11-29T05:00:41Z",

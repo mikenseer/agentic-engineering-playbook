@@ -755,6 +755,20 @@
   "title": "Claude Code v2.1.337",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.339": {
+  "first_seen": "2026-12-08T05:05:55Z",
+  "published": "2026-12-07T21:23:46Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\"…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.339",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",
@@ -922,6 +936,20 @@
   "tag": "community",
   "title": "Back up your Claude Code sessions and use them on any machine",
   "url": "https://session-vault.dev/"
+ },
+ "https://simonwillison.net/2026/Dec/7/transcribe-2": {
+  "first_seen": "2026-12-08T05:05:55Z",
+  "published": "2026-12-07T21:46:56Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Simon Willison"
+   }
+  ],
+  "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…",
+  "tag": "blogs",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
  },
  "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
   "first_seen": "2026-11-29T05:00:41Z",

@@ -797,6 +797,20 @@
   "title": "Claude Code v2.1.340",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.341": {
+  "first_seen": "2026-12-09T21:12:05Z",
+  "published": "2026-12-09T20:25:55Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.341",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",

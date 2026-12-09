@@ -783,6 +783,20 @@
   "title": "Claude Code v2.1.339",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.340": {
+  "first_seen": "2026-12-09T04:50:32Z",
+  "published": "2026-12-08T22:05:51Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",

@@ -1,14 +1,14 @@
 {
  "https://github.com/anthropics/claude-agent-sdk-python/releases.atom": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Claude Agent SDK (Python)"
  },
  "https://github.com/anthropics/claude-code-action/releases.atom": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Claude Code Action"
  },
  "https://github.com/anthropics/claude-code/releases.atom": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Claude Code"
  },
  "https://hnrss.org/newest?q=claude+code&points=20": {
@@ -18,19 +18,19 @@
   "name": "Hacker News"
  },
  "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Anthropic Engineering"
  },
  "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Anthropic News"
  },
  "https://simonwillison.net/tags/claude-code.atom": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Simon Willison"
  },
  "https://www.latent.space/feed": {
-  "last_ok_day": "2026-12-10",
+  "last_ok_day": "2026-12-11",
   "name": "Latent Space"
  }
 }

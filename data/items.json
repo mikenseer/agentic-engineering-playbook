@@ -307,6 +307,20 @@
   "title": "Claude Agent SDK (Python) v0.2.190",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.191": {
+  "first_seen": "2026-12-11T05:56:00Z",
+  "published": "2026-12-10T16:57:57Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.191/ pip install claude-agent-sdk==0.2.191",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.191",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.191"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -810,6 +824,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.341",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.345": {
+  "first_seen": "2026-12-11T05:56:00Z",
+  "published": "2026-12-10T22:04:55Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.345",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

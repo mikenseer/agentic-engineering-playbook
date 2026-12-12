@@ -573,6 +573,20 @@
   "title": "Claude Code Action v1.0.297",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297"
  },
+ "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298": {
+  "first_seen": "2026-12-12T14:52:43Z",
+  "published": "2026-12-12T02:23:19Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code Action"
+   }
+  ],
+  "summary": "What's Changed Other changes Add an approvals policy by @mhegazy in #2155 Stop only if config can't be restored safely from the base branch by @mhegazy in #2139 Check flag values in gh.sh by @mhegazy in #2156 Build prompt text from GitHub's rendered HTML by @mhegazy in #2162…",
+  "tag": "releases",
+  "title": "Claude Code Action v1.0.298",
+  "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298"
+ },
  "https://github.com/anthropics/claude-code/issues/107757": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-05T22:17:15Z",
@@ -1104,20 +1118,6 @@
   "tag": "blogs",
   "title": "Locating the source of a mysterious beep with Claude",
   "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
- },
- "https://simonwillison.net/2026/Oct/28/vibe-game-development": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-28T13:55:15Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Simon Willison"
-   }
-  ],
-  "summary": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new…",
-  "tag": "blogs",
-  "title": "The October inflection point for vibe game development",
-  "url": "https://simonwillison.net/2026/Oct/28/vibe-game-development/"
  },
  "https://status.claude.com/incidents/nn11wk485zfn": {
   "first_seen": "2026-11-29T05:00:41Z",

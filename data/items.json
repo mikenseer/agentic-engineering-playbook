@@ -979,20 +979,6 @@
   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
  },
- "https://news.ycombinator.com/item?id=50286306": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-29T09:06:12Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "The prompt issue: https://github.com/anthropics/claude-code/issues/81138 The LLM sends it to websites: https://www.reddit.com/r/ClaudeCode/comments/1xhqvzn/opus_55_just_shared_my_email_address/ Comments URL: https://news.ycombinator.com/item?id=50286306 Points: 43 # Comments: 5",
-  "tag": "community",
-  "title": "Tell HN: Claude Code adds your email to the prompt, the LLM sends it to websites",
-  "url": "https://news.ycombinator.com/item?id=50286306"
- },
  "https://news.ycombinator.com/item?id=50480909": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-13T09:51:59Z",

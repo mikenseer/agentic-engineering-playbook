@@ -97,34 +97,6 @@
   "title": "How the Claude Code team thinks about verification",
   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
  },
- "https://cyberplace.social/@GossiTheDog/117528831681803563": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-30T11:05:53Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50302334",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Backdoors in official Claude Code extensions",
-  "url": "https://cyberplace.social/@GossiTheDog/117528831681803563"
- },
- "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-30T10:22:51Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50301983",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Claude Code VS Code extension with backdoor released on Cursor marketplace",
-  "url": "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2"
- },
  "https://getfrostbyte.dev/?via=hn": {
   "first_seen": "2026-12-08T17:42:44Z",
   "published": "2026-12-07T23:38:36Z",
@@ -992,20 +964,6 @@
   "tag": "community",
   "title": "Tell HN: Claude Code Is Down",
   "url": "https://news.ycombinator.com/item?id=50480909"
- },
- "https://phorion.io/blog/offical-claude-code-vsx-compromise": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-10-30T07:09:12Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50300683",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "https://cursor.com/blog/claude-code-extension-security-notic... Comments URL: https://news.ycombinator.com/item?id=50300683 Points: 1014 # Comments: 553",
-  "tag": "community",
-  "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-  "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/"
  },
  "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": {
   "first_seen": "2026-12-01T16:11:49Z",

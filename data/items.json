@@ -293,6 +293,20 @@
   "title": "Claude Agent SDK (Python) v0.2.192",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194": {
+  "first_seen": "2026-12-15T12:45:24Z",
+  "published": "2026-12-15T00:10:17Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "New Features wait_for_background_agents option: When enabled, receive_response() keeps reading after a ResultMessage while background sub-agents are still running, yielding their results as they finish. Without it, background work started by Claude could be silently lost on…",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.194",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -852,6 +866,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.346",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.347": {
+  "first_seen": "2026-12-15T12:45:24Z",
+  "published": "2026-12-14T19:55:28Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.347",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

@@ -881,6 +881,20 @@
   "title": "Claude Code v2.1.347",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.348": {
+  "first_seen": "2026-12-16T06:59:45Z",
+  "published": "2026-12-15T20:07:02Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.348",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",

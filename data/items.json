@@ -13,6 +13,20 @@
   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
  },
+ "https://anthropic.com/news/model-hardware-standard-arm": {
+  "first_seen": "2026-12-16T18:58:31Z",
+  "published": "2026-12-16T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+  "tag": "official",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+ },
  "https://anthropic.com/research/building-strong-safety-evaluations": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-13T00:00:00Z",
@@ -894,6 +908,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.348",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": {
+  "first_seen": "2026-12-16T18:58:31Z",
+  "published": "2026-12-16T18:15:07Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.349",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

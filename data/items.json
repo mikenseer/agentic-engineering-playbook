@@ -13,6 +13,20 @@
   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
  },
+ "https://anthropic.com/conjectures": {
+  "first_seen": "2026-12-17T22:10:07Z",
+  "published": "2026-12-17T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in…",
+  "tag": "official",
+  "title": "Introducing Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures"
+ },
  "https://anthropic.com/news/model-hardware-standard-arm": {
   "first_seen": "2026-12-16T18:58:31Z",
   "published": "2026-12-16T00:00:00Z",
@@ -362,6 +376,20 @@
   "tag": "releases",
   "title": "Claude Agent SDK (Python) v0.2.198",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199": {
+  "first_seen": "2026-12-17T22:10:07Z",
+  "published": "2026-12-17T19:27:35Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.199/ pip install claude-agent-sdk==0.2.199",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.199",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199"
  },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -992,6 +1020,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.351",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.352": {
+  "first_seen": "2026-12-17T22:10:07Z",
+  "published": "2026-12-17T18:35:15Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.352",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

@@ -321,6 +321,48 @@
   "title": "Claude Agent SDK (Python) v0.2.194",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196": {
+  "first_seen": "2026-12-17T01:26:33Z",
+  "published": "2026-12-16T19:07:51Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.196/ pip install claude-agent-sdk==0.2.196",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.196",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197": {
+  "first_seen": "2026-12-17T01:26:33Z",
+  "published": "2026-12-16T20:30:40Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.197/ pip install claude-agent-sdk==0.2.197",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.197",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198": {
+  "first_seen": "2026-12-17T01:26:33Z",
+  "published": "2026-12-16T23:59:23Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.198/ pip install claude-agent-sdk==0.2.198",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.198",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -922,6 +964,34 @@
   "tag": "releases",
   "title": "Claude Code v2.1.349",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.350": {
+  "first_seen": "2026-12-17T01:26:33Z",
+  "published": "2026-12-16T19:45:09Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tag": "releases",
+  "title": "Claude Code v2.1.350",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.351": {
+  "first_seen": "2026-12-17T01:26:33Z",
+  "published": "2026-12-16T23:15:14Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tag": "releases",
+  "title": "Claude Code v2.1.351",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

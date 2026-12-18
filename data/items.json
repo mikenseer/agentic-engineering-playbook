@@ -391,6 +391,20 @@
   "title": "Claude Agent SDK (Python) v0.2.199",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200": {
+  "first_seen": "2026-12-18T22:05:16Z",
+  "published": "2026-12-18T21:18:44Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.200/ pip install claude-agent-sdk==0.2.200",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.200",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -1034,6 +1048,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.352",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.353": {
+  "first_seen": "2026-12-18T22:05:16Z",
+  "published": "2026-12-18T20:34:55Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.353",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

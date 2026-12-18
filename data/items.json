@@ -1091,6 +1091,20 @@
   "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
   "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/"
  },
+ "https://latent.space/p/ainews-claude-conjectures": {
+  "first_seen": "2026-12-18T08:23:24Z",
+  "published": "2026-12-18T03:39:31Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+  "tag": "blogs",
+  "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+  "url": "https://latent.space/p/ainews-claude-conjectures/"
+ },
  "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-19T07:07:43Z",

@@ -82,10 +82,10 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Fix the most common failure first.** When a run fails in several ways, group the failures by cause and fix the one behind the most, not the latest. Then rerun the full check to catch what the fix broke.
 - **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure.
 - **Get a fresh review:** `/code-review`, or a read-only subagent comparing the diff to `SPEC.md`. A different model, or another provider's, has different blind spots. Reviewers asked for flaws always find some, so ask for findings ranked by severity, each with a concrete way it fails, and decide yourself which matter. Don't loop reviewers until they agree.
-- **Write review rules in `REVIEW.md`** at the root, plus one in any folder that needs stricter rules (such as `billing/` or `auth/`): what counts as Important, a cap on nits, what not to report (generated files, anything CI enforces), what to always check, and the evidence a finding needs (a `file:line`, not a guess from a name). `/code-review` and Code Review read it from the default branch, never from the pull request, so protect that branch. Starter: [`templates/REVIEW.md`](templates/REVIEW.md).
+- **Write review rules in `REVIEW.md`** at the root, plus one in any folder that needs stricter rules (such as `billing/` or `auth/`): what counts as Important, a cap on nits, what not to report (generated files, anything CI enforces), what to always check, and the evidence a finding needs (a `file:line`, not a guess from a name). `/code-review` and Code Review read it from the default branch, never from the pull request, so protect that branch; if it isn't protected, only the root file is read. `/eval-builder` (beta) tests a rule change by rerunning `/code-review` on your past pull requests that introduced bugs. Starter: [`templates/REVIEW.md`](templates/REVIEW.md).
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Customize Code Review](https://code.claude.com/docs/en/code-review-customize), [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) and [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) release notes, [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Customize Code Review](https://code.claude.com/docs/en/code-review-customize), [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) and [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) release notes, [/eval-builder](https://code.claude.com/docs/en/eval-builder), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
 
 ## Prompts
 
@@ -134,9 +134,10 @@ Every request resends the whole conversation.
 - **Disable MCP servers you aren't using.**
 - **Move procedures from `CLAUDE.md` into skills,** which cost one line until used.
 - **Lower the effort setting for straightforward work.** It's faster and cheaper; keep high effort for hard problems.
+- **Run `/context` in a fresh session** to see what loads before you type: `CLAUDE.md`, skills, MCP tools. Claude can't see your usage meter, so watching it is your job.
 - **Background work spends while you're away:** `/loop`, goals and subagents. `/usage` shows where it goes.
 
-*Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Prompt caching](https://code.claude.com/docs/en/prompt-caching), [Model configuration](https://code.claude.com/docs/en/model-config).*
+*Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Context window](https://code.claude.com/docs/en/context-window), [Prompt caching](https://code.claude.com/docs/en/prompt-caching), [Model configuration](https://code.claude.com/docs/en/model-config).*
 
 ## Run it like a project
 
@@ -165,7 +166,7 @@ Agents write the code. The person who approves a push owns it, as if they had ty
 
 - **You don't have to read every line.** You do have to own the checks the code must pass, and answer for what they let through.
 - **Your part:** approve the spec and the definition of done, own every change to the checks, read the code where a passing check proves little ([Quality gates](#quality-gates-you-own)), and sign off on anything irreversible.
-- **Write it into the repo:** one line in `CLAUDE.md` ("the owner approves every push; show evidence, not claims") and a pull request template with a sign-off.
+- **Write it into the repo:** one line in `CLAUDE.md` ("the owner approves every push; show evidence, not claims") and a pull request template where Claude lists its assumptions, above your sign-off.
 - **If you can't explain a change, don't merge it.**
 
 ## Quality gates you own
@@ -173,7 +174,7 @@ Agents write the code. The person who approves a push owns it, as if they had ty
 **A score is a picture of the job, not the job.** Passing tests show only what the tests check. To keep agent-written code sound over many changes, make quality and architecture checkable.
 
 - **Mutation testing:** a tool deliberately breaks the code and expects a test to fail; changes that survive reveal weak tests. High coverage with weak assertions is easy to produce. Tools: mutmut, Stryker, PIT, cargo-mutants.
-- **Every miss becomes a test.** A bug that a person or a review finds gets a test that fails without the fix.
+- **Every miss becomes a test.** A bug that a person or a review finds gets a test that fails without the fix. What you catch that review missed is usually an unwritten rule: make it a test or a `REVIEW.md` rule.
 - **Keep a held-out set when you tune against a benchmark** (prompts, skills, balance numbers, a model): cases you never tune on, checked before each release. A score that rises only on the tuned cases is fitting the benchmark, not the job.
 - **Acceptance tests** you write or approve, readable by a non-programmer.
 - **Architecture rules in CI,** such as "core never imports ui". Tools: import-linter, dependency-cruiser, ArchUnit, or a short grep script.
@@ -189,7 +190,7 @@ Agents write the code. The person who approves a push owns it, as if they had ty
 - **Every path to `main` goes through the gates:** bots, hotfixes, direct pushes, unattended runs. List the paths that skip them and decide each one on purpose.
 - **Record significant decisions:** context, decision, consequences.
 
-*Source: [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [mabl on agents across 75+ repos](https://www.mabl.com/blog/how-we-built-a-system-for-ai-agents-to-ship-real-code-across-75-repos).*
 
 ## Subagents
 
@@ -228,9 +229,9 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 
 **A model upgrade is a change.** Prompts, skills and loops were tuned on the old model, so rerun the full check before trusting them on the new one.
 
-**Automated review doesn't replace your approval.** Claude Ship's agents review and prepare pull requests but don't merge them. Auto-merge or a merge queue will, unless branch rules require a person's approval, so require it.
+**Automated review doesn't replace your approval.** Claude Ship's agents don't merge, but Claude Approvals (beta) can approve where your policy lets it, and auto-merge or a merge queue then merges. Require a person's approval on `main` in branch rules, and start Approvals in observe mode (`mode: observe`).
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [Claude Approvals](https://code.claude.com/docs/en/approvals), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
 
 ## Rules vs guarantees
 

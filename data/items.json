@@ -657,20 +657,6 @@
   "title": "Claude Code Action v1.0.298",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298"
  },
- "https://github.com/anthropics/claude-code/issues/107757": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-05T22:17:15Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50385272",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Claude Code sends your email address to websites",
-  "url": "https://github.com/anthropics/claude-code/issues/107757"
- },
  "https://github.com/anthropics/claude-code/issues/109446": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-13T03:13:43Z",
@@ -1286,6 +1272,20 @@
   "tag": "community",
   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
   "url": "https://status.claude.com/incidents/nn11wk485zfn"
+ },
+ "https://thenewstack.io/bun-javascript-aot-compiler": {
+  "first_seen": "2026-12-20T23:39:33Z",
+  "published": "2026-12-20T19:22:00Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=50980549",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+  "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
  },
  "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers": {
   "first_seen": "2026-11-29T05:00:41Z",

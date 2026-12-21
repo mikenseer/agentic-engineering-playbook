@@ -55,20 +55,6 @@
   "title": "Building strong safety evaluations",
   "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
  },
- "https://anthropic.com/research/components-of-agent-memory": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-06T00:00:00Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Anthropic Engineering"
-   }
-  ],
-  "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
-  "tag": "official",
-  "title": "The components of agent memory",
-  "url": "https://www.anthropic.com/research/components-of-agent-memory"
- },
  "https://anthropic.com/research/migrating-api-to-rust": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T00:00:00Z",

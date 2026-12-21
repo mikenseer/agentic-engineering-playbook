@@ -150,6 +150,26 @@ Every request resends the whole conversation.
 
 *Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Context window](https://code.claude.com/docs/en/context-window), [Prompt caching](https://code.claude.com/docs/en/prompt-caching), [Model configuration](https://code.claude.com/docs/en/model-config).*
 
+## Let code do the repeat work
+
+**If a step follows fixed rules, spend tokens once to build a script, then run the script.** It gives the same answer every time, and costs only the call and the output Claude reads. Run outside a session, it costs no tokens at all. Save the agent for judgment.
+
+| The work | Use |
+|---|---|
+| Must happen every time (format, lint, block an edit) | A hook |
+| Same steps on demand (build, report, convert, release) | A script |
+| Same steps plus some judgment | A skill that runs a script |
+| Fixed rules on a schedule | Cron, Task Scheduler or CI, with no agent |
+| Waiting for something to change | A script that watches, and calls Claude only when there's something to decide |
+
+- **The second time Claude does the same steps, have it write the script:** "Turn what you just did into a script with arguments and a PASS/FAIL line, save it in `scripts/`, and add it to the commands in `CLAUDE.md`."
+- **Make scripts easy to find.** An agent rewrites what it doesn't know exists. List them in `CLAUDE.md` or bundle them in a skill, and tell Claude to fix a broken script instead of writing another.
+- **Filter before Claude reads.** A script or hook that returns only the failing lines beats sending it a 10,000-line log.
+- **Record how the app runs.** `/run-skill-generator` saves the build and launch steps as a skill, so later sessions don't work them out again.
+- **Look for agents doing a script's job.** Check your loops, scheduled tasks and subagents: if every run takes the same steps, replace it with code.
+
+*Sources: [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [Manage costs](https://code.claude.com/docs/en/costs), [Hooks guide](https://code.claude.com/docs/en/hooks-guide), [Skills](https://code.claude.com/docs/en/skills), [Skill authoring](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices), [Scheduled tasks](https://code.claude.com/docs/en/scheduled-tasks).*
+
 ## Run it like a project
 
 With an agent doing the typing, most of your job is project management: set scope, break down the work, decide, manage risk, accept results.
@@ -236,7 +256,7 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 
 `LOOP.md` records the answers, so the prompt is just `/loop do one round per LOOP.md`. Each round picks one item, does it, verifies it, commits, and updates `STATE.md`. Blocked items go to "Waits on you". Start loops in a fresh session.
 
-**Script the steps that never vary.** If a step follows fixed rules, make it code the loop calls, and leave the agent only the judgment calls. Code is cheaper and faster, and gives the same answer every time.
+**Script the steps that never vary,** and leave the loop only the judgment calls ([Let code do the repeat work](#let-code-do-the-repeat-work)). If no judgment is left, you need a scheduled script, not an agent.
 
 **A model upgrade is a change.** Prompts, skills and loops were tuned on the old model. Before trusting them on the new one:
 

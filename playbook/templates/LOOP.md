@@ -20,6 +20,7 @@ How to work when nobody is watching. Start with: `/loop do one round per LOOP.md
 - Edit code and tests under `<paths>`.
 - Commit and push to `<branch>`.
 - Add rows to the roadmap for problems you find (don't fix them in the same round).
+- Add a row to script any steps you repeat every round.
 
 ## You may not
 

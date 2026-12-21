@@ -10,6 +10,7 @@ Read `STATE.md` first; rewrite it whole before you finish (see "STATE.md" below)
 - Fast check (run after every change): `<one test file / changed module, e.g. pytest tests/test_x.py>`
 - Full check (before commit): `<whole suite + lint + typecheck>`
 - Run: `<how to start it headless or with a text view>`
+- Scripts: `<scripts/ and what each one does>`. Check here before writing a helper. Fix or extend an existing script instead of writing another, and script any steps you repeat.
 
 Checks print PASS/FAIL with the number that decided it. Show the command and its output when you say something works.
 Final reports list every change, every failure, and anything assumed, skipped or not tested.

@@ -13,6 +13,20 @@
   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
  },
+ "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+  "first_seen": "2026-12-21T20:57:53Z",
+  "published": "2026-12-21T00:00:00Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Anthropic News"
+   }
+  ],
+  "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+  "tag": "official",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+ },
  "https://anthropic.com/conjectures": {
   "first_seen": "2026-12-17T22:10:07Z",
   "published": "2026-12-17T00:00:00Z",
@@ -390,6 +404,20 @@
   "tag": "releases",
   "title": "Claude Agent SDK (Python) v0.2.200",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201": {
+  "first_seen": "2026-12-21T20:57:53Z",
+  "published": "2026-12-21T20:19:31Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.201/ pip install claude-agent-sdk==0.2.201",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.201",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201"
  },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -1034,6 +1062,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.353",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": {
+  "first_seen": "2026-12-21T20:57:53Z",
+  "published": "2026-12-21T19:35:06Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok…",
+  "tag": "releases",
+  "title": "Claude Code v2.1.354",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
  },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",

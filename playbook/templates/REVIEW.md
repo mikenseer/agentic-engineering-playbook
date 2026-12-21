@@ -1,6 +1,6 @@
 # Review instructions
 
-Read by `/code-review` and Code Review from the default branch. Protect that branch so a pull request can't change its own review rules. Project context lives in `CLAUDE.md`; keep this file to what changes a review.
+Read by `/code-review` and Code Review from the default branch (or a protected base branch), never from the pull request. Protect the default branch: without protection, Code Review ignores the nit cap, the exclusions and any folder files. Project context lives in `CLAUDE.md`; keep this file to what changes a review.
 
 This is the root file. A folder that needs stricter rules (payments, auth, migrations) can have its own `REVIEW.md`; reviews of changes under that folder follow both.
 

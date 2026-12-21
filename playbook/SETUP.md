@@ -24,7 +24,7 @@ Work through these in order. Ask the owner before anything you can't learn from 
 8. **Suggest, don't install,** anything beyond those files, one line each on why:
    - quality gates the project lacks (mutation testing, an architecture/dependency check, complexity limits);
    - `CODEOWNERS` and branch protection on tests and CI;
-   - a pull request template the owner fills in;
+   - a pull request template where Claude lists its assumptions, above the owner's sign-off;
    - hooks for rules that can't have exceptions;
    - a `REVIEW.md` from https://raw.githubusercontent.com/mikenseer/agentic-engineering-playbook/main/playbook/templates/REVIEW.md, filled in with what this project must never ship;
    - a read-only reviewer subagent;

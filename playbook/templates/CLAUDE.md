@@ -12,6 +12,7 @@ Read `STATE.md` first; rewrite it whole before you finish (see "STATE.md" below)
 - Run: `<how to start it headless or with a text view>`
 
 Checks print PASS/FAIL with the number that decided it. Show the command and its output when you say something works.
+Final reports list every change, every failure, and anything assumed, skipped or not tested.
 
 ## Rules
 

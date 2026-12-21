@@ -35,7 +35,7 @@ Leave out anything Claude would find by reading the code, including the file lay
 - **Give each rule its reason,** so Claude can handle cases the rule didn't foresee.
 - **Link to detail:** "before touching the renderer, read docs/render.md". Rules for one directory go in `.claude/rules/` with a `paths:` filter.
 - **If a rule keeps being ignored,** the file is too long or the rule should be a hook. Capital letters won't fix it.
-- **Aim for under 60 lines** (the official ceiling is 200). Longer files are followed less reliably, and auto memory loads only the first 200 lines of `MEMORY.md`.
+- **Aim for under 60 lines** (the docs say to stay under 200). Longer files are followed less reliably. Auto memory loads only the first 200 lines or 25 KB of `MEMORY.md`, whichever comes first.
 - **Add a rule when the same mistake appears twice; delete rules that never fire.**
 - Personal preferences go in a gitignored `CLAUDE.local.md`.
 
@@ -78,14 +78,25 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Never weaken a test or threshold to get green.** Keep thresholds in a file so loosening one is a visible diff. If an expected value is wrong, fix it in its own commit and cite the spec or source that proves it.
 - **Fix flaky tests at the cause.** Never skip, sleep, or retry.
 - **After three failed attempts at the same check, stop and bring in a person.**
-- **When fixes start breaking other things, stop patching.** Go back to the last passing commit (or `/rewind`) and restart with a better prompt that includes what you learned. A verdict getting worse across rounds is a stop signal, even if each round reports progress.
+- **When fixes start breaking other things, stop patching.** Go back to the last passing commit (or `/rewind`, which doesn't undo files that only shell commands changed) and restart with a better prompt that includes what you learned. A verdict getting worse across rounds is a stop signal, even if each round reports progress.
 - **Fix the most common failure first.** When a run fails in several ways, group the failures by cause and fix the one behind the most, not the latest. Then rerun the full check to catch what the fix broke.
-- **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure.
-- **Get a fresh review:** `/code-review`, or a read-only subagent comparing the diff to `SPEC.md`. A different model, or another provider's, has different blind spots. Reviewers asked for flaws always find some, so ask for findings ranked by severity, each with a concrete way it fails, and decide yourself which matter. Don't loop reviewers until they agree.
-- **Write review rules in `REVIEW.md`** at the root, plus one in any folder that needs stricter rules (such as `billing/` or `auth/`): what counts as Important, a cap on nits, what not to report (generated files, anything CI enforces), what to always check, and the evidence a finding needs (a `file:line`, not a guess from a name). `/code-review` and Code Review read it from the default branch, never from the pull request, so protect that branch; if it isn't protected, only the root file is read. `/eval-builder` (beta) tests a rule change by rerunning `/code-review` on your past pull requests that introduced bugs. Starter: [`templates/REVIEW.md`](templates/REVIEW.md).
+- **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure, and run the same check in CI. The hook isn't absolute: after it blocks eight times in a row with no tool call in between, Claude Code lets the turn end.
+- **Ask for complete final reports:** every change, every failure, and anything assumed, skipped or not tested.
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Customize Code Review](https://code.claude.com/docs/en/code-review-customize), [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) and [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) release notes, [/eval-builder](https://code.claude.com/docs/en/eval-builder), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Checkpointing](https://code.claude.com/docs/en/checkpointing), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Prompting Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+
+## Reviews
+
+- **Get a fresh review:** `/code-review`, or a read-only subagent comparing the diff to `SPEC.md`. A different model, or another provider's, has different blind spots.
+- **Give the reviewer the diff and the spec, not the author's reasoning,** so it judges the code and not the argument for it. `/code-review` already works this way: it runs in a subagent that hasn't seen your conversation.
+- **Ask for findings ranked by severity,** each with a concrete way it fails, and decide yourself which matter. Reviewers asked for flaws always find some, so don't loop them until they agree.
+- **Write review rules in `REVIEW.md`:** what counts as Important, a cap on nits, what not to report (generated files, anything CI enforces), what to always check, and the evidence a finding needs (a `file:line`, not a guess from a name). Starter: [`templates/REVIEW.md`](templates/REVIEW.md).
+- **Protect your default branch.** Reviews read `REVIEW.md` from there or from a protected base branch, never from the pull request's own changes. Without protection, Code Review ignores nit caps, exclusions and folder files.
+- **Give risky folders their own `REVIEW.md`,** such as `billing/` or `auth/`. It adds to the root file.
+- **Test a rule change** with `/eval-builder` (beta), which reruns `/code-review` on your past pull requests that introduced bugs.
+
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Customize Code Review](https://code.claude.com/docs/en/code-review-customize), [Local code review](https://code.claude.com/docs/en/code-review-local), [/eval-builder](https://code.claude.com/docs/en/eval-builder).*
 
 ## Prompts
 
@@ -116,11 +127,11 @@ Write the prompt I should paste after /clear to continue this work, in a code bl
 the goal, current state, next step, and which files to read first.
 ```
 
-**Effort words don't raise effort.** "Think hard" is ordinary text; the effort setting controls depth. Scope words like "be ambitious" still help.
+**Effort words don't raise effort.** "Think hard" is ordinary text; the effort setting controls depth. The exception is `ultrathink`, which asks for deeper reasoning on that one turn. Scope words like "be ambitious" still help.
 
 **Correct early.** Press `Esc` the moment it drifts. To fix a bad prompt, `/rewind` (or `Esc` twice) and edit it, rather than piling corrections on top. After two failed corrections, `/clear` and paste a better prompt.
 
-*Source: [Best practices](https://code.claude.com/docs/en/best-practices).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Model configuration](https://code.claude.com/docs/en/model-config).*
 
 ## Tokens and context
 
@@ -132,9 +143,9 @@ Every request resends the whole conversation.
 - **Send long output to a file or a subagent,** not into the conversation.
 - **Specific prompts read fewer files.**
 - **Disable MCP servers you aren't using.**
-- **Move procedures from `CLAUDE.md` into skills,** which cost one line until used.
+- **Move procedures from `CLAUDE.md` into skills,** which load only a short description until used.
 - **Lower the effort setting for straightforward work.** It's faster and cheaper; keep high effort for hard problems.
-- **Run `/context` in a fresh session** to see what loads before you type: `CLAUDE.md`, skills, MCP tools. Claude can't see your usage meter, so watching it is your job.
+- **Run `/context` in a fresh session** to see what loads before you type: `CLAUDE.md`, skills, MCP tools.
 - **Background work spends while you're away:** `/loop`, goals and subagents. `/usage` shows where it goes.
 
 *Sources: [Manage costs](https://code.claude.com/docs/en/costs), [Context window](https://code.claude.com/docs/en/context-window), [Prompt caching](https://code.claude.com/docs/en/prompt-caching), [Model configuration](https://code.claude.com/docs/en/model-config).*
@@ -153,7 +164,7 @@ With an agent doing the typing, most of your job is project management: set scop
 | Risks | Known risks with a response; questions the agent must not decide | `ROADMAP.md`, `CLAUDE.md` |
 | Status | Verdicts, changes, blockers, next step | `STATE.md` |
 | Escalation | Blocked work goes to you with options and a recommendation | "Waits on you" in `STATE.md` |
-| Budget | Token and turn limits per task or run | `--max-budget-usd`, `--max-turns`, `/usage` |
+| Budget | Token and turn limits per task or run | Round limit in `LOOP.md`; `--max-budget-usd` and `--max-turns` with `claude -p`; `/usage` |
 | Lessons learned | A mistake seen twice becomes a rule or a check | `CLAUDE.md`, hooks |
 
 **Let the agent draft; you decide.** Claude can draft the work breakdown, a risk register ("what here is most likely to break, and how would we know?"), estimates, status from `git log`, and retrospectives. You set priorities, decide scope, and accept the work.
@@ -206,7 +217,7 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 - Brief it fully: goal, what's ruled out, files, scope.
 - Give it the question, not your conclusion; it tends to agree.
 - Coordinate with your everyday model. The most capable model costs twice as much per token as the next tier; save it for planning and one-off reviews.
-- Agent teams use about 7x the tokens of a single session. Use them only for large, separable work.
+- Agent teams use about 7x the tokens of a single session when teammates run in plan mode. Use them only for large, separable work.
 - In Projects (beta), each thread is a full session. Use a cheaper model for workers than for the coordinator.
 
 **Parallel sessions:** one git worktree and one status file per lane. Lanes coordinate through files, and heavy jobs take a lock.
@@ -220,30 +231,39 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 1. What does done look like?
 2. How does it check its work?
 3. What may it touch?
-4. What stops it? (`--max-turns`, `--max-budget-usd`, a round limit)
+4. What stops it? (a round limit in `LOOP.md`; for `claude -p`, also `--max-turns` and `--max-budget-usd`, which work only there)
 5. Where do results go, and who approves them?
 
 `LOOP.md` records the answers, so the prompt is just `/loop do one round per LOOP.md`. Each round picks one item, does it, verifies it, commits, and updates `STATE.md`. Blocked items go to "Waits on you". Start loops in a fresh session.
 
 **Script the steps that never vary.** If a step follows fixed rules, make it code the loop calls, and leave the agent only the judgment calls. Code is cheaper and faster, and gives the same answer every time.
 
-**A model upgrade is a change.** Prompts, skills and loops were tuned on the old model, so rerun the full check before trusting them on the new one.
+**A model upgrade is a change.** Prompts, skills and loops were tuned on the old model. Before trusting them on the new one:
+
+- Run `/doctor prompt-audit`, which finds instructions written for older models.
+- Check the effort setting. Levels are saved per model, so the new one starts at its default.
+- Rerun the full check.
+
+If a loop must not change, pin the full model ID. Aliases such as `opus` move to new versions.
+
+**Cloud runs can't see your machine.** Skills that exist only in `~/.claude/skills` don't load there. Commit them to the repo's `.claude/skills/`, or enable them on your claude.ai account.
 
 **Automated review doesn't replace your approval.** Claude Ship's agents don't merge, but Claude Approvals (beta) can approve where your policy lets it, and auto-merge or a merge queue then merges. Require a person's approval on `main` in branch rules, and start Approvals in observe mode (`mode: observe`).
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [Claude Approvals](https://code.claude.com/docs/en/approvals), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [CLI reference](https://code.claude.com/docs/en/cli-reference), [Memory](https://code.claude.com/docs/en/memory), [Model configuration](https://code.claude.com/docs/en/model-config), [Skills](https://code.claude.com/docs/en/skills), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [Claude Approvals](https://code.claude.com/docs/en/approvals), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
 
 ## Rules vs guarantees
 
-**Telling an agent not to do something doesn't stop it.** Prompts, `CLAUDE.md` and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced every time.
+**Telling an agent not to do something doesn't stop it.** Prompts, `CLAUDE.md` and skills are advice Claude usually follows. Hooks, deny rules, the sandbox and CI are enforced by software, whatever Claude decides, though each has limits.
 
 - **If something must always or never happen,** make it a hook or a deny rule. An instruction in the conversation can be lost when it compacts; deny rules hold in every permission mode.
+- **Bash deny rules match the command's text, not its effect.** Denying `curl` doesn't stop `sh -c 'curl ...'`. When a run must be contained, use a container or virtual machine; the sandbox helps, but the docs say it isn't a security boundary.
 - **If it's a preference,** write it down and let Claude judge.
 - **Skills with side effects** (release, deploy) get `disable-model-invocation: true` so only you can start them.
 - **"Don't ask again" can save the approved command, including any secret in it,** to `.claude/settings.local.json`. Keep that file gitignored and pass secrets through environment variables.
 - **Connect MCP servers only from providers you trust,** or write your own. Anthropic doesn't security-audit them, and a server that fetches outside content can carry prompt injection into the session.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Skills](https://code.claude.com/docs/en/skills), [Hooks](https://code.claude.com/docs/en/hooks), [Settings](https://code.claude.com/docs/en/settings), [Security](https://code.claude.com/docs/en/security), [Apiiro on leaked secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Skills](https://code.claude.com/docs/en/skills), [Hooks](https://code.claude.com/docs/en/hooks), [Settings](https://code.claude.com/docs/en/settings), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing), [Security](https://code.claude.com/docs/en/security), [Apiiro on leaked secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again).*
 
 ## Handoffs
 

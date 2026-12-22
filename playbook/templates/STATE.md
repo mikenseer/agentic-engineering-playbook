@@ -15,6 +15,10 @@
 
 - <Decision needed>: <options>. Recommend <X> because <reason>.
 
+## Tried and ruled out
+
+- <Approach>: <why it failed>. Delete the line once it no longer matters.
+
 ## Next
 
 - <The one item to do next and why it's next. The backlog lives in docs/roadmap.md or issues, not here.>

@@ -15,11 +15,15 @@ learn from the repo.
 | File | Holds | Changes |
 |---|---|---|
 | `CLAUDE.md` | Rules for every session: commands, traps, decisions not visible in the code | Rarely; prune it |
-| `STATE.md` | Where things stand: verdicts with numbers, what changed, what waits on you, what's next | Rewritten whole each session |
+| `STATE.md` | Where things stand: verdicts with numbers, what changed, what was ruled out, what waits on you, what's next | Rewritten whole each session |
 | `ROADMAP.md` | Scope, milestones with verdicts, risks, decision log | When the plan changes |
 | `LOOP.md` | Rules for unattended runs: pick, do, verify, record, stop | When a round goes wrong |
 
 Specs, design notes and runbooks go in `docs/` and are linked, not pasted. Repeated procedures become skills. Starter versions: [`templates/`](templates/).
+
+**Delete outdated docs, or mark them replaced at the top** with a link to the new one. An agent that opens an old design note will usually take it as current.
+
+*Source: [Context Engineering](https://www.deeplearning.ai/courses/context-engineering).*
 
 ## Keep CLAUDE.md lean
 
@@ -63,9 +67,10 @@ In Anthropic's memory research, one small file rewritten as work progressed did 
 3. **Record decisions and open questions,** so new sessions don't reopen the first or quietly decide the second.
 4. **Say what must never happen:** lost data, a broken public API, a leaked secret. Turn each into a check or a deny rule.
 5. **Split the work into milestones that each end in a verdict.**
-6. **Build in a fresh session** from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.
+6. **Keep the spec true.** When the intended behavior changes during the build or a review, update `SPEC.md` in the same change. Later sessions and reviewers work from it.
+7. **Build in a fresh session** from the spec, not the planning conversation. This is also the time to change models: plan with the most capable model, then build with your everyday one.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Common workflows](https://code.claude.com/docs/en/common-workflows).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Common workflows](https://code.claude.com/docs/en/common-workflows), [Spec-Driven Development](https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents).*
 
 ## Verdicts: tests and iteration speed
 
@@ -74,17 +79,20 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Every check prints PASS or FAIL with the deciding number:** `bench: FAIL 7.2 ms/tick (budget 5.0)`.
 - **Make state visible without a screen:** headless mode, text dumps, screenshots, state hashes.
 - **Keep two tiers:** a fast check (seconds, after every change) and a full check (before commit). Put both commands in `CLAUDE.md`.
+- **Check the check.** Before trusting a new one, run it on a case you know is good and one you know is bad. If it gets either wrong, fix the check first.
 - **An answer isn't evidence.** Ask for the command and its output, not "tests pass".
+- **A result counts only for the commit it ran on.** Any later change, including a review fix or a merge, means running it again.
 - **Never weaken a test or threshold to get green.** Keep thresholds in a file so loosening one is a visible diff. If an expected value is wrong, fix it in its own commit and cite the spec or source that proves it.
+- **Take a test's expected values from the spec, not from the code it tests,** or the test only repeats the code's mistakes. Tell Claude to solve the general problem, not hard-code answers that pass.
 - **Fix flaky tests at the cause.** Never skip, sleep, or retry.
 - **After three failed attempts at the same check, stop and bring in a person.**
 - **When fixes start breaking other things, stop patching.** Go back to the last passing commit (or `/rewind`, which doesn't undo files that only shell commands changed) and restart with a better prompt that includes what you learned. A verdict getting worse across rounds is a stop signal, even if each round reports progress.
-- **Fix the most common failure first.** When a run fails in several ways, group the failures by cause and fix the one behind the most, not the latest. Then rerun the full check to catch what the fix broke.
+- **Fix the most harmful failure first, then the most common.** When a run fails in several ways, group the failures by cause and rank the causes, instead of fixing the latest one. Then rerun the full check to catch what the fix broke.
 - **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure, and run the same check in CI. The hook isn't absolute: after it blocks eight times in a row with no tool call in between, Claude Code lets the turn end.
 - **Ask for complete final reports:** every change, every failure, and anything assumed, skipped or not tested.
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Checkpointing](https://code.claude.com/docs/en/checkpointing), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Prompting Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Checkpointing](https://code.claude.com/docs/en/checkpointing), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Prompting Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6), [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [Evaluating and Improving Agentic Applications](https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications), [Microsoft on source control and review](https://learn.microsoft.com/en-us/training/modules/manage-source-control-code-review-github-copilot/).*
 
 ## Reviews
 
@@ -107,6 +115,8 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 | fix the login bug | login fails after the session times out; look at token refresh in src/auth/, write a failing test that reproduces it, then fix it |
 | make it faster | bench says 7.2 ms/tick against a 5 ms budget; profile step(), fix the top cost, rerun bench |
 
+**Point at an example.** Name a file to copy: "follow the pattern in `HotDogWidget.php`". Examples are one of the most reliable ways to steer Claude.
+
 **Make Claude argue against itself.** Claude leans toward agreeing with your plan, so ask for the opposite:
 
 - "Give me five reasons this will fail."
@@ -124,14 +134,15 @@ Use them before committing to a plan and before merging.
 
 ```text
 Write the prompt I should paste after /clear to continue this work, in a code block:
-the goal, current state, next step, and which files to read first.
+the goal, current state, what we tried and ruled out, next step, and which files to
+read first.
 ```
 
 **Effort words don't raise effort.** "Think hard" is ordinary text; the effort setting controls depth. The exception is `ultrathink`, which asks for deeper reasoning on that one turn. Scope words like "be ambitious" still help.
 
 **Correct early.** Press `Esc` the moment it drifts. To fix a bad prompt, `/rewind` (or `Esc` twice) and edit it, rather than piling corrections on top. After two failed corrections, `/clear` and paste a better prompt.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Model configuration](https://code.claude.com/docs/en/model-config).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Model configuration](https://code.claude.com/docs/en/model-config), [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [Context Engineering](https://www.deeplearning.ai/courses/context-engineering).*
 
 ## Tokens and context
 
@@ -240,9 +251,9 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 - Agent teams use about 7x the tokens of a single session when teammates run in plan mode. Use them only for large, separable work.
 - In Projects (beta), each thread is a full session. Use a cheaper model for workers than for the coordinator.
 
-**Parallel sessions:** one git worktree and one status file per lane. Lanes coordinate through files, and heavy jobs take a lock.
+**Parallel sessions:** one git worktree and one status file per lane. Lanes coordinate through files, and heavy jobs take a lock. Merge one lane at a time: after each merge, bring `main` into the next lane and rerun the full check. Two branches that each pass can still break together.
 
-*Sources: [Subagents](https://code.claude.com/docs/en/sub-agents), [Best practices](https://code.claude.com/docs/en/best-practices), [Projects](https://claude.com/resources/articles/projects-redesigned), [Models and pricing](https://platform.claude.com/docs/en/about-claude/models/overview).*
+*Sources: [Subagents](https://code.claude.com/docs/en/sub-agents), [Best practices](https://code.claude.com/docs/en/best-practices), [Projects](https://claude.com/resources/articles/projects-redesigned), [Models and pricing](https://platform.claude.com/docs/en/about-claude/models/overview), [Microsoft on source control and review](https://learn.microsoft.com/en-us/training/modules/manage-source-control-code-review-github-copilot/).*
 
 ## Working unattended
 

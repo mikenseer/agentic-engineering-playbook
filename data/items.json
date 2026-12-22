@@ -83,20 +83,6 @@
   "title": "Migrating our Messages API to Rust",
   "url": "https://www.anthropic.com/research/migrating-api-to-rust"
  },
- "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-07T20:45:32Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50407882",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-  "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"
- },
  "https://claude.com/resources/articles/projects-redesigned": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-14T00:28:11Z",
@@ -432,6 +418,20 @@
   "tag": "releases",
   "title": "Claude Agent SDK (Python) v0.2.202",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203": {
+  "first_seen": "2026-12-22T21:30:25Z",
+  "published": "2026-12-22T19:29:39Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.203/ pip install claude-agent-sdk==0.2.203",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.203",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203"
  },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -1104,6 +1104,20 @@
   "tag": "releases",
   "title": "Claude Code v2.1.355",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+ },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.356": {
+  "first_seen": "2026-12-22T21:30:25Z",
+  "published": "2026-12-22T18:45:18Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tag": "releases",
+  "title": "Claude Code v2.1.356",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
  },
  "https://github.com/day50-dev/unrefuse": {
   "first_seen": "2026-12-22T15:55:25Z",

@@ -1105,6 +1105,20 @@
   "title": "Claude Code v2.1.355",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
  },
+ "https://github.com/day50-dev/unrefuse": {
+  "first_seen": "2026-12-22T15:55:25Z",
+  "published": "2026-12-22T03:39:25Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=51001491",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "url": "https://github.com/day50-dev/unrefuse"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",
@@ -1244,6 +1258,20 @@
   "tag": "community",
   "title": "Tell HN: Claude Code Is Down",
   "url": "https://news.ycombinator.com/item?id=50480909"
+ },
+ "https://news.ycombinator.com/item?id=51002896": {
+  "first_seen": "2026-12-22T15:55:25Z",
+  "published": "2026-12-22T07:21:28Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What…",
+  "tag": "community",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "url": "https://news.ycombinator.com/item?id=51002896"
  },
  "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": {
   "first_seen": "2026-12-01T16:11:49Z",

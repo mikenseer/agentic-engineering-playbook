@@ -419,6 +419,20 @@
   "title": "Claude Agent SDK (Python) v0.2.201",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202": {
+  "first_seen": "2026-12-22T06:48:25Z",
+  "published": "2026-12-22T06:45:51Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.202/ pip install claude-agent-sdk==0.2.202",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.202",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -1077,6 +1091,20 @@
   "title": "Claude Code v2.1.354",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.355": {
+  "first_seen": "2026-12-22T06:48:25Z",
+  "published": "2026-12-22T05:55:45Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tag": "releases",
+  "title": "Claude Code v2.1.355",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+ },
  "https://github.com/localixai/tokendoctor": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T02:19:50Z",
@@ -1146,6 +1174,20 @@
   "tag": "blogs",
   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
   "url": "https://latent.space/p/ainews-claude-conjectures/"
+ },
+ "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
+  "first_seen": "2026-12-22T06:48:25Z",
+  "published": "2026-12-22T03:18:21Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+  "tag": "blogs",
+  "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+  "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
  },
  "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": {
   "first_seen": "2026-11-29T05:00:41Z",

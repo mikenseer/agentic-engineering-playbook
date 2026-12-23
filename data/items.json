@@ -1175,20 +1175,6 @@
   "title": "Tokendoctor – See what your Claude Code use overpays",
   "url": "https://github.com/localixai/tokendoctor"
  },
- "https://github.com/sshah03/recalc": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-08T15:12:07Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50413970",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "I built this because it was useful for me when building evals/benchmarks, and I decided to put it up for free for others. The goal was quite simple, make it easy to use a lead claude code / codex session in a panel on the side, while allowing every cell to also be a terminal…",
-  "tag": "community",
-  "title": "Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals",
-  "url": "https://github.com/sshah03/recalc"
- },
  "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
   "first_seen": "2026-12-05T13:25:57Z",
   "published": "2026-12-05T02:53:58Z",
@@ -1426,20 +1412,6 @@
   "tag": "community",
   "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
   "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
- },
- "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-08T18:16:07Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50415628",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
-  "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
  },
  "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
   "first_seen": "2026-11-29T05:00:41Z",

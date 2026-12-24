@@ -433,6 +433,20 @@
   "title": "Claude Agent SDK (Python) v0.2.204",
   "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205": {
+  "first_seen": "2026-12-24T08:56:14Z",
+  "published": "2026-12-24T04:39:47Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Agent SDK (Python)"
+   }
+  ],
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.205/ pip install claude-agent-sdk==0.2.205",
+  "tag": "releases",
+  "title": "Claude Agent SDK (Python) v0.2.205",
+  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205"
+ },
  "https://github.com/anthropics/claude-code-action/releases/tag/v1": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-25T01:35:24Z",
@@ -1133,6 +1147,20 @@
   "title": "Claude Code v2.1.357",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
  },
+ "https://github.com/anthropics/claude-code/releases/tag/v2.1.358": {
+  "first_seen": "2026-12-24T08:56:14Z",
+  "published": "2026-12-24T03:55:01Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Claude Code"
+   }
+  ],
+  "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+  "tag": "releases",
+  "title": "Claude Code v2.1.358",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+ },
  "https://github.com/day50-dev/unrefuse": {
   "first_seen": "2026-12-22T15:55:25Z",
   "published": "2026-12-22T03:39:25Z",
@@ -1160,6 +1188,20 @@
   "tag": "community",
   "title": "Tokendoctor – See what your Claude Code use overpays",
   "url": "https://github.com/localixai/tokendoctor"
+ },
+ "https://latent.space/p/ainews-agent-oversight": {
+  "first_seen": "2026-12-24T08:56:14Z",
+  "published": "2026-12-24T08:09:05Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+  "tag": "blogs",
+  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "url": "https://latent.space/p/ainews-agent-oversight/"
  },
  "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": {
   "first_seen": "2026-12-05T13:25:57Z",

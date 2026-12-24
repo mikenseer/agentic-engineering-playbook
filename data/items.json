@@ -111,20 +111,6 @@
   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
   "url": "https://getfrostbyte.dev/?via=hn"
  },
- "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-09T20:09:14Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Agent SDK (Python)"
-   }
-  ],
-  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.180/ pip install claude-agent-sdk==0.2.180",
-  "tag": "releases",
-  "title": "Claude Agent SDK (Python) v0.2.180",
-  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180"
- },
  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-12T23:11:10Z",

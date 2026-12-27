@@ -1412,19 +1412,5 @@
   "tag": "community",
   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
- },
- "https://youtube.com/watch?v=WPj3aQ-xxpI": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-12T05:29:24Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50463399",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-  "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI"
  }
 }

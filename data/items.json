@@ -111,20 +111,6 @@
   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
   "url": "https://getfrostbyte.dev/?via=hn"
  },
- "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-12T23:11:10Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Agent SDK (Python)"
-   }
-  ],
-  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.181/ pip install claude-agent-sdk==0.2.181",
-  "tag": "releases",
-  "title": "Claude Agent SDK (Python) v0.2.181",
-  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181"
- },
  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-13T21:44:32Z",
@@ -698,20 +684,6 @@
   "tag": "community",
   "title": "Anthropic carelessly killed a Claude Code feature users built on, no warning",
   "url": "https://github.com/anthropics/claude-code/issues/109446"
- },
- "https://github.com/anthropics/claude-code/releases/tag/v2.1.323": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-12T22:12:13Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Code"
-   }
-  ],
-  "summary": "What's changed Added Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools; see https://code.claude.com/docs/en/code-mode to turn it on, or to turn it off for an organization Added engines[\"claude-code\"] to plugin.json: plugins outside their…",
-  "tag": "releases",
-  "title": "Claude Code v2.1.323",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
  },
  "https://github.com/anthropics/claude-code/releases/tag/v2.1.325": {
   "first_seen": "2026-11-29T05:00:41Z",

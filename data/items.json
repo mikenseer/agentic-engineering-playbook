@@ -1217,20 +1217,6 @@
   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
  },
- "https://news.ycombinator.com/item?id=50480909": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-13T09:51:59Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "Comments URL: https://news.ycombinator.com/item?id=50480909 Points: 37 # Comments: 21",
-  "tag": "community",
-  "title": "Tell HN: Claude Code Is Down",
-  "url": "https://news.ycombinator.com/item?id=50480909"
- },
  "https://news.ycombinator.com/item?id=51002896": {
   "first_seen": "2026-12-22T15:55:25Z",
   "published": "2026-12-22T07:21:28Z",
@@ -1314,20 +1300,6 @@
   "tag": "blogs",
   "title": "Three LLM inflection points in twelve months",
   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
- },
- "https://status.claude.com/incidents/nn11wk485zfn": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-13T10:18:13Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50481187",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-  "url": "https://status.claude.com/incidents/nn11wk485zfn"
  },
  "https://thenewstack.io/bun-javascript-aot-compiler": {
   "first_seen": "2026-12-20T23:39:33Z",

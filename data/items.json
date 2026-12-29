@@ -55,20 +55,6 @@
   "title": "Migrating our Messages API to Rust",
   "url": "https://www.anthropic.com/research/migrating-api-to-rust"
  },
- "https://claude.com/resources/articles/projects-redesigned": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-14T00:28:11Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50492141",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
-  "url": "https://claude.com/resources/articles/projects-redesigned"
- },
  "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-17T10:20:40Z",
@@ -96,20 +82,6 @@
   "tag": "community",
   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
   "url": "https://getfrostbyte.dev/?via=hn"
- },
- "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-13T21:44:32Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Agent SDK (Python)"
-   }
-  ],
-  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.182/ pip install claude-agent-sdk==0.2.182",
-  "tag": "releases",
-  "title": "Claude Agent SDK (Python) v0.2.182",
-  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182"
  },
  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183": {
   "first_seen": "2026-11-29T05:00:41Z",
@@ -656,20 +628,6 @@
   "tag": "releases",
   "title": "Claude Code Action v1.0.298",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298"
- },
- "https://github.com/anthropics/claude-code/releases/tag/v2.1.325": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-13T20:40:01Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Code"
-   }
-  ],
-  "summary": "What's changed Fixed a security issue in how zstd-compressed responses are decoded Added a spinner tip in VS Code and similar integrated terminals about re-running a notebook cell, shown once Claude has read or edited a Jupyter notebook Added a line under the error shown when…",
-  "tag": "releases",
-  "title": "Claude Code v2.1.325",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
  },
  "https://github.com/anthropics/claude-code/releases/tag/v2.1.326": {
   "first_seen": "2026-11-29T05:00:41Z",

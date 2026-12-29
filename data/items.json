@@ -1133,6 +1133,20 @@
   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
  },
+ "https://latent.space/p/ainews-declaude": {
+  "first_seen": "2026-12-29T12:40:18Z",
+  "published": "2026-12-29T06:27:20Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+  "tag": "blogs",
+  "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+  "url": "https://latent.space/p/ainews-declaude/"
+ },
  "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-19T07:07:43Z",

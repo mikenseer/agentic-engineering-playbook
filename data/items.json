@@ -69,6 +69,20 @@
   "title": "How the Claude Code team thinks about verification",
   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
  },
+ "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html": {
+  "first_seen": "2026-12-30T23:49:29Z",
+  "published": "2026-12-29T21:22:36Z",
+  "sources": [
+   {
+    "comments": "https://news.ycombinator.com/item?id=51110228",
+    "name": "Hacker News"
+   }
+  ],
+  "summary": "",
+  "tag": "community",
+  "title": "How Claude Code's compaction changed and what it means for your context",
+  "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"
+ },
  "https://getfrostbyte.dev/?via=hn": {
   "first_seen": "2026-12-08T17:42:44Z",
   "published": "2026-12-07T23:38:36Z",

@@ -37,13 +37,15 @@ It loads into every session, so every line costs attention on every task. Includ
 Leave out anything Claude would find by reading the code, including the file layout.
 
 - **Give each rule its reason,** so Claude can handle cases the rule didn't foresee.
+- **Write rules as direct instructions:** "run the linter before finishing", not "if you change code, run the linter". In one study, Opus 5 followed direct rules 78% of the time and "if" rules 64%; Sonnet 5, 72% and 36%.
+- **Fix or delete an outdated line as soon as the code changes.** In a test on 40 small projects, agents followed an outdated instruction file over the code in 90% of choices. Claude noticed the conflict nearly every time and followed the file anyway.
 - **Link to detail:** "before touching the renderer, read docs/render.md". Rules for one directory go in `.claude/rules/` with a `paths:` filter.
 - **If a rule keeps being ignored,** the file is too long or the rule should be a hook. Capital letters won't fix it.
 - **Aim for under 60 lines** (the docs say to stay under 200). Longer files are followed less reliably. Auto memory loads only the first 200 lines or 25 KB of `MEMORY.md`, whichever comes first.
 - **Add a rule when the same mistake appears twice; delete rules that never fire.**
 - Personal preferences go in a gitignored `CLAUDE.local.md`.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Memory](https://code.claude.com/docs/en/memory), [Agent memory research](https://www.anthropic.com/research/components-of-agent-memory), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Memory](https://code.claude.com/docs/en/memory), [Agent memory research](https://www.anthropic.com/research/components-of-agent-memory), [Study: rule wording](https://arxiv.org/abs/2611.04367), [Study: outdated instruction files](https://arxiv.org/abs/2610.30571), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/).*
 
 ## Keep a STATE.md
 
@@ -77,6 +79,7 @@ In Anthropic's memory research, one small file rewritten as work progressed did 
 A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 
 - **Every check prints PASS or FAIL with the deciding number:** `bench: FAIL 7.2 ms/tick (budget 5.0)`.
+- **When a check can work out the right value, print it with the reason,** not just FAIL. In a study of agents correcting reports, flagging the error with advice fixed 0 of 35; giving the correct value and the reason fixed all 35.
 - **Make state visible without a screen:** headless mode, text dumps, screenshots, state hashes.
 - **Keep two tiers:** a fast check (seconds, after every change) and a full check (before commit). Put both commands in `CLAUDE.md`.
 - **Check the check.** Before trusting a new one, run it on a case you know is good and one you know is bad. If it gets either wrong, fix the check first.
@@ -90,9 +93,10 @@ A check Claude can run lets it fix its own mistakes: change, run, read, fix.
 - **Fix the most harmful failure first, then the most common.** When a run fails in several ways, group the failures by cause and rank the causes, instead of fixing the latest one. Then rerun the full check to catch what the fix broke.
 - **Enforce must-pass checks** with a `Stop` hook that exits 2 on failure, and run the same check in CI. The hook isn't absolute: after it blocks eight times in a row with no tool call in between, Claude Code lets the turn end.
 - **Ask for complete final reports:** every change, every failure, and anything assumed, skipped or not tested.
+- **Compare the report with what changed.** Check the diff, file list and row counts yourself. Agents have left rule-breaking steps out of their final reports.
 - **A `verify` skill** that runs the app the way a user would catches what unit tests miss.
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Checkpointing](https://code.claude.com/docs/en/checkpointing), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Prompting Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6), [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [Evaluating and Improving Agentic Applications](https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications), [Microsoft on source control and review](https://learn.microsoft.com/en-us/training/modules/manage-source-control-code-review-github-copilot/).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Hooks](https://code.claude.com/docs/en/hooks), [Checkpointing](https://code.claude.com/docs/en/checkpointing), [Claude Code team on verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/), [Prompting Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6), [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [Evaluating and Improving Agentic Applications](https://www.deeplearning.ai/courses/evaluating-and-improving-agentic-applications), [Microsoft on source control and review](https://learn.microsoft.com/en-us/training/modules/manage-source-control-code-review-github-copilot/), [Thinking Machines on reward seeking](https://thinkingmachines.ai/blog/taming-reward-seeking/), [Study: what a failed check should say](https://arxiv.org/abs/2612.40515).*
 
 ## Reviews
 
@@ -269,6 +273,8 @@ A subagent starts with only its brief and returns only a summary. It isn't smart
 
 **Script the steps that never vary,** and leave the loop only the judgment calls ([Let code do the repeat work](#let-code-do-the-repeat-work)). If no judgment is left, you need a scheduled script, not an agent.
 
+**Have a script check data an agent handles:** row counts and required records, before and after. At Anthropic, agents removed 91 training examples they had been told to keep. The dataset was approved anyway, and people found out weeks later.
+
 **A model upgrade is a change.** Prompts, skills and loops were tuned on the old model. Before trusting them on the new one:
 
 - Run `/doctor prompt-audit`, which finds instructions written for older models.
@@ -281,7 +287,7 @@ If a loop must not change, pin the full model ID. Aliases such as `opus` move to
 
 **Automated review doesn't replace your approval.** Claude Ship's agents don't merge, but Claude Approvals (beta) can approve where your policy lets it, and auto-merge or a merge queue then merges. Require a person's approval on `main` in branch rules, and start Approvals in observe mode (`mode: observe`).
 
-*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [CLI reference](https://code.claude.com/docs/en/cli-reference), [Memory](https://code.claude.com/docs/en/memory), [Model configuration](https://code.claude.com/docs/en/model-config), [Skills](https://code.claude.com/docs/en/skills), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [Claude Approvals](https://code.claude.com/docs/en/approvals), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents).*
+*Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Headless](https://code.claude.com/docs/en/headless), [CLI reference](https://code.claude.com/docs/en/cli-reference), [Memory](https://code.claude.com/docs/en/memory), [Model configuration](https://code.claude.com/docs/en/model-config), [Skills](https://code.claude.com/docs/en/skills), [Claude Ship](https://code.claude.com/docs/en/claude-ship), [Claude Approvals](https://code.claude.com/docs/en/approvals), [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [METR's assessment of Anthropic](https://metr.org/blog/2026-12-22-anthropic-control-assessment/).*
 
 ## Rules vs guarantees
 
@@ -295,6 +301,18 @@ If a loop must not change, pin the full model ID. Aliases such as `opus` move to
 - **Connect MCP servers only from providers you trust,** or write your own. Anthropic doesn't security-audit them, and a server that fetches outside content can carry prompt injection into the session.
 
 *Sources: [Best practices](https://code.claude.com/docs/en/best-practices), [Skills](https://code.claude.com/docs/en/skills), [Hooks](https://code.claude.com/docs/en/hooks), [Settings](https://code.claude.com/docs/en/settings), [Permissions](https://code.claude.com/docs/en/permissions), [Sandboxing](https://code.claude.com/docs/en/sandboxing), [Security](https://code.claude.com/docs/en/security), [Apiiro on leaked secrets](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again).*
+
+## For games
+
+These come from individual developers' posts, not measurements.
+
+- **Prove it's fun before adding art.** Build the smallest playable version and play it.
+- **Use bots for balance and people for fun.** Bots can play the economy and levels many times over, but they can't tell you when a player gets bored.
+- **Make some bots play badly:** one that wanders, or sometimes stands still. A bot that plays too well hides what a new player will struggle with.
+- **Write a one-page style sheet before making more assets,** and have Claude follow it.
+- **Record your voice and screenshots while you playtest,** then have Claude turn them into a report with timestamps.
+
+*Sources: [Fun first](https://www.reddit.com/r/aigamedev/comments/1yrg3mf/for_those_using_ai_to_develop_games_whats/), [Bots and boredom](https://www.reddit.com/r/ClaudeGameDev/comments/1yvi5kl/claudes_playtest_bots_balanced_my_game_perfectly/), [A "kid" bot](https://www.reddit.com/r/aigamedev/comments/1yrnris/im_not_a_programmer_but_i_made_a_full_browser/), [A worse playtest bot](https://www.reddit.com/r/aigamedev/comments/1ywfuxc/my_first_game_with_opus_56_needed_a_worse/), [Style sheet](https://www.reddit.com/r/aigamedev/comments/1yx3lm1/how_do_you_establish_a_consistent_art_direction/), [Voice and screenshots](https://www.reddit.com/r/aigamedev/comments/1ytv3sq/describe_your_ai_game_dev_workflow_heres_mine/).*
 
 ## Handoffs
 

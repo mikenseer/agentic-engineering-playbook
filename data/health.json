@@ -12,9 +12,7 @@
   "name": "Claude Code"
  },
  "https://hnrss.org/newest?q=claude+code&points=20": {
-  "error": "URLError: <urlopen error timed out>",
-  "failing_since": "2026-12-31T01:05:49Z",
-  "last_ok_day": "2026-12-30",
+  "last_ok_day": "2026-12-31",
   "name": "Hacker News"
  },
  "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml": {

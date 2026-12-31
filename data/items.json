@@ -97,20 +97,6 @@
   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
   "url": "https://getfrostbyte.dev/?via=hn"
  },
- "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-16T23:06:15Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Agent SDK (Python)"
-   }
-  ],
-  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.183/ pip install claude-agent-sdk==0.2.183",
-  "tag": "releases",
-  "title": "Claude Agent SDK (Python) v0.2.183",
-  "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183"
- },
  "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-18T00:30:56Z",
@@ -642,20 +628,6 @@
   "tag": "releases",
   "title": "Claude Code Action v1.0.298",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298"
- },
- "https://github.com/anthropics/claude-code/releases/tag/v2.1.326": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-16T22:11:05Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Code"
-   }
-  ],
-  "summary": "What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn't look like…",
-  "tag": "releases",
-  "title": "Claude Code v2.1.326",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326"
  },
  "https://github.com/anthropics/claude-code/releases/tag/v2.1.327": {
   "first_seen": "2026-11-29T05:00:41Z",

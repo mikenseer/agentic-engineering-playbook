@@ -615,20 +615,6 @@
   "title": "Claude Code Action v1.0.298",
   "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298"
  },
- "https://github.com/anthropics/claude-code/releases/tag/v2.1.327": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-17T23:17:45Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Claude Code"
-   }
-  ],
-  "summary": "What's changed Added a confirmation before /install-github-app changes a repository Added claude mcp add-json <name> - to read the server's JSON from stdin, so tokens can stay off the command line; not available inside a Claude Code session Added a line when a resumed session's…",
-  "tag": "releases",
-  "title": "Claude Code v2.1.327",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
- },
  "https://github.com/anthropics/claude-code/releases/tag/v2.1.328": {
   "first_seen": "2026-11-29T05:00:41Z",
   "published": "2026-11-19T01:14:04Z",
@@ -1216,20 +1202,6 @@
   "tag": "blogs",
   "title": "A web app for running live transcription through Cohere Transcribe 2",
   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
- },
- "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-17T22:52:29Z",
-  "sources": [
-   {
-    "comments": "",
-    "name": "Simon Willison"
-   }
-  ],
-  "summary": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a…",
-  "tag": "blogs",
-  "title": "External sandboxes for coding agents",
-  "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
  },
  "https://simonwillison.net/2026/Nov/24/llm-inflection-points": {
   "first_seen": "2026-11-29T05:00:41Z",

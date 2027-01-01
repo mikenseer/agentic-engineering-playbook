@@ -1035,20 +1035,6 @@
   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
   "url": "https://github.com/day50-dev/unrefuse"
  },
- "https://github.com/localixai/tokendoctor": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-17T02:19:50Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50526584",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "Tokendoctor – See what your Claude Code use overpays",
-  "url": "https://github.com/localixai/tokendoctor"
- },
  "https://latent.space/p/ainews-agent-oversight": {
   "first_seen": "2026-12-24T08:56:14Z",
   "published": "2026-12-24T08:09:05Z",
@@ -1146,6 +1132,20 @@
   "tag": "blogs",
   "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
   "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/"
+ },
+ "https://latent.space/p/ainews-grok-5": {
+  "first_seen": "2027-01-01T07:03:38Z",
+  "published": "2027-01-01T02:03:22Z",
+  "sources": [
+   {
+    "comments": "",
+    "name": "Latent Space"
+   }
+  ],
+  "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+  "tag": "blogs",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5/"
  },
  "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
   "first_seen": "2026-12-03T16:38:55Z",

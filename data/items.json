@@ -55,20 +55,6 @@
   "title": "Migrating our Messages API to Rust",
   "url": "https://www.anthropic.com/research/migrating-api-to-rust"
  },
- "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification": {
-  "first_seen": "2026-11-29T05:00:41Z",
-  "published": "2026-11-17T10:20:40Z",
-  "sources": [
-   {
-    "comments": "https://news.ycombinator.com/item?id=50529612",
-    "name": "Hacker News"
-   }
-  ],
-  "summary": "",
-  "tag": "community",
-  "title": "How the Claude Code team thinks about verification",
-  "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
- },
  "https://dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html": {
   "first_seen": "2026-12-30T23:49:29Z",
   "published": "2026-12-29T21:22:36Z",
